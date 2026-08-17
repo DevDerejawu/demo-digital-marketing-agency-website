@@ -1,0 +1,3556 @@
+{
+  "about": {
+    "_createdAt": "2026-08-09T18:37:43Z",
+    "_id": "about",
+    "_rev": "oLTGrr33S8tFDLJrwuR5J6",
+    "_system": {
+      "base": {
+        "id": "about",
+        "rev": "ZcflXs5FnlZqMizWLlbhDN"
+      }
+    },
+    "_type": "about",
+    "_updatedAt": "2026-08-17T04:54:02Z",
+    "displayMode": "subpage",
+    "enabled": true,
+    "image": {
+      "_type": "imageWithFallback",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-905549a1920be34b79cc6047353242df16ecb546-853x1280-jpg",
+          "_type": "reference"
+        }
+      }
+    },
+    "introBody": {
+      "am": [
+        {
+          "_key": "ZcflXs5FnlZqMizWLsOhHL",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ZcflXs5FnlZqMizWLsOhLl",
+              "_type": "span",
+              "text": "ዘመን ዲጂታል በአዲስ አበባ የተመሰረተ ሙሉ አገልግሎት የዲጂታል ማርኬቲንግ ኤጀንሲ ነው። በኢትዮጵያ ውስጥ ያሉ ንግዶች የመስመር ላይ መገኘታቸውን እንዲያሳድጉ፣ ተጨማሪ ደንበኞችን እንዲስቡ እና ሊለኩ የሚችሉ ውጤቶችን እንዲያሳኩ እንረዳለን።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_key": "ZcflXs5FnlZqMizWLsOhQB",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ZcflXs5FnlZqMizWLsOhUb",
+              "_type": "span",
+              "text": "Zemen Digital is a full-service digital marketing agency based in Addis Ababa, Ethiopia. We help businesses across the country grow their online presence, attract more customers, and achieve measurable results."
+            }
+          ]
+        }
+      ]
+    },
+    "mission": {
+      "am": "ለእያንዳንዱ የኢትዮጵያ ንግድ መጠን ወይም በጀት ሳይለይ ሙያዊ ዲጂታል ማርኬቲንግ ተደራሽ ማድረግ።",
+      "en": "To make professional digital marketing accessible and understandable for every Ethiopian business, regardless of size or budget."
+    },
+    "navLabel": {
+      "am": "ስለ እኛ",
+      "en": "About"
+    },
+    "navPriority": 2,
+    "sectionSubtitle": {
+      "am": "የኢትዮጵያ ንግዶች በታማኝ ዲጂታል ማርኬቲንግ እንዲያድጉ እንረዳለን",
+      "en": "We help Ethiopian businesses grow through honest digital marketing"
+    },
+    "sectionTitle": {
+      "am": "ስለ ዘመን ዲጂታል",
+      "en": "About Zemen Digital"
+    },
+    "slug": {
+      "_type": "slug",
+      "current": "about"
+    },
+    "stats": [
+      {
+        "_key": "stat-years",
+        "_type": "statItem",
+        "label": {
+          "am": "የስራ ዓመታት",
+          "en": "Years in Business"
+        },
+        "value": "6+"
+      },
+      {
+        "_key": "stat-clients",
+        "_type": "statItem",
+        "label": {
+          "am": "ያገለገልናቸው ንግዶች",
+          "en": "Businesses Served"
+        },
+        "value": "85+"
+      },
+      {
+        "_key": "stat-team",
+        "_type": "statItem",
+        "label": {
+          "am": "የቡድን አባላት",
+          "en": "Team Members"
+        },
+        "value": "12"
+      },
+      {
+        "_key": "stat-cities",
+        "_type": "statItem",
+        "label": {
+          "am": "ያገለገልናቸው ከተሞች",
+          "en": "Cities Served"
+        },
+        "value": "6+"
+      }
+    ],
+    "values": [
+      {
+        "_key": "value-transparency",
+        "_type": "valueItem",
+        "description": {
+          "am": "ለእያንዳንዱ ደንበኛ ታማኝ ሪፖርቶችን እና ግልጽ ግንኙነት እናካፍላለን።",
+          "en": "We share honest reports and clear communication with every client."
+        },
+        "title": {
+          "am": "ግልጽነት",
+          "en": "Transparency"
+        }
+      },
+      {
+        "_key": "value-results",
+        "_type": "valueItem",
+        "description": {
+          "am": "ንግድዎን በሚያሳድጉ ሊለኩ በሚችሉ ውጤቶች ላይ እናተኩራለን።",
+          "en": "We focus on measurable outcomes that grow your business."
+        },
+        "title": {
+          "am": "ውጤት ተኮር",
+          "en": "Results-Driven"
+        }
+      },
+      {
+        "_key": "value-local",
+        "_type": "valueItem",
+        "description": {
+          "am": "የኢትዮጵያ ገበያ እና ልዩ እድሎቹን እንረዳለን።",
+          "en": "We understand the Ethiopian market and its unique opportunities."
+        },
+        "title": {
+          "am": "የአካባቢ እውቀት",
+          "en": "Local Expertise"
+        }
+      }
+    ],
+    "vision": {
+      "am": "እስከ 2030 ድረስ በኢትዮጵያ ውስጥ ለሚያድጉ ንግዶች በጣም የታመነ የዲጂታል ማርኬቲንግ አጋር መሆን።",
+      "en": "To be the most trusted digital marketing partner for growing businesses across Ethiopia by 2030."
+    }
+  },
+  "blogSection": {
+    "_createdAt": "2026-08-11T18:12:01Z",
+    "_id": "blogSection",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "blogSection",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "cards": [
+      {
+        "_key": "card-social-media-tips",
+        "_type": "blogPostCard",
+        "author": {
+          "name": "Selamawit Fikru"
+        },
+        "body": {
+          "am": [
+            {
+              "_key": "p1-am-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-am-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "1. በተከታታይ ይለጥፉ"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p1-am-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-am-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "በሳምንት በደንብ የታቀዱ ሶስት ልጥፎች ከሰባት ችኮላ ልጥፎች የተሻለ ውጤት ያመጣሉ።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "p1-am-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-am-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "2. ምርትዎን በአጠቃቀም ላይ ያሳዩ"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p1-am-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-am-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "የተጠናቀቀ ምግብ ፎቶ ወይም ልብስዎን የለበሰ ደንበኛ ከቀላል የምርት ፎቶ የበለጠ እምነት ይገነባል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "p1-am-h3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-am-h3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "3. በጥቂት ሰዓታት ውስጥ ምላሽ ይስጡ"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p1-am-p3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-am-p3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ዘገምተኛ ምላሽ ደንበኞችን በፍጥነት ለሚመልሱ ተወዳዳሪዎች ያጣል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "p1-en-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-en-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "1. Post Consistently, Not Constantly"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p1-en-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-en-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Three well-planned posts a week outperform seven rushed ones. Consistency builds trust with the Facebook and Instagram algorithms and with your actual audience."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "p1-en-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-en-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "2. Show Your Product in Use"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p1-en-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-en-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "A photo of a finished dish, a customer wearing your clothing, or a client in your clinic builds more trust than a plain product shot ever will."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "p1-en-h3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-en-h3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "3. Reply Within a Few Hours"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p1-en-p3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p1-en-p3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Slow replies lose customers to competitors who answer faster. Set aside two short windows a day just for messages and comments."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "categories": [
+          "Social Media",
+          "Small Business"
+        ],
+        "excerpt": {
+          "am": "ማንኛውም የኢትዮጵያ ትንሽ ንግድ ባለቤት በዚህ ዓመት ከፌስቡክ፣ ኢንስታግራም እና ቲክቶክ የበለጠ ለማግኘት ሊጠቀምባቸው የሚችላቸው ቀላል እርምጃዎች።",
+          "en": "Simple, practical steps any small business owner in Ethiopia can use to get more from Facebook, Instagram, and TikTok this year."
+        },
+        "isFeatured": true,
+        "publishedAt": "2026-02-10T08:00:00Z",
+        "slug": {
+          "_type": "slug",
+          "current": "social-media-tips-ethiopian-businesses"
+        },
+        "title": {
+          "am": "ለኢትዮጵያ ትናንሽ ንግዶች 5 የማህበራዊ ሚዲያ ምክሮች",
+          "en": "5 Social Media Tips for Ethiopian Small Businesses in 2026"
+        }
+      },
+      {
+        "_key": "card-seo-basics-gmb",
+        "_type": "blogPostCard",
+        "author": {
+          "name": "Dawit Mulugeta"
+        },
+        "body": {
+          "am": [
+            {
+              "_key": "p2-am-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p2-am-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "የጉግል ቢዝነስ ፕሮፋይል በትክክል የሚያደርገው ምንድን ነው"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p2-am-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p2-am-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "አንድ ሰው በአቅራቢያው ክሊኒክ፣ ካፌ ወይም ሱቅ ሲፈልግ ጉግል ከድህረ ገጽ ውጤቶች በፊት ካርታ ያሳያል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "p2-am-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p2-am-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "እንዴት መጀመር እንደሚቻል"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p2-am-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p2-am-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ዝርዝርዎን ይያዙ፣ ትክክለኛ ሰዓቶች እና ፎቶዎች ይጨምሩ፣ ደስተኛ ደንበኞች አጭር ግምገማ እንዲተዉ ይጠይቁ።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "p2-en-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p2-en-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "What a Google Business Profile Actually Does"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p2-en-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p2-en-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "When someone searches for a clinic, cafe, or shop near them, Google shows a map with pins and business cards before any website results. If you're not on that map, you're invisible to that search."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "p2-en-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p2-en-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Getting Started"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p2-en-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p2-en-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Claim your listing, add accurate hours and photos, and ask happy customers to leave a short review. That alone puts most Ethiopian small businesses ahead of local competitors who haven't bothered."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "categories": [
+          "SEO"
+        ],
+        "excerpt": {
+          "am": "ነፃ ነው፣ ለማዘጋጀት 20 ደቂቃ ይወስዳል፣ እና ስለ ንግድዎ ደንበኛ የሚያየው የመጀመሪያ ነገር ብዙ ጊዜ ይህ ነው።",
+          "en": "It's free, it takes 20 minutes to set up, and it's often the very first thing a potential customer sees about your business."
+        },
+        "isFeatured": true,
+        "publishedAt": "2026-03-05T08:00:00Z",
+        "slug": {
+          "_type": "slug",
+          "current": "seo-basics-google-my-business"
+        },
+        "title": {
+          "am": "ለምን እያንዳንዱ የአዲስ አበባ ንግድ የጉግል ቢዝነስ ፕሮፋይል ያስፈልገዋል",
+          "en": "Why Every Addis Ababa Business Needs a Google Business Profile"
+        }
+      },
+      {
+        "_key": "card-case-study-genet-hills",
+        "_type": "blogPostCard",
+        "author": {
+          "name": "Yohannes Desta"
+        },
+        "body": {
+          "am": [
+            {
+              "_key": "p3-am-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-am-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "መነሻ ነጥብ"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p3-am-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-am-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "በሀዋሳ የሚገኘው ገነት ሂልስ ሪዞርት ታማኝ ተመላሽ እንግዶች ነበሩት ግን ከማህበራዊ ሚዲያ ምንም አዲስ ቦታ ማስያዝ አልነበረውም።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "p3-am-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-am-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ምን እንደቀየርን"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p3-am-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-am-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ይዘታቸውን በሳምንታዊ ፎቶ እና ቪዲዮ እንደገና ገነባን፣ ለአዲስ አበባ ነዋሪዎች ያነጣጠሩ ትንንሽ ማስታወቂያ ዘመቻዎችን አካሂደናል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "p3-am-h3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-am-h3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ውጤቱ"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p3-am-p3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-am-p3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "በስድስት ወራት ውስጥ የቦታ ማስያዝ ጥያቄዎች በ64% ጨምረዋል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "p3-en-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-en-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The Starting Point"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p3-en-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-en-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Genet Hills Resort in Hawassa had loyal repeat guests but an outdated Facebook page and almost no new-visitor bookings from social media."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "p3-en-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-en-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "What We Changed"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p3-en-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-en-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We rebuilt their content around weekly photo and video content, then ran small, targeted ad campaigns aimed specifically at Addis Ababa residents planning weekend trips."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "p3-en-h3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-en-h3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The Result"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "p3-en-p3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "p3-en-p3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Within six months, booking inquiries rose 64% and weekend occupancy climbed from 55% to 78%."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "categories": [
+          "Case Study",
+          "Hospitality",
+          "Social Media"
+        ],
+        "excerpt": {
+          "am": "ብዙ ጊዜ በቃል ትውውቅ ብቻ ይተማመን የነበረውን ሪዞርት ወደ የቅዳሜ እሁድ ቦታ ማስያዝ ምንጭ የቀየረውን ስትራቴጂ ከጀርባ ሆነው ይመልከቱ።",
+          "en": "A behind-the-scenes look at the social media and paid ad strategy that turned a mostly word-of-mouth resort into a weekend booking engine."
+        },
+        "isFeatured": false,
+        "publishedAt": "2026-04-18T08:00:00Z",
+        "slug": {
+          "_type": "slug",
+          "current": "case-study-genet-hills-resort"
+        },
+        "title": {
+          "am": "የጥናት ውጤት፡ ገነት ሂልስ ሪዞርት የቅዳሜ እሁድ ቦታ ማስያዝን በ64% እንዴት እንዳሳደገ",
+          "en": "Case Study: How Genet Hills Resort Grew Weekend Bookings by 64%"
+        }
+      }
+    ],
+    "displayMode": "subpage",
+    "enabled": true,
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "ከቡድናችን የቅርብ ጊዜ አዝማሚያዎችን፣ ስትራቴጂዎችን እና ግንዛቤዎችን ይከታተሉ። ንግድዎ እንዲያድግ ለመርዳት ተግባራዊ ምክሮችን እናካፍላለን።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "Stay updated with the latest trends, strategies, and insights from our team. We share practical advice to help your business grow."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "ብሎግ",
+      "en": "Blog"
+    },
+    "navPriority": 4,
+    "postsPerPage": 9,
+    "sectionSubtitle": {
+      "am": "ለኢትዮጵያ የንግድ ባለቤቶች ተግባራዊ የማርኬቲንግ ምክር",
+      "en": "Practical marketing advice for Ethiopian business owners, from our team to yours"
+    },
+    "sectionTitle": {
+      "am": "ግንዛቤዎች እና ዝማኔዎች",
+      "en": "Insights & Updates"
+    },
+    "slug": {
+      "_type": "slug",
+      "current": "blog"
+    }
+  },
+  "contact": {
+    "_createdAt": "2026-08-09T18:37:43Z",
+    "_id": "contact",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "contact",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "displayMode": "subpage",
+    "enabled": true,
+    "fields": [
+      {
+        "_key": "contact-name",
+        "_type": "formField",
+        "fieldName": "fullName",
+        "fieldType": "text",
+        "label": {
+          "am": "ሙሉ ስም",
+          "en": "Full Name"
+        },
+        "placeholder": {
+          "am": "ለምሳሌ አበበ ከበደ",
+          "en": "e.g. Abebe Kebede"
+        },
+        "required": true,
+        "validations": [
+          "min-length-2",
+          "max-length-100"
+        ],
+        "width": "half"
+      },
+      {
+        "_key": "contact-email",
+        "_type": "formField",
+        "fieldName": "email",
+        "fieldType": "email",
+        "label": {
+          "am": "ኢሜይል አድራሻ",
+          "en": "Email Address"
+        },
+        "placeholder": {
+          "am": "ለምሳሌ you@business.com",
+          "en": "e.g. you@business.com"
+        },
+        "required": true,
+        "validations": [
+          "email"
+        ],
+        "width": "half"
+      },
+      {
+        "_key": "contact-phone",
+        "_type": "formField",
+        "fieldName": "phone",
+        "fieldType": "tel",
+        "label": {
+          "am": "ስልክ ቁጥር",
+          "en": "Phone Number"
+        },
+        "placeholder": {
+          "am": "ለምሳሌ 0911 22 34 56",
+          "en": "e.g. 0911 22 34 56"
+        },
+        "required": false,
+        "validations": [
+          "phone-ethiopia"
+        ],
+        "width": "half"
+      },
+      {
+        "_key": "contact-message",
+        "_type": "formField",
+        "fieldName": "message",
+        "fieldType": "textarea",
+        "label": {
+          "am": "እንዴት ልንረዳዎ እንችላለን?",
+          "en": "How can we help?"
+        },
+        "placeholder": {
+          "am": "ስለ ፕሮጀክትዎ ወይም ጥያቄዎ ይንገሩን...",
+          "en": "Tell us about your project or question..."
+        },
+        "required": true,
+        "validations": [
+          "min-length-10",
+          "max-length-500"
+        ],
+        "width": "full"
+      }
+    ],
+    "formErrorMessage": {
+      "am": "መልዕክትዎን በመላክ ላይ ችግር ተፈጥሯል። እባክዎ እንደገና ይሞክሩ ወይም በስልክ ያግኙን።",
+      "en": "Something went wrong sending your message. Please try again or reach us directly by phone."
+    },
+    "formSuccessMessage": {
+      "am": "እናመሰግናለን! መልዕክትዎ ደርሶናል። ቡድናችን በአንድ የስራ ቀን ውስጥ ያገኝዎታል።",
+      "en": "Thank you! Your message has been received. Our team will contact you within one business day."
+    },
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "ከእኛ ጋር መገናኘት እንደምትፈልጉ እንደምንም እንመኛለን! ስለ አገልግሎቶቻችን ጥያቄ ካለዎት፣ ስለ ፕሮጀክት መወያየት ከፈለጉ፣ ወይም ሰላም ለማለት ከፈለጉ፣ ከዚህ በታች ባለው ቅጽ ወይም በእውቂያ መረጃችን ያግኙን።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "We'd love to hear from you! Whether you have a question about our services, want to discuss a project, or just want to say hello, reach out to us using the form below or through our contact details."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "ያግኙን",
+      "en": "Contact"
+    },
+    "navPriority": 1,
+    "sectionSubtitle": {
+      "am": "ስለ ንግድዎ ትንሽ ይንገሩን በአንድ የስራ ቀን ውስጥ እንመልስልዎታለን።",
+      "en": "Tell us a bit about your business and we'll get back to you within one business day."
+    },
+    "sectionTitle": {
+      "am": "ስለ ንግድዎ እናውራ",
+      "en": "Let's Talk About Your Business"
+    },
+    "seo": {
+      "metaDescription": {
+        "am": "ለነፃ ምክክር ዘመን ዲጂታልን ያግኙ። የኢትዮጵያ ንግዶች በዲጂታል ማርኬቲንግ እንዲያድጉ እንረዳለን።",
+        "en": "Contact Zemen Digital for a free consultation. We help Ethiopian businesses grow through digital marketing."
+      },
+      "metaTitle": {
+        "am": "ዘመን ዲጂታልን ያግኙ | ነፃ ምክክር ያግኙ",
+        "en": "Contact Zemen Digital | Get a Free Consultation"
+      }
+    },
+    "slug": {
+      "_type": "slug",
+      "current": "contact"
+    },
+    "submitButtonLabel": {
+      "am": "መልዕክት ላክ",
+      "en": "Send Message"
+    }
+  },
+  "faqSection": {
+    "_createdAt": "2026-08-11T18:12:01Z",
+    "_id": "faqSection",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "faqSection",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "cards": [
+      {
+        "_key": "card-how-long-results",
+        "_type": "faqCardItem",
+        "answer": {
+          "am": [
+            {
+              "_key": "a1-am",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a1-am-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "እንደ አገልግሎቱ ይለያያል። የተከፈለ ማስታወቂያ በመጀመሪያዎቹ 1–2 ሳምንታት ውስጥ ሊድ ሊያመነጭ ይችላል። ኤስኢኦ እና ኦርጋኒክ የማህበራዊ ሚዲያ እድገት 2–4 ወራት ይወስዳል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "a1-en",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a1-en-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "It depends on the service. Paid ads can generate leads within the first 1–2 weeks. SEO and organic social media growth typically take 2–4 months to show meaningful, lasting results."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "question": {
+          "am": "ውጤት ከማየቴ በፊት ምን ያህል ጊዜ ይወስዳል?",
+          "en": "How long before I see results?"
+        }
+      },
+      {
+        "_key": "card-contract-length",
+        "_type": "faqCardItem",
+        "answer": {
+          "am": [
+            {
+              "_key": "a2-am",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a2-am-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "የማህበራዊ ሚዲያ እና ኤስኢኦ ፓኬጆች ቢያንስ የ3 ወር ቁርጠኝነት ያስፈልጋቸዋል። የድህረ ገጽ እና ብራንዲንግ ፕሮጀክቶች አንድ ጊዜ ናቸው።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "a2-en",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a2-en-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Social Media and SEO packages require a 3-month minimum commitment because these services need time to build momentum. Website and branding projects are one-time and don't require ongoing contracts."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "question": {
+          "am": "የረጅም ጊዜ ውል መፈረም አለብኝ?",
+          "en": "Do I have to sign a long-term contract?"
+        }
+      },
+      {
+        "_key": "card-ad-spend",
+        "_type": "faqCardItem",
+        "answer": {
+          "am": [
+            {
+              "_key": "a3-am",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a3-am-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "አይደለም። የፓኬጅ ዋጋችን ስትራቴጂ፣ ማዘጋጀት እና የዘመቻዎችዎን አስተዳደር ይሸፍናል። የማስታወቂያ በጀት ለየብቻ በቀጥታ ለማስታወቂያ መድረኩ ይከፈላል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "a3-en",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a3-en-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "No. Our package price covers strategy, setup, and management of your campaigns. The advertising budget you spend on Facebook or Google is paid separately, directly to the ad platform."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "question": {
+          "am": "የማስታወቂያ ወጪ በፓኬጅ ዋጋ ውስጥ ተካትቷል?",
+          "en": "Is ad spend included in the package price?"
+        }
+      },
+      {
+        "_key": "card-small-business",
+        "_type": "faqCardItem",
+        "answer": {
+          "am": [
+            {
+              "_key": "a4-am",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a4-am-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "በጭራሽ አይደለም። አብዛኞቹ ደንበኞቻችን ትናንሽ እና መካከለኛ ንግዶች ናቸው። የጀማሪ ፓኬጃችን ገና በማርኬቲንግ ላይ ኢንቨስት ማድረግ ለጀመሩ ንግዶች የተነደፈ ነው።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "a4-en",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a4-en-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Not at all. Most of our clients are small and medium businesses — cafes, clinics, boutiques, and startups. Our Starter package is designed specifically for businesses just beginning to invest in marketing."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "question": {
+          "am": "ንግዴ ከኤጀንሲ ጋር ለመስራት በጣም ትንሽ ነው?",
+          "en": "Is my business too small to work with an agency?"
+        }
+      },
+      {
+        "_key": "card-report-frequency",
+        "_type": "faqCardItem",
+        "answer": {
+          "am": [
+            {
+              "_key": "a5-am",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a5-am-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "እያንዳንዱ ደንበኛ ወርሃዊ የአፈጻጸም ሪፖርት በቀላል ቋንቋ ይቀበላል። የእድገት እና ፕሪሚየም ፓኬጅ ደንበኞች የክትትል ጥሪዎችንም ያገኛሉ።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "a5-en",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a5-en-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Every client receives a monthly performance report in plain language, not just raw data. Growth and Premium package clients also get bi-weekly or quarterly check-in calls depending on the package."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "question": {
+          "am": "ሪፖርት ምን ያህል ጊዜ አገኛለሁ?",
+          "en": "How often will I receive reports?"
+        }
+      },
+      {
+        "_key": "card-cancel-change",
+        "_type": "faqCardItem",
+        "answer": {
+          "am": [
+            {
+              "_key": "a6-am",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a6-am-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "አዎ። የመጀመሪያ 3 ወር ቁርጠኝነትዎ ካለቀ በኋላ በ30 ቀናት ማስታወቂያ ማሻሻል፣ መቀነስ ወይም መሰረዝ ይችላሉ።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "a6-en",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a6-en-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Yes. After your initial 3-month commitment on ongoing services, you can upgrade, downgrade, or cancel with 30 days' notice."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "question": {
+          "am": "ፓኬጄን በኋላ መሰረዝ ወይም መቀየር እችላለሁ?",
+          "en": "Can I cancel or change my package later?"
+        }
+      },
+      {
+        "_key": "card-remote-clients",
+        "_type": "faqCardItem",
+        "answer": {
+          "am": [
+            {
+              "_key": "a7-am",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a7-am-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "አዎ፣ ከበርካታ በውጭ ሀገር ከሚኖሩ ኢትዮጵያውያን ንግዶች እና አለም አቀፍ ደንበኞች ጋር በርቀት እንሰራለን።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "a7-en",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a7-en-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Yes, we work with several diaspora-owned businesses and international clients remotely, using video calls, WhatsApp, and shared reporting dashboards."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "question": {
+          "am": "ከኢትዮጵያ ውጭ ካሉ ደንበኞች ጋር ትሰራላችሁ?",
+          "en": "Do you work with clients outside Ethiopia?"
+        }
+      },
+      {
+        "_key": "card-industry-experience",
+        "_type": "faqCardItem",
+        "answer": {
+          "am": [
+            {
+              "_key": "a8-am",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a8-am-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "በኢትዮጵያ ውስጥ ከሆቴሎች፣ ክሊኒኮች፣ ትምህርት ቤቶች እና መንግስታዊ ያልሆኑ ድርጅቶች ጋር ሰርተናል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "a8-en",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a8-en-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We've worked with hotels, clinics, schools, retailers, restaurants, real estate firms, and NGOs across Ethiopia. If your industry is new to us, we're upfront about that during the discovery call."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "question": {
+          "am": "በዘርፌ ልምድ አላችሁ?",
+          "en": "Do you have experience in my industry?"
+        }
+      },
+      {
+        "_key": "card-payment-methods",
+        "_type": "faqCardItem",
+        "answer": {
+          "am": [
+            {
+              "_key": "a9-am",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a9-am-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "የባንክ ዝውውር፣ ቴሌብር እና ሲቢኢ ብር እንቀበላለን። እንደ ድህረ ገጽ ያሉ ፕሮጀክቶች 50% ቅድመ ክፍያ ያስፈልጋቸዋል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "a9-en",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a9-en-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We accept bank transfer, Telebirr, and CBE Birr. Monthly packages are billed at the start of each month, and one-time projects like websites require a 50% deposit to begin."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "question": {
+          "am": "ምን አይነት የክፍያ ዘዴዎችን ትቀበላላችሁ?",
+          "en": "What payment methods do you accept?"
+        }
+      }
+    ],
+    "displayMode": "subpage",
+    "enabled": true,
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "ስለ አገልግሎቶቻችን፣ ዋጋ እና ሂደታችን በተደጋጋሚ ለሚጠየቁ ጥያቄዎች ፈጣን መልሶችን ያግኙ። የሚፈልጉትን ማግኘት ካልቻሉ በቀጥታ ያግኙን።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "Find quick answers to the most frequently asked questions about our services, pricing, and process. Can't find what you're looking for? Contact us directly."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "ተደጋጋሚ ጥያቄዎች",
+      "en": "FAQ"
+    },
+    "navPriority": 13,
+    "sectionSubtitle": {
+      "am": "ከመጀመርዎ በፊት ለተለመዱ ጥያቄዎች መልሶች",
+      "en": "Answers to common questions before you get started"
+    },
+    "sectionTitle": {
+      "am": "በተደጋጋሚ የሚጠየቁ ጥያቄዎች",
+      "en": "Frequently Asked Questions"
+    },
+    "slug": {
+      "_type": "slug",
+      "current": "faq"
+    }
+  },
+  "featuresSection": {
+    "_createdAt": "2026-08-11T18:12:01Z",
+    "_id": "featuresSection",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "featuresSection",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "anchorId": "features",
+    "cards": [
+      {
+        "_key": "card-local-market",
+        "_type": "featureCard",
+        "description": {
+          "am": "ከአዲስ አበባ እስከ ባህር ዳር እና ሀዋሳ ድረስ ኢትዮጵያውያን ደንበኞች እንዴት እንደሚፈልጉ እና እንደሚወስኑ እንረዳለን።",
+          "en": "We understand how Ethiopian customers search, shop, and make decisions — from Addis Ababa to Bahir Dar and Hawassa."
+        },
+        "icon": "map-pin",
+        "title": {
+          "am": "የአካባቢ ገበያ እውቀት",
+          "en": "Local Market Knowledge"
+        }
+      },
+      {
+        "_key": "card-transparent-reporting",
+        "_type": "featureCard",
+        "description": {
+          "am": "በየወሩ በትክክል ምን እንደተሰራ እና ምን ውጤት እንዳመጣ የሚያሳይ ግልጽ ሪፖርት ያገኛሉ።",
+          "en": "You get a clear report every month showing exactly what was done and what results it produced — no jargon."
+        },
+        "icon": "bar-chart-2",
+        "title": {
+          "am": "ግልጽ ወርሃዊ ሪፖርት",
+          "en": "Transparent Monthly Reporting"
+        }
+      },
+      {
+        "_key": "card-bilingual-team",
+        "_type": "featureCard",
+        "description": {
+          "am": "ጸሃፊዎቻችን እና ዲዛይነሮቻችን ታዳሚዎን ሁሉንም ክፍል ለመድረስ በአማርኛ እና በእንግሊዝኛ ይዘት ይፈጥራሉ።",
+          "en": "Our writers and designers create content in both Amharic and English so you reach every segment of your audience."
+        },
+        "icon": "message-circle",
+        "title": {
+          "am": "ሁለት ቋንቋ ተናጋሪ የይዘት ቡድን",
+          "en": "Bilingual Content Team"
+        }
+      },
+      {
+        "_key": "card-flexible-packages",
+        "_type": "featureCard",
+        "description": {
+          "am": "አዲስ ካፌ ወይም የተመሰረተ አምራች ድርጅት ቢሆኑ ለንግድዎ የተመጠነ ፓኬጅ አለን።",
+          "en": "Whether you're a new cafe or an established manufacturer, we have a package sized to your business and goals."
+        },
+        "icon": "sliders",
+        "title": {
+          "am": "ለእያንዳንዱ በጀት ተለዋዋጭ ፓኬጆች",
+          "en": "Flexible Packages for Every Budget"
+        }
+      },
+      {
+        "_key": "card-dedicated-manager",
+        "_type": "featureCard",
+        "description": {
+          "am": "ንግድዎን ከሚያውቅ አንድ የመገናኛ ነጥብ ጋር ይሰራሉ፣ ተለዋዋጭ የጥሪ ማዕከል አይደለም።",
+          "en": "You work with one point of contact who knows your business, not a rotating call center."
+        },
+        "icon": "user-check",
+        "title": {
+          "am": "አንድ የተመደበ የመለያ አስተዳዳሪ",
+          "en": "One Dedicated Account Manager"
+        }
+      },
+      {
+        "_key": "card-proven-results",
+        "_type": "featureCard",
+        "description": {
+          "am": "ከ2019 ጀምሮ ለሆቴሎች፣ ክሊኒኮች፣ ትምህርት ቤቶች እና መንግስታዊ ያልሆኑ ድርጅቶች የሚለካ እድገት አድርገናል።",
+          "en": "We've delivered measurable growth for hotels, clinics, schools, retailers, and NGOs across Ethiopia since 2019."
+        },
+        "icon": "trending-up",
+        "title": {
+          "am": "በተለያዩ ዘርፎች የተረጋገጠ ውጤት",
+          "en": "Proven Results Across Industries"
+        }
+      }
+    ],
+    "displayMode": "homepage",
+    "enabled": true,
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "የኢትዮጵያ ገበያ እና ልዩ እድሎቹን እንረዳለን። አቀራረባችን በግልጽነት፣ በሚለኩ ውጤቶች እና ለእድገትዎ ባለን ጥልቅ ቁርጠኝነት ላይ የተመሰረተ ነው።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "We understand the Ethiopian market and its unique opportunities. Our approach is built on transparency, measurable results, and a deep commitment to your growth."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "ባህሪዎች",
+      "en": "Features"
+    },
+    "navPriority": 15,
+    "sectionSubtitle": {
+      "am": "የአካባቢ ገበያ እውቀትን ከሚለካ እና ታማኝ ውጤት ጋር እናጣምራለን",
+      "en": "We combine local market knowledge with measurable, honest results"
+    },
+    "sectionTitle": {
+      "am": "ንግዶች ዘመን ዲጂታልን የሚመርጡበት ምክንያት",
+      "en": "Why Businesses Choose Zemen Digital"
+    }
+  },
+  "formDestination": {
+    "_createdAt": "2026-08-10T08:55:00Z",
+    "_id": "formDestination",
+    "_rev": "C51qSSRfigPgf5TqaweLN4",
+    "_type": "formDestination",
+    "_updatedAt": "2026-08-11T21:48:21Z",
+    "clientRecipientEmail": "derejawubaye09@gmail.com",
+    "formDestinations": [
+      "email",
+      "telegram"
+    ],
+    "telegramChatId": "7819336327",
+    "verifiedSenderEmail": "derejawubaye09@gmail.com"
+  },
+  "hero": {
+    "_createdAt": "2026-08-09T18:37:43Z",
+    "_id": "hero",
+    "_rev": "ZcflXs5FnlZqMizWLq5CyV",
+    "_system": {
+      "base": {
+        "id": "hero",
+        "rev": "1CFIBthVKjIwygXndEIveS"
+      }
+    },
+    "_type": "hero",
+    "_updatedAt": "2026-08-16T11:01:50Z",
+    "backgroundImage": {
+      "_type": "imageWithFallback",
+      "url": "https://images.unsplash.com/photo-1779896411954-9129882c996d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyOXx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "headline": {
+      "am": "ንግድዎን በእውነት የሚያሳድግ ዲጂታል ማርኬቲንግ",
+      "en": "Digital Marketing That Actually Grows Your Business"
+    },
+    "primaryCta": {
+      "bgVariant": "black",
+      "internalTarget": {
+        "_ref": "policySection",
+        "_type": "reference"
+      },
+      "label": {
+        "am": "ነፃ ምክክር ያግኙ",
+        "en": "Get a Free Consultation"
+      },
+      "linkType": "internal"
+    },
+    "secondaryCta": {
+      "bgVariant": "primary",
+      "internalTarget": {
+        "_ref": "portfolioSection",
+        "_type": "reference"
+      },
+      "label": {
+        "am": "ስራችንን ይመልከቱ",
+        "en": "See Our Work"
+      },
+      "linkType": "internal"
+    },
+    "subheadline": {
+      "am": "የኢትዮጵያ ንግዶች በመስመር ላይ እንዲገኙ፣ ተጨማሪ ደንበኞችን እንዲያሸንፉ እና በታማኝ ስትራቴጂ እንዲያድጉ እንረዳለን።",
+      "en": "We help Ethiopian businesses get found online, win more customers, and grow with honest strategy and transparent monthly reporting."
+    },
+    "trustBadges": [
+      {
+        "_key": "badge-years",
+        "_type": "statItem",
+        "label": {
+          "am": "የስራ ዓመታት",
+          "en": "Years in Business"
+        },
+        "value": "6+"
+      },
+      {
+        "_key": "badge-clients",
+        "_type": "statItem",
+        "label": {
+          "am": "የተስተናገዱ ንግዶች",
+          "en": "Businesses Served"
+        },
+        "value": "85+"
+      },
+      {
+        "_key": "badge-cities",
+        "_type": "statItem",
+        "label": {
+          "am": "ከተሞች በኢትዮጵያ",
+          "en": "Cities Across Ethiopia"
+        },
+        "value": "6"
+      }
+    ]
+  },
+  "leadForm": {
+    "_createdAt": "2026-08-11T18:12:01Z",
+    "_id": "leadForm",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "leadForm",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "anchorId": "get-started",
+    "displayMode": "homepage",
+    "enabled": true,
+    "errorMessage": {
+      "am": "መልዕክትዎን በመላክ ላይ ችግር ተፈጥሯል። እባክዎ እንደገና ይሞክሩ ወይም በስልክ ያግኙን።",
+      "en": "Something went wrong sending your message. Please try again or reach us directly by phone."
+    },
+    "fields": [
+      {
+        "_key": "field-fullName",
+        "_type": "formField",
+        "fieldName": "fullName",
+        "fieldType": "text",
+        "label": {
+          "am": "ሙሉ ስም",
+          "en": "Full Name"
+        },
+        "placeholder": {
+          "am": "ለምሳሌ አበበ ከበደ",
+          "en": "e.g. Abebe Kebede"
+        },
+        "required": true,
+        "validations": [
+          "min-length-2",
+          "max-length-100"
+        ],
+        "width": "half"
+      },
+      {
+        "_key": "field-businessName",
+        "_type": "formField",
+        "fieldName": "businessName",
+        "fieldType": "text",
+        "label": {
+          "am": "የንግድ ስም",
+          "en": "Business Name"
+        },
+        "placeholder": {
+          "am": "ለምሳሌ ገነት ሂልስ ሪዞርት",
+          "en": "e.g. Genet Hills Resort"
+        },
+        "required": false,
+        "validations": [
+          "min-length-2",
+          "max-length-100"
+        ],
+        "width": "half"
+      },
+      {
+        "_key": "field-phone",
+        "_type": "formField",
+        "fieldName": "phone",
+        "fieldType": "tel",
+        "label": {
+          "am": "ስልክ ቁጥር",
+          "en": "Phone Number"
+        },
+        "placeholder": {
+          "am": "ለምሳሌ 0911 22 34 56",
+          "en": "e.g. 0911 22 34 56"
+        },
+        "required": true,
+        "validations": [
+          "phone-ethiopia"
+        ],
+        "width": "half"
+      },
+      {
+        "_key": "field-email",
+        "_type": "formField",
+        "fieldName": "email",
+        "fieldType": "email",
+        "label": {
+          "am": "ኢሜይል አድራሻ",
+          "en": "Email Address"
+        },
+        "placeholder": {
+          "am": "ለምሳሌ you@business.com",
+          "en": "e.g. you@business.com"
+        },
+        "required": false,
+        "validations": [
+          "email"
+        ],
+        "width": "half"
+      },
+      {
+        "_key": "field-serviceInterest",
+        "_type": "formField",
+        "fieldName": "serviceInterest",
+        "fieldType": "select",
+        "label": {
+          "am": "የሚፈልጉት አገልግሎት",
+          "en": "Service You're Interested In"
+        },
+        "options": [
+          {
+            "_key": "opt-social",
+            "_type": "localeString",
+            "am": "ማህበራዊ ሚዲያ ማርኬቲንግ",
+            "en": "Social Media Marketing"
+          },
+          {
+            "_key": "opt-seo",
+            "_type": "localeString",
+            "am": "ኤስኢኦ",
+            "en": "SEO"
+          },
+          {
+            "_key": "opt-web",
+            "_type": "localeString",
+            "am": "ድህረ ገጽ ንድፍ እና ግንባታ",
+            "en": "Website Design & Development"
+          },
+          {
+            "_key": "opt-ads",
+            "_type": "localeString",
+            "am": "የተከፈለ ማስታወቂያ",
+            "en": "Paid Advertising"
+          },
+          {
+            "_key": "opt-branding",
+            "_type": "localeString",
+            "am": "ብራንዲንግ እና ግራፊክ ዲዛይን",
+            "en": "Branding & Graphic Design"
+          },
+          {
+            "_key": "opt-content",
+            "_type": "localeString",
+            "am": "ይዘት ፍጠራ እና ፎቶግራፍ",
+            "en": "Content Creation & Photography"
+          },
+          {
+            "_key": "opt-strategy",
+            "_type": "localeString",
+            "am": "ስትራቴጂ እና ምክክር",
+            "en": "Strategy & Consulting"
+          },
+          {
+            "_key": "opt-notsure",
+            "_type": "localeString",
+            "am": "እርግጠኛ አይደለሁም",
+            "en": "Not Sure Yet"
+          }
+        ],
+        "required": true,
+        "width": "half"
+      },
+      {
+        "_key": "field-city",
+        "_type": "formField",
+        "fieldName": "city",
+        "fieldType": "select",
+        "label": {
+          "am": "ከተማ",
+          "en": "City"
+        },
+        "options": [
+          {
+            "_key": "opt-addis",
+            "_type": "localeString",
+            "am": "አዲስ አበባ",
+            "en": "Addis Ababa"
+          },
+          {
+            "_key": "opt-bahirdar",
+            "_type": "localeString",
+            "am": "ባህር ዳር",
+            "en": "Bahir Dar"
+          },
+          {
+            "_key": "opt-hawassa",
+            "_type": "localeString",
+            "am": "ሀዋሳ",
+            "en": "Hawassa"
+          },
+          {
+            "_key": "opt-adama",
+            "_type": "localeString",
+            "am": "አዳማ",
+            "en": "Adama"
+          },
+          {
+            "_key": "opt-diredawa",
+            "_type": "localeString",
+            "am": "ድሬዳዋ",
+            "en": "Dire Dawa"
+          },
+          {
+            "_key": "opt-mekelle",
+            "_type": "localeString",
+            "am": "መቐለ",
+            "en": "Mekelle"
+          },
+          {
+            "_key": "opt-other",
+            "_type": "localeString",
+            "am": "ሌላ / ከኢትዮጵያ ውጭ",
+            "en": "Other / Outside Ethiopia"
+          }
+        ],
+        "required": true,
+        "width": "half"
+      },
+      {
+        "_key": "field-message",
+        "_type": "formField",
+        "fieldName": "message",
+        "fieldType": "textarea",
+        "label": {
+          "am": "ስለ ንግድዎ እና ግቦችዎ ይንገሩን",
+          "en": "Tell us about your business and goals"
+        },
+        "placeholder": {
+          "am": "ምን ለማሳካት ተስፋ ያደርጋሉ?",
+          "en": "What are you hoping to achieve?"
+        },
+        "required": false,
+        "validations": [
+          "min-length-10",
+          "max-length-500"
+        ],
+        "width": "full"
+      },
+      {
+        "_key": "field-consent",
+        "_type": "formField",
+        "fieldName": "consent",
+        "fieldType": "checkbox",
+        "label": {
+          "am": "ስለ ጥያቄዬ እንድገናኝ እስማማለሁ",
+          "en": "I agree to be contacted about my inquiry"
+        },
+        "required": true,
+        "width": "full"
+      }
+    ],
+    "formSubtitle": {
+      "am": "ስለ ንግድዎ ትንሽ ይንገሩን በአንድ የስራ ቀን ውስጥ እንመልስልዎታለን።",
+      "en": "Tell us a bit about your business and we'll get back to you within one business day."
+    },
+    "formTitle": {
+      "am": "ነፃ ምክክር ያግኙ",
+      "en": "Get a Free Consultation"
+    },
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "ከዚህ በታች ያለውን ቅጽ ይሙሉ እና ቡድናችን በአንድ የስራ ቀን ውስጥ ያገኝዎታል። ለንግድዎ የተሻለውን ዲጂታል ማርኬቲንግ ስትራቴጂ ለማወቅ እንረዳዎታለን።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "Fill out the form below and our team will get back to you within one business day. We'll help you figure out the best digital marketing strategy for your business."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "ጀምር",
+      "en": "Get Started"
+    },
+    "navPriority": 11,
+    "sectionSubtitle": {
+      "am": "ስለ ንግድዎ እና ግቦችዎ ይንገሩን",
+      "en": "Tell us about your business and goals"
+    },
+    "sectionTitle": {
+      "am": "ነፃ ምክክር ያግኙ",
+      "en": "Get a Free Consultation"
+    },
+    "submitButtonLabel": {
+      "am": "መልዕክት ላክ",
+      "en": "Send Message"
+    },
+    "successMessage": {
+      "am": "እናመሰግናለን! መልዕክትዎ ደርሶናል። ቡድናችን በአንድ የስራ ቀን ውስጥ ያገኝዎታል።",
+      "en": "Thank you! Your message has been received. Our team will contact you within one business day."
+    }
+  },
+  "policySection": {
+    "_createdAt": "2026-08-11T18:12:01Z",
+    "_id": "policySection",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "policySection",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "cards": [
+      {
+        "_key": "card-privacy-policy",
+        "_type": "policyCard",
+        "body": {
+          "am": [
+            {
+              "_key": "priv-am-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-am-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "የምንሰበስበው መረጃ"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "priv-am-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-am-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "በድህረ ገጻችን ቅጽ፣ ዋትስአፕ ወይም ቴሌግራም በኩል ሲያግኙን ስምዎን፣ ስልክ ቁጥርዎን፣ ኢሜይል አድራሻዎን እና የንግድ ስምዎን እንሰበስባለን።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "priv-am-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-am-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "መረጃዎን እንዴት እንደምንጠቀም"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "priv-am-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-am-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "የሚሰጡንን መረጃ ጥያቄዎን ለመመለስ እና አገልግሎቶችን ለማቅረብ ብቻ እንጠቀማለን። መረጃዎን ለሶስተኛ ወገኖች አንሸጥም።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "priv-am-h3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-am-h3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ኩኪዎች እና ትንታኔ"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "priv-am-p3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-am-p3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ድህረ ገጻችን ጎብኝዎች ገጹን እንዴት እንደሚጠቀሙ ለመረዳት መደበኛ የትንታኔ መሳሪያዎችን ሊጠቀም ይችላል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "priv-am-h4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-am-h4-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ያግኙን"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "priv-am-p4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-am-p4-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ስለዚህ የግላዊነት ፖሊሲ ጥያቄ ካለዎት በአግኙን ገጻችን ላይ ባሉት ዝርዝሮች ያግኙን።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "priv-en-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-en-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Information We Collect"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "priv-en-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-en-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "When you contact us through our website form, WhatsApp, or Telegram, we collect your name, phone number, email address, business name, and any details you share about your marketing needs."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "priv-en-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-en-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "How We Use Your Information"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "priv-en-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-en-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We use the information you provide only to respond to your inquiry, prepare proposals, and, if you become a client, to deliver the services you've agreed to. We do not sell or rent your information to third parties."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "priv-en-h3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-en-h3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Cookies and Analytics"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "priv-en-p3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-en-p3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Our website may use standard analytics tools to understand how visitors use the site. You can disable cookies in your browser settings at any time."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "priv-en-h4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-en-h4-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Contact Us"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "priv-en-p4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "priv-en-p4-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "If you have questions about this Privacy Policy, contact us using the details on our Contact page."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "effectiveDate": "2026-01-15",
+        "slug": {
+          "_type": "slug",
+          "current": "privacy-policy"
+        },
+        "title": {
+          "am": "የግላዊነት ፖሊሲ",
+          "en": "Privacy Policy"
+        }
+      },
+      {
+        "_key": "card-terms-of-service",
+        "_type": "policyCard",
+        "body": {
+          "am": [
+            {
+              "_key": "terms-am-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-am-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "አገልግሎቶች"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "terms-am-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-am-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ዘመን ዲጂታል ሶሉሽንስ ኃ.የተ.የግ.ማ. በአገልግሎቶች ገጻችን ላይ እንደተገለጸው ዲጂታል ማርኬቲንግ አገልግሎቶችን ያቀርባል።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "terms-am-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-am-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "የክፍያ ውል"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "terms-am-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-am-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ወርሃዊ ፓኬጆች በእያንዳንዱ የአገልግሎት ወቅት መጀመሪያ ላይ አስቀድሞ ይከፈላሉ።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "terms-am-h3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-am-h3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ስረዛ"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "terms-am-p3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-am-p3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ተከታታይ የአገልግሎት ፓኬጆች ዝቅተኛ ቁርጠኝነት ጊዜ ከተጠናቀቀ በኋላ በ30 ቀናት የጽሁፍ ማስታወቂያ ሊሰረዙ ይችላሉ።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "terms-am-h4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-am-h4-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "የተጠያቂነት ገደብ"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "terms-am-p4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-am-p4-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ጠንካራ ውጤቶችን ለማምጣት በትጋት ብንሰራም፣ የተለዩ ውጤቶችን ዋስትና ሊሰጥ አይችልም።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "terms-en-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-en-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Services"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "terms-en-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-en-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Zemen Digital Solutions PLC provides digital marketing services as described on our Services page. Specific deliverables and timelines are agreed upon in a separate proposal or contract with each client."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "terms-en-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-en-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Payment Terms"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "terms-en-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-en-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Monthly packages are billed in advance at the start of each service period. One-time projects require a 50% deposit before work begins, with the remaining balance due upon completion."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "terms-en-h3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-en-h3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Cancellation"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "terms-en-p3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-en-p3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Ongoing service packages may be cancelled with 30 days' written notice after any applicable minimum commitment period has been fulfilled. Deposits for one-time projects are non-refundable once work has begun."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "terms-en-h4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-en-h4-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Limitation of Liability"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "terms-en-p4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "terms-en-p4-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "While we work diligently to achieve strong results, we cannot guarantee specific outcomes such as exact rankings, follower counts, or sales figures."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "effectiveDate": "2026-01-15",
+        "slug": {
+          "_type": "slug",
+          "current": "terms-of-service"
+        },
+        "title": {
+          "am": "የአገልግሎት ውል",
+          "en": "Terms of Service"
+        }
+      },
+      {
+        "_key": "card-refund-policy",
+        "_type": "policyCard",
+        "body": {
+          "am": [
+            {
+              "_key": "ref-am-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-am-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ወርሃዊ የአገልግሎት ፓኬጆች"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "ref-am-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-am-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ወርሃዊ ፓኬጆች የተከናወነውን ስራ ስለሚሸፍኑ ለተጠናቀቀ ወር አስቀድሞ የተከፈለ ክፍያ አይመለስም።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ref-am-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-am-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "የአንድ ጊዜ ፕሮጀክቶች"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "ref-am-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-am-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "ስራ ከጀመረ በኋላ ለድህረ ገጽ እና ብራንዲንግ ፕሮጀክቶች የተከፈሉ ቅድመ ክፍያዎች አይመለሱም።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ref-am-h3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-am-h3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "የማስታወቂያ ወጪ"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "ref-am-p3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-am-p3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "በቀጥታ ለፌስቡክ ወይም ጉግል የሚከፈሉ የማስታወቂያ በጀቶች በእነዚያ መድረኮች ይተዳደራሉ።"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "en": [
+            {
+              "_key": "ref-en-h1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-en-h1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Monthly Service Packages"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "ref-en-p1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-en-p1-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Because monthly packages cover work performed during that billing period, fees already paid for a completed month are non-refundable. If you cancel mid-month, service continues through the end of the paid period."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ref-en-h2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-en-h2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "One-Time Projects"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "ref-en-p2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-en-p2-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Deposits for website, branding, and content projects are non-refundable once work has begun. If a project is cancelled before work begins, the deposit is refunded in full."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ref-en-h3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-en-h3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Ad Spend"
+                }
+              ],
+              "markDefs": [],
+              "style": "h3"
+            },
+            {
+              "_key": "ref-en-p3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ref-en-p3-s",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Advertising budgets paid directly to Facebook, Instagram, or Google are managed by those platforms and are subject to their own refund terms, not ours."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        "effectiveDate": "2026-01-15",
+        "slug": {
+          "_type": "slug",
+          "current": "refund-policy"
+        },
+        "title": {
+          "am": "የመመለሻ ፖሊሲ",
+          "en": "Refund Policy"
+        }
+      }
+    ],
+    "displayMode": "subpage",
+    "enabled": true,
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "በግልጽነት እና ግልጽ ግንኙነት እናምናለን። ከደንበኞቻችን ጋር እንዴት እንደምንሰራ የሚቆጣጠሩ ፖሊሲዎቻችን ከዚህ በታች አሉ።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "We believe in transparency and clear communication. Below are our policies that govern how we work with our clients."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "ፖሊሲዎች",
+      "en": "Policies"
+    },
+    "navPriority": 20,
+    "sectionSubtitle": {
+      "am": "በግላዊነት፣ በአገልግሎት ውል እና በመመለሻ ዙሪያ ያሉ ቁርጠኝነቶቻችን",
+      "en": "Our commitments around privacy, service terms, and refunds"
+    },
+    "sectionTitle": {
+      "am": "ፖሊሲዎች",
+      "en": "Policies"
+    },
+    "slug": {
+      "_type": "slug",
+      "current": "policies"
+    }
+  },
+  "portfolioSection": {
+    "_createdAt": "2026-08-11T18:12:01Z",
+    "_id": "portfolioSection",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "portfolioSection",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "cards": [
+      {
+        "_key": "card-genet-hills-resort",
+        "_type": "portfolioCard",
+        "clientName": "Genet Hills Resort",
+        "industry": "Hospitality",
+        "isFeatured": true,
+        "location": "Hawassa",
+        "services": [
+          "Social Media Marketing",
+          "Paid Advertising",
+          "Content Creation & Photography"
+        ],
+        "year": 2023
+      },
+      {
+        "_key": "card-selam-family-clinic",
+        "_type": "portfolioCard",
+        "clientName": "Selam Family Clinic",
+        "industry": "Healthcare",
+        "isFeatured": true,
+        "location": "Addis Ababa",
+        "services": [
+          "Website Design & Development",
+          "SEO (Search Engine Optimization)"
+        ],
+        "year": 2022
+      },
+      {
+        "_key": "card-blue-nile-academy",
+        "_type": "portfolioCard",
+        "clientName": "Blue Nile Academy",
+        "industry": "Education",
+        "isFeatured": false,
+        "location": "Bahir Dar",
+        "services": [
+          "Paid Advertising",
+          "Content Creation & Photography",
+          "Social Media Marketing"
+        ],
+        "year": 2023
+      },
+      {
+        "_key": "card-adama-auto-parts",
+        "_type": "portfolioCard",
+        "clientName": "Adama Auto Parts",
+        "industry": "Retail",
+        "isFeatured": false,
+        "location": "Adama",
+        "services": [
+          "Social Media Marketing",
+          "Content Creation & Photography"
+        ],
+        "year": 2024
+      },
+      {
+        "_key": "card-hiwot-relief",
+        "_type": "portfolioCard",
+        "clientName": "Hiwot Relief Organization",
+        "industry": "NGO",
+        "isFeatured": false,
+        "location": "Mekelle",
+        "services": [
+          "Website Design & Development",
+          "Branding & Graphic Design",
+          "Social Media Marketing"
+        ],
+        "year": 2023
+      },
+      {
+        "_key": "card-harar-coffee-house",
+        "_type": "portfolioCard",
+        "clientName": "Harar Coffee House",
+        "industry": "Restaurant/Cafe",
+        "isFeatured": true,
+        "location": "Dire Dawa",
+        "services": [
+          "Branding & Graphic Design",
+          "Content Creation & Photography",
+          "Social Media Marketing"
+        ],
+        "year": 2024
+      }
+    ],
+    "displayMode": "subpage",
+    "enabled": true,
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "ከአካባቢ ጅምር እስከ የተቋቋሙ ብራንዶች፣ በኢትዮጵያ ውስጥ ያሉ ንግዶች ዲጂታል ግባቸውን እንዲያሳኩ ረድተናል።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "From local startups to established brands, we've helped businesses across Ethiopia achieve their digital goals."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "ስራዎች",
+      "en": "Portfolio"
+    },
+    "navPriority": 3,
+    "sectionSubtitle": {
+      "am": "እውነተኛ ፕሮጀክቶች፣ እውነተኛ ውጤቶች",
+      "en": "Real projects, real results, for real Ethiopian businesses"
+    },
+    "sectionTitle": {
+      "am": "የስራ ናሙናዎቻችን",
+      "en": "Our Work"
+    },
+    "slug": {
+      "_type": "slug",
+      "current": "portfolio"
+    }
+  },
+  "pricingSection": {
+    "_createdAt": "2026-08-11T18:12:01Z",
+    "_id": "pricingSection",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "pricingSection",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "anchorId": "pricing",
+    "cards": [
+      {
+        "_key": "card-starter",
+        "_type": "pricingCard",
+        "cta": {
+          "bgVariant": "black",
+          "internalTarget": {
+            "_ref": "contact",
+            "_type": "reference"
+          },
+          "label": {
+            "am": "ይጀምሩ",
+            "en": "Get Started"
+          },
+          "linkType": "internal"
+        },
+        "description": {
+          "am": "ለመጀመር ሙያዊ የመስመር ላይ መገኘት ለሚያስፈልጋቸው ትናንሽ ንግዶች እና አዲስ ጀማሪዎች።",
+          "en": "For small businesses and new startups that need a professional online presence to get going."
+        },
+        "features": [
+          {
+            "_key": "starter-f1",
+            "_type": "localeString",
+            "am": "የፌስቡክ እና ኢንስታግራም ገጽ ማዘጋጀት እና ማስተዳደር",
+            "en": "Facebook & Instagram page setup and management"
+          },
+          {
+            "_key": "starter-f2",
+            "_type": "localeString",
+            "am": "በወር 12 ልጥፎች (ግራፊክስ + መግለጫ)",
+            "en": "12 posts per month (graphics + captions)"
+          },
+          {
+            "_key": "starter-f3",
+            "_type": "localeString",
+            "am": "መሰረታዊ የማህበረሰብ አስተዳደር (አስተያየቶች እና መልዕክቶች)",
+            "en": "Basic community management (comments & messages)"
+          },
+          {
+            "_key": "starter-f4",
+            "_type": "localeString",
+            "am": "ወርሃዊ የአፈጻጸም ማጠቃለያ",
+            "en": "Monthly performance summary"
+          }
+        ],
+        "isRecommended": false,
+        "name": {
+          "am": "ጀማሪ",
+          "en": "Starter"
+        },
+        "price": {
+          "amount": 8500,
+          "billingPeriod": "monthly",
+          "currency": "ETB"
+        }
+      },
+      {
+        "_key": "card-growth",
+        "_type": "pricingCard",
+        "cta": {
+          "bgVariant": "primary",
+          "internalTarget": {
+            "_ref": "contact",
+            "_type": "reference"
+          },
+          "label": {
+            "am": "በጣም ተወዳጅ — ይጀምሩ",
+            "en": "Most Popular — Get Started"
+          },
+          "linkType": "internal"
+        },
+        "description": {
+          "am": "በተከታታይ ታይነት፣ ማስታወቂያ እና የፍለጋ ደረጃ ላይ ለመዋዕለ ንዋይ ለሚፈልጉ ንግዶች።",
+          "en": "For businesses ready to invest in consistent visibility, ads, and search rankings."
+        },
+        "features": [
+          {
+            "_key": "growth-f1",
+            "_type": "localeString",
+            "am": "በጀማሪ ውስጥ ያለው ሁሉ፣ እንዲሁም:",
+            "en": "Everything in Starter, plus:"
+          },
+          {
+            "_key": "growth-f2",
+            "_type": "localeString",
+            "am": "በ3 መድረኮች ላይ በወር 20 ልጥፎች",
+            "en": "20 posts per month across 3 platforms"
+          },
+          {
+            "_key": "growth-f3",
+            "_type": "localeString",
+            "am": "እስከ 10 ድህረ ገጽ ገጾች ድረስ የገጽ ላይ ኤስኢኦ",
+            "en": "On-page SEO for up to 10 website pages"
+          },
+          {
+            "_key": "growth-f4",
+            "_type": "localeString",
+            "am": "የፌስቡክ እና ኢንስታግራም ማስታወቂያ አስተዳደር (የማስታወቂያ ወጪ ተለይቶ ይከፈላል)",
+            "en": "Facebook & Instagram ad management (ad spend billed separately)"
+          },
+          {
+            "_key": "growth-f5",
+            "_type": "localeString",
+            "am": "የጉግል ቢዝነስ ፕሮፋይል ማመቻቸት",
+            "en": "Google Business Profile optimization"
+          },
+          {
+            "_key": "growth-f6",
+            "_type": "localeString",
+            "am": "በየሁለት ሳምንቱ የአፈጻጸም ጥሪዎች",
+            "en": "Bi-weekly performance calls"
+          }
+        ],
+        "isRecommended": true,
+        "name": {
+          "am": "እድገት",
+          "en": "Growth"
+        },
+        "price": {
+          "amount": 22000,
+          "billingPeriod": "monthly",
+          "currency": "ETB"
+        }
+      },
+      {
+        "_key": "card-premium",
+        "_type": "pricingCard",
+        "cta": {
+          "bgVariant": "black",
+          "internalTarget": {
+            "_ref": "contact",
+            "_type": "reference"
+          },
+          "label": {
+            "am": "ያናግሩን",
+            "en": "Talk to Us"
+          },
+          "linkType": "internal"
+        },
+        "description": {
+          "am": "የውጭ ማርኬቲንግ ቡድን ለሚፈልጉ የተመሰረቱ ንግዶች ሙሉ አገልግሎት ዲጂታል ማርኬቲንግ።",
+          "en": "Full-service digital marketing for established businesses that want an outsourced marketing team."
+        },
+        "features": [
+          {
+            "_key": "premium-f1",
+            "_type": "localeString",
+            "am": "በእድገት ውስጥ ያለው ሁሉ፣ እንዲሁም:",
+            "en": "Everything in Growth, plus:"
+          },
+          {
+            "_key": "premium-f2",
+            "_type": "localeString",
+            "am": "በወር ከ30+ ልጥፎች ጋር ወርሃዊ ፎቶ/ቪዲዮ ቀረጻ",
+            "en": "30+ posts per month with monthly photo/video shoot"
+          },
+          {
+            "_key": "premium-f3",
+            "_type": "localeString",
+            "am": "የጉግል አድስ አስተዳደር ተካቷል",
+            "en": "Google Ads management included"
+          },
+          {
+            "_key": "premium-f4",
+            "_type": "localeString",
+            "am": "የተመደበ የመለያ አስተዳዳሪ እና ሩብ ዓመታዊ ስትራቴጂ ክፍለ ጊዜ",
+            "en": "Dedicated account manager & quarterly strategy session"
+          },
+          {
+            "_key": "premium-f5",
+            "_type": "localeString",
+            "am": "ቅድሚያ ድጋፍ (በ4 ሰዓት ውስጥ ምላሽ)",
+            "en": "Priority support (response within 4 hours)"
+          },
+          {
+            "_key": "premium-f6",
+            "_type": "localeString",
+            "am": "ከምክረ ሀሳቦች ጋር ዝርዝር ወርሃዊ ትንታኔ ሪፖርት",
+            "en": "Detailed monthly analytics report with recommendations"
+          }
+        ],
+        "isRecommended": false,
+        "name": {
+          "am": "ፕሪሚየም",
+          "en": "Premium"
+        },
+        "price": {
+          "amount": 45000,
+          "billingPeriod": "monthly",
+          "currency": "ETB"
+        }
+      }
+    ],
+    "displayMode": "homepage",
+    "enabled": true,
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "ምንም ድብቅ ክፍያዎች የሉም፣ ምንም የረጅም ጊዜ ውሎች የሉም። ለንግድዎ የሚስማማውን እቅድ ይምረጡ እና እያደጉ ሲሄዱ ያስፋፉ።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "No hidden fees, no long-term contracts. Choose the plan that fits your business needs and scale as you grow."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "ዋጋ",
+      "en": "Pricing"
+    },
+    "navPriority": 12,
+    "sectionSubtitle": {
+      "am": "ለኢትዮጵያ ንግድ በጀት የተዘጋጁ ፓኬጆች",
+      "en": "Packages built for Ethiopian business budgets"
+    },
+    "sectionTitle": {
+      "am": "ቀላል እና ታማኝ ዋጋ",
+      "en": "Simple, Honest Pricing"
+    }
+  },
+  "servicesSection": {
+    "_createdAt": "2026-08-11T18:12:01Z",
+    "_id": "servicesSection",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "servicesSection",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "anchorId": "services",
+    "cards": [
+      {
+        "_key": "card-social-media-marketing",
+        "_type": "serviceCard",
+        "icon": "share-2",
+        "isFeatured": true,
+        "shortDescription": {
+          "am": "እውነተኛ ተሳትፎ የሚገነባ እና ተከታዮችን ወደ ደንበኞች የሚቀይር የፌስቡክ፣ ኢንስታግራም እና ቲክቶክ አስተዳደር።",
+          "en": "Facebook, Instagram, and TikTok management that builds real engagement and turns followers into customers."
+        },
+        "title": {
+          "am": "ማህበራዊ ሚዲያ ማርኬቲንግ",
+          "en": "Social Media Marketing"
+        }
+      },
+      {
+        "_key": "card-seo",
+        "_type": "serviceCard",
+        "icon": "search",
+        "isFeatured": true,
+        "shortDescription": {
+          "am": "ኢትዮጵያውያን እና አለም አቀፍ ደንበኞች የሚያቀርቡትን ነገር ሲፈልጉ በጉግል ላይ ይታዩ።",
+          "en": "Get found on Google when Ethiopian and international customers search for what you offer."
+        },
+        "title": {
+          "am": "ኤስኢኦ (የፍለጋ ሞተር ማመቻቸት)",
+          "en": "SEO (Search Engine Optimization)"
+        }
+      },
+      {
+        "_key": "card-website-design",
+        "_type": "serviceCard",
+        "icon": "layout",
+        "isFeatured": true,
+        "shortDescription": {
+          "am": "ንግድዎን በሙያዊ መልኩ የሚወክሉ እና ጎብኝዎችን ወደ ደንበኛ የሚቀይሩ ፈጣን፣ ለሞባይል ተስማሚ ድህረ ገጾች።",
+          "en": "Fast, mobile-friendly websites that represent your business professionally and convert visitors into leads."
+        },
+        "title": {
+          "am": "ድህረ ገጽ ንድፍ እና ግንባታ",
+          "en": "Website Design & Development"
+        }
+      },
+      {
+        "_key": "card-paid-advertising",
+        "_type": "serviceCard",
+        "icon": "target",
+        "isFeatured": true,
+        "shortDescription": {
+          "am": "ትክክለኛዎቹን ደንበኞች በትክክለኛው ወጪ የሚደርሱ በፌስቡክ፣ ኢንስታግራም እና ጉግል ላይ ዳታ-ተኮር የማስታወቂያ ዘመቻዎች።",
+          "en": "Data-driven ad campaigns on Facebook, Instagram, and Google that reach the right customers at the right cost."
+        },
+        "title": {
+          "am": "የተከፈለ ማስታወቂያ (ሜታ እና ጉግል አድስ)",
+          "en": "Paid Advertising (Meta & Google Ads)"
+        }
+      },
+      {
+        "_key": "card-branding-graphic-design",
+        "_type": "serviceCard",
+        "icon": "pen-tool",
+        "isFeatured": false,
+        "shortDescription": {
+          "am": "ንግድዎ የተመሰረተ እና ታማኝ ሆኖ እንዲታይ የሚያደርጉ ሎጎዎች፣ የብራንድ መመሪያዎች እና ምስላዊ ማንነት።",
+          "en": "Logos, brand guidelines, and visual identity that make your business look established and trustworthy."
+        },
+        "title": {
+          "am": "ብራንዲንግ እና ግራፊክ ዲዛይን",
+          "en": "Branding & Graphic Design"
+        }
+      },
+      {
+        "_key": "card-content-creation",
+        "_type": "serviceCard",
+        "icon": "camera",
+        "isFeatured": false,
+        "shortDescription": {
+          "am": "ንግድዎ በመስመር ላይ ጎልቶ እንዲወጣ የሚያደርጉ ሙያዊ የምርት ፎቶዎች፣ ቪዲዮዎች እና የተጻፉ ይዘቶች።",
+          "en": "Professional product photos, videos, and written content that make your business stand out online."
+        },
+        "title": {
+          "am": "ይዘት ፍጠራ እና ፎቶግራፍ",
+          "en": "Content Creation & Photography"
+        }
+      },
+      {
+        "_key": "card-digital-strategy",
+        "_type": "serviceCard",
+        "icon": "compass",
+        "isFeatured": false,
+        "shortDescription": {
+          "am": "በማስታወቂያ ላይ ከማውጣት በፊት አቅጣጫ ለሚያስፈልጋቸው ንግዶች ግልጽ እና ተግባራዊ የማርኬቲንግ ካርታ።",
+          "en": "A clear, realistic marketing roadmap for businesses that need direction before spending on ads."
+        },
+        "title": {
+          "am": "የዲጂታል ማርኬቲንግ ስትራቴጂ እና ምክክር",
+          "en": "Digital Marketing Strategy & Consulting"
+        }
+      }
+    ],
+    "displayMode": "homepage",
+    "enabled": true,
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "ቡድናችን የአካባቢ ገበያ እውቀትን ከአለም አቀፍ ምርጥ ተሞክሮዎች ጋር ያጣምራል። እያንዳንዱ አገልግሎት የኢትዮጵያ ንግዶች በመስመር ላይ እንዲያድጉ ለመርዳት ተዘጋጅቷል።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "Our team combines local market knowledge with global best practices. Every service is tailored to help Ethiopian businesses grow online."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "አገልግሎቶች",
+      "en": "Services"
+    },
+    "navPriority": 2,
+    "sectionSubtitle": {
+      "am": "ለኢትዮጵያ ገበያ የተዘጋጁ ተግባራዊ የዲጂታል ማርኬቲንግ አገልግሎቶች",
+      "en": "Practical digital marketing services built for the Ethiopian market"
+    },
+    "sectionTitle": {
+      "am": "የምንሰራው",
+      "en": "What We Do"
+    }
+  },
+  "siteSettings": {
+    "_createdAt": "2026-08-09T18:37:43Z",
+    "_id": "siteSettings",
+    "_rev": "oLTGrr33S8tFDLJrws3FaQ",
+    "_system": {
+      "base": {
+        "id": "siteSettings",
+        "rev": "ZcflXs5FnlZqMizWLlbhDN"
+      }
+    },
+    "_type": "siteSettings",
+    "_updatedAt": "2026-08-16T12:24:05Z",
+    "address": {
+      "am": "ቦሌ መንገድ፣ ፍሬንድሽፕ ህንፃ፣ 4ኛ ፎቅ፣ አዲስ አበባ፣ ኢትዮጵያ",
+      "en": "Bole Road, Friendship Building, 4th Floor, Addis Ababa, Ethiopia"
+    },
+    "agencyName": "Zemen Digital",
+    "areasServed": [
+      "Addis Ababa",
+      "Bahir Dar",
+      "Hawassa",
+      "Adama",
+      "Dire Dawa",
+      "Mekelle"
+    ],
+    "businessHours": {
+      "am": "ሰኞ – አርብ: 8:30 ጠዋት – 6:00 ማታ፣ ቅዳሜ: 9:00 ጠዋት – 1:00 ቀትር",
+      "en": "Monday – Friday: 8:30 AM – 6:00 PM, Saturday: 9:00 AM – 1:00 PM"
+    },
+    "businessLicenseNumber": "AA/MOT/2019/00456",
+    "city": "Addis Ababa",
+    "emailAddresses": [
+      "hello@zemendigital.com",
+      "support@zemendigital.com"
+    ],
+    "foundedYear": 2019,
+    "legalName": "Zemen Digital Solutions PLC",
+    "licensedBy": {
+      "am": "አዲስ አበባ ከተማ አስተዳደር ንግድ ቢሮ",
+      "en": "Addis Ababa City Administration Trade Bureau"
+    },
+    "logo": {
+      "_type": "imageWithFallback",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-b850010bdf1fc5fa7f93ed68e623428e74aec7c3-853x1280-jpg",
+          "_type": "reference"
+        }
+      }
+    },
+    "mapLocation": {
+      "googleMapApiKey": "AIzaSyCQft7jMFgQjI-BlCbP21Ecj71LQXe4ljs",
+      "latitude": 8.9954,
+      "longitude": 38.7891
+    },
+    "phoneNumbers": [
+      "+251 911 22 34 56",
+      "+251 118 96 30 12"
+    ],
+    "seo": {
+      "changeFrequency": "weekly",
+      "keywords": [
+        "digital marketing",
+        "Ethiopia",
+        "SEO",
+        "social media",
+        "website design",
+        "paid advertising"
+      ],
+      "metaDescription": {
+        "am": "ዘመን ዲጂታል የኢትዮጵያ ንግዶች በኤስኢኦ፣ በማህበራዊ ሚዲያ ማርኬቲንግ፣ በድህረ ገጽ ዲዛይን እና በክፍያ ማስታወቂያ እንዲያድጉ ይረዳል። ዛሬ ነፃ ምክክር ያግኙ።",
+        "en": "Zemen Digital helps Ethiopian businesses grow through SEO, social media marketing, website design, and paid advertising. Get a free consultation today."
+      },
+      "metaTitle": {
+        "am": "ዘመን ዲጂታል | በኢትዮጵያ የዲጂታል ማርኬቲንግ ኤጀንሲ",
+        "en": "Zemen Digital | Digital Marketing Agency in Ethiopia"
+      },
+      "ogDescription": {
+        "am": "ከ2019 ጀምሮ የኢትዮጵያ ንግዶች በዲጂታል ማርኬቲንግ እንዲያድጉ መርዳት።",
+        "en": "Helping Ethiopian businesses grow through digital marketing since 2019."
+      },
+      "ogTitle": {
+        "am": "ዘመን ዲጂታል | በኢትዮጵያ የዲጂታል ማርኬቲንግ ኤጀንሲ",
+        "en": "Zemen Digital | Digital Marketing Agency in Ethiopia"
+      },
+      "priority": 1
+    },
+    "socialLinks": [
+      {
+        "_key": "soc-facebook",
+        "_type": "socialLink",
+        "platform": "facebook",
+        "url": "https://facebook.com/zemendigital"
+      },
+      {
+        "_key": "soc-instagram",
+        "_type": "socialLink",
+        "platform": "instagram",
+        "url": "https://instagram.com/zemendigital"
+      },
+      {
+        "_key": "soc-linkedin",
+        "_type": "socialLink",
+        "platform": "linkedin",
+        "url": "https://linkedin.com/company/zemen-digital"
+      },
+      {
+        "_key": "soc-telegram",
+        "_type": "socialLink",
+        "platform": "telegram",
+        "url": "https://t.me/zemendigital"
+      },
+      {
+        "_key": "soc-whatsapp",
+        "_type": "socialLink",
+        "platform": "whatsapp",
+        "url": "https://wa.me/251911223456"
+      },
+      {
+        "_key": "soc-tiktok",
+        "_type": "socialLink",
+        "platform": "tiktok",
+        "url": "https://tiktok.com/@zemendigital"
+      }
+    ],
+    "tagline": {
+      "am": "የኢትዮጵያ ንግዶችን የሚያሳድግ ዲጂታል ማርኬቲንግ",
+      "en": "Digital marketing that grows Ethiopian businesses"
+    },
+    "tinNumber": "0012345678"
+  },
+  "teamSection": {
+    "_createdAt": "2026-08-11T18:12:01Z",
+    "_id": "teamSection",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "teamSection",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "anchorId": "team",
+    "cards": [
+      {
+        "_key": "card-yohannes-desta",
+        "_type": "teamCard",
+        "bio": {
+          "am": "ዮሃንስ ዘመን ዲጂታልን በ2019 የጀመረው ለቴሌኮም ችርቻሮ ነጋዴ ማርኬቲንግ ላይ ለአምስት ዓመታት ካስተዳደረ በኋላ ነው።",
+          "en": "Yohannes started Zemen Digital in 2019 after five years managing marketing for a telecom retailer. He leads strategy and client relationships."
+        },
+        "fullName": "Yohannes Desta",
+        "role": {
+          "am": "መስራች እና ስራ አስኪያጅ ዳይሬክተር",
+          "en": "Founder & Managing Director"
+        },
+        "socialLinks": [
+          {
+            "_key": "yd-linkedin",
+            "_type": "socialLink",
+            "platform": "linkedin",
+            "url": "https://linkedin.com/in/yohannes-desta-zemen"
+          }
+        ]
+      },
+      {
+        "_key": "card-selamawit-fikru",
+        "_type": "teamCard",
+        "bio": {
+          "am": "ሰላማዊት በሁሉም የደንበኛ መለያዎች ላይ የይዘት ካላንደር እና የማህበረሰብ አስተዳደርን ትከታተላለች።",
+          "en": "Selamawit oversees content calendars and community management across all client accounts. She previously ran social media for a fashion retail brand in Addis Ababa."
+        },
+        "fullName": "Selamawit Fikru",
+        "role": {
+          "am": "የማህበራዊ ሚዲያ እና ይዘት ኃላፊ",
+          "en": "Head of Social Media & Content"
+        },
+        "socialLinks": [
+          {
+            "_key": "sf-instagram",
+            "_type": "socialLink",
+            "platform": "instagram",
+            "url": "https://instagram.com/selam.creates"
+          }
+        ]
+      },
+      {
+        "_key": "card-dawit-mulugeta",
+        "_type": "teamCard",
+        "bio": {
+          "am": "ዳዊት የቁልፍ ቃል ምርምር፣ ቴክኒካዊ ኤስኢኦ እና በጉግል እና ሜታ ላይ ማስታወቂያ ዘመቻዎችን ያስተዳድራል።",
+          "en": "Dawit manages keyword research, technical SEO, and ad campaigns across Google and Meta. He is Google Ads certified."
+        },
+        "fullName": "Dawit Mulugeta",
+        "role": {
+          "am": "ኤስኢኦ እና የተከፈለ ማስታወቂያ ስፔሻሊስት",
+          "en": "SEO & Paid Ads Specialist"
+        },
+        "socialLinks": [
+          {
+            "_key": "dm-linkedin",
+            "_type": "socialLink",
+            "platform": "linkedin",
+            "url": "https://linkedin.com/in/dawit-mulugeta"
+          }
+        ]
+      },
+      {
+        "_key": "card-liya-tadesse",
+        "_type": "teamCard",
+        "bio": {
+          "am": "ልያ ከቀላል የንግድ ገጾች እስከ የኢ-ኮሜርስ መደብሮች ድረስ የደንበኛ ድህረ ገጾችን ትገነባለች እና ትጠብቃለች።",
+          "en": "Liya builds and maintains client websites, from simple business sites to e-commerce stores integrated with local payment options."
+        },
+        "fullName": "Liya Tadesse",
+        "role": {
+          "am": "ድህረ ገጽ ገንቢ",
+          "en": "Web Developer"
+        },
+        "socialLinks": [
+          {
+            "_key": "lt-linkedin",
+            "_type": "socialLink",
+            "platform": "linkedin",
+            "url": "https://linkedin.com/in/liya-tadesse-dev"
+          }
+        ]
+      },
+      {
+        "_key": "card-nathnael-girma",
+        "_type": "teamCard",
+        "bio": {
+          "am": "ናትናኤል ለተለያዩ ዘርፎች ደንበኞች የብራንድ ማንነቶችን፣ ማሸጊያዎችን እና የማስታወቂያ ንድፎችን ይነድፋል።",
+          "en": "Nathnael designs brand identities, packaging, and ad creative for clients across industries."
+        },
+        "fullName": "Nathnael Girma",
+        "role": {
+          "am": "ግራፊክ ዲዛይነር",
+          "en": "Graphic Designer"
+        },
+        "socialLinks": [
+          {
+            "_key": "ng-instagram",
+            "_type": "socialLink",
+            "platform": "instagram",
+            "url": "https://instagram.com/nate.designs.et"
+          }
+        ]
+      },
+      {
+        "_key": "card-rahel-amanuel",
+        "_type": "teamCard",
+        "bio": {
+          "am": "ማካተት ከተጠናቀቀ በኋላ ራሔል ለደንበኞች ዋና የመገናኛ ነጥብ ናት።",
+          "en": "Rahel is the main point of contact for clients once onboarding is complete, making sure monthly reports and deadlines stay on track."
+        },
+        "fullName": "Rahel Amanuel",
+        "role": {
+          "am": "የደንበኛ መለያ አስተዳዳሪ",
+          "en": "Client Account Manager"
+        },
+        "socialLinks": [
+          {
+            "_key": "ra-linkedin",
+            "_type": "socialLink",
+            "platform": "linkedin",
+            "url": "https://linkedin.com/in/rahel-amanuel"
+          }
+        ]
+      }
+    ],
+    "displayMode": "homepage",
+    "enabled": true,
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "እኛ የኢትዮጵያ ንግዶች እንዲያድጉ ለመርዳት ፍቅር ያላቸው የዲጂታል ማርኬቲንግ ባለሙያዎች ቡድን ነን። እያንዳንዳችን ልዩ እውቀት እናመጣለን።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "We're a team of digital marketing professionals passionate about helping Ethiopian businesses grow. Each of us brings unique expertise to the table."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "ቡድን",
+      "en": "Team"
+    },
+    "navPriority": 14,
+    "sectionSubtitle": {
+      "am": "በአዲስ አበባ የተመሰረተ ትንሽ እና ያተኮረ ቡድን",
+      "en": "A small, focused team based in Addis Ababa, working with clients across Ethiopia"
+    },
+    "sectionTitle": {
+      "am": "ቡድኑን ይተዋወቁ",
+      "en": "Meet the Team"
+    }
+  },
+  "testimonialsSection": {
+    "_createdAt": "2026-08-11T18:12:01Z",
+    "_id": "testimonialsSection",
+    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_type": "testimonialsSection",
+    "_updatedAt": "2026-08-15T04:05:45Z",
+    "anchorId": "testimonials",
+    "cards": [
+      {
+        "_key": "card-meron-alemayehu",
+        "_type": "testimonialCard",
+        "clientName": "Meron Alemayehu",
+        "company": "Genet Hills Resort",
+        "location": "Hawassa",
+        "position": {
+          "am": "ዋና ስራ አስኪያጅ",
+          "en": "General Manager"
+        },
+        "quote": {
+          "am": "ከዘመን ዲጂታል ጋር ከመስራታችን በፊት አብዛኞቹ እንግዶቻችን በአጋጣሚ ያገኙን ነበር። አሁን የቅዳሜ እሁድ ቦታ ማስያዞቻችን በቀጥታ ከኢንስታግራም እና ፌስቡክ ማስታወቂያዎች ይመጣሉ።",
+          "en": "Before working with Zemen Digital, most of our guests found us by chance. Now our weekend bookings come directly from Instagram and Facebook ads."
+        }
+      },
+      {
+        "_key": "card-tewodros-girma",
+        "_type": "testimonialCard",
+        "clientName": "Dr. Tewodros Girma",
+        "company": "Selam Family Clinic",
+        "location": "Addis Ababa",
+        "position": {
+          "am": "የህክምና ዳይሬክተር",
+          "en": "Medical Director"
+        },
+        "quote": {
+          "am": "ከዚህ በፊት ድህረ ገጽ እንኳን አልነበረንም። ከጀመርንበት ጥቂት ወራት በኋላ ታካሚዎች በጉግል እንዳገኙን መንገር ጀመሩ።",
+          "en": "We didn't even have a website before. Within a few months of launching, patients started telling us they found us on Google."
+        }
+      },
+      {
+        "_key": "card-yordanos-tesfaye",
+        "_type": "testimonialCard",
+        "clientName": "Yordanos Tesfaye",
+        "company": "Blue Nile Academy",
+        "location": "Bahir Dar",
+        "position": {
+          "am": "የትምህርት ቤት ዳይሬክተር",
+          "en": "School Director"
+        },
+        "quote": {
+          "am": "የምዝገባ ዘመቻችን ከየትኛውም ዓመት በበለጠ ፍጥነት ክፍሎችን ሞላ። የትኞቹ መልዕክቶች ከወላጆች ጋር እንደሚሰሩ እንድንረዳ ረድተውናል።",
+          "en": "Our enrollment campaign filled classes faster than any year before. They didn't just run ads — they helped us understand which messages actually worked with parents."
+        }
+      },
+      {
+        "_key": "card-getachew-bekele",
+        "_type": "testimonialCard",
+        "clientName": "Getachew Bekele",
+        "company": "Adama Auto Parts",
+        "location": "Adama",
+        "position": {
+          "am": "ባለቤት",
+          "en": "Owner"
+        },
+        "quote": {
+          "am": "የቴሌግራም ትዕዛዞቻችን ከምንም ወደ ትክክለኛ የዕለት ተዕለት ሽያጭ ክፍል ተቀየሩ። ፍጥነት ለማየት ጥቂት ወራት ወሰደ ግን ተጠባባቂ ነበር።",
+          "en": "Our Telegram orders went from almost nothing to a real part of our daily sales. It took a couple of months to see momentum, but it was worth the wait."
+        }
+      },
+      {
+        "_key": "card-selamawit-hagos",
+        "_type": "testimonialCard",
+        "clientName": "Selamawit Hagos",
+        "company": "Hiwot Relief Organization",
+        "location": "Mekelle",
+        "position": {
+          "am": "የፕሮግራም አስተባባሪ",
+          "en": "Program Coordinator"
+        },
+        "quote": {
+          "am": "እንደ መንግስታዊ ያልሆነ ድርጅት፣ ድህረ ገጻችን አጋሮቻችን ያላቸውን እምነት እንዲያንጸባርቅ ያስፈልገን ነበር።",
+          "en": "As an NGO, we needed our website to reflect the trust our partners place in us. The team took time to understand our reporting requirements, not just design preferences."
+        }
+      },
+      {
+        "_key": "card-nuru-ahmed",
+        "_type": "testimonialCard",
+        "clientName": "Nuru Ahmed",
+        "company": "Harar Coffee House",
+        "location": "Dire Dawa",
+        "position": {
+          "am": "መስራች",
+          "en": "Founder"
+        },
+        "quote": {
+          "am": "አዲሱ ብራንዲንጋችን ሰዎች በበለጠ ቁም ነገር እንዲይዙን አድርጓል፣ መደበኛ ደንበኞች እንኳን ለውጡን አስተውለዋል።",
+          "en": "Our new branding made people take us more seriously, even regular customers noticed the change. The photos alone made our products look worth the price."
+        }
+      },
+      {
+        "_key": "card-hana-solomon",
+        "_type": "testimonialCard",
+        "clientName": "Hana Solomon",
+        "company": "Sunrise Real Estate",
+        "location": "Addis Ababa",
+        "position": {
+          "am": "የማርኬቲንግ ስራ አስኪያጅ",
+          "en": "Marketing Manager"
+        },
+        "quote": {
+          "am": "ነገር ካልሰራ ከመክፈል ይልቅ ታማኝ ናቸው። ይህ አይነት ቀጥተኝነት ብርቅ ነው።",
+          "en": "They're honest when something isn't working instead of just billing us. That kind of straightforwardness is rare and it's why we've stayed for over a year."
+        }
+      }
+    ],
+    "displayMode": "homepage",
+    "enabled": true,
+    "introBody": {
+      "am": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "የኛን ቃል አትውሰዱ። በኢትዮጵያ ውስጥ ያሉ የንግድ ባለቤቶች ከእኛ ጋር ስለመስራት የሚሉት ነገር ይኸውና።"
+            }
+          ]
+        }
+      ],
+      "en": [
+        {
+          "_type": "block",
+          "children": [
+            {
+              "_type": "span",
+              "text": "Don't take our word for it. Here's what business owners across Ethiopia have to say about working with us."
+            }
+          ]
+        }
+      ]
+    },
+    "navLabel": {
+      "am": "ምስክርነቶች",
+      "en": "Testimonials"
+    },
+    "navPriority": 16,
+    "sectionSubtitle": {
+      "am": "በኢትዮጵያ ውስጥ ካሉ የንግድ ባለቤቶች የተሰጡ አስተያየቶች",
+      "en": "Feedback from business owners we've worked with across Ethiopia"
+    },
+    "sectionTitle": {
+      "am": "ደንበኞቻችን የሚሉት",
+      "en": "What Our Clients Say"
+    }
+  }
+}
