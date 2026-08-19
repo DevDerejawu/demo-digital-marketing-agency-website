@@ -8,7 +8,7 @@ import { FooterHours } from './FooterHours';
 import { FooterSocial } from './FooterSocial';
 import { FooterNav } from './FooterNav';
 import { FooterBottom } from './FooterBottom';
-import { footer } from 'framer-motion/client';
+
 
 export function Footer() {
   const { language } = useAppContext();
