@@ -1,4 +1,4 @@
-import type{ UseFormRegister } from 'react-hook-form';
+import type { UseFormRegister } from 'react-hook-form';
 import { getLocalizedText } from '../../../lib/locale';
 import { useAppContext } from '../../../context/AppContext';
 import { combineValidationRules } from '../../../lib/combineValidationRules';
@@ -14,12 +14,14 @@ interface FormSelectProps {
 }
 
 export function FormSelect({ field, register, error, label, placeholder, helpText }: FormSelectProps) {
-  const {language} = useAppContext()
-  const rules = combineValidationRules(field.validations? field.validations : [], language);
+  const { language } = useAppContext();
+  const rules = combineValidationRules(field.validations ? field.validations : [], language);
   const options = field.options || [];
 
+  const colSpan = field.width === 'half' ? 'md:col-span-1' : 'md:col-span-2';
+
   return (
-    <div className={field.width === 'half' ? 'md:col-span-1' : 'md:col-span-2'}>
+    <div className={`col-span-2 ${colSpan}`}>
       <label htmlFor={field.fieldName} className="block text-sm font-medium mb-1">
         {label} {field.required && <span className="text-destructive">*</span>}
       </label>

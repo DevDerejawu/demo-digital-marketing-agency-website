@@ -14,6 +14,12 @@
   </url>
   
   <url>
+    <loc>http://localhost:5173#</loc>
+    <priority>0.5</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+  
+  <url>
     <loc>http://localhost:5173/blog</loc>
     <priority>0.5</priority>
     <changefreq>weekly</changefreq>

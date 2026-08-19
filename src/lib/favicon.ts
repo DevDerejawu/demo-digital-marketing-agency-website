@@ -7,5 +7,5 @@ export function getFaviconUrl(): string | null {
   
   if (!logo) return null;
   
-  return getImageUrl(logo, { width: 32, quality: 100 });
+  return getImageUrl(logo);
 }

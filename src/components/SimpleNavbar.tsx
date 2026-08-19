@@ -12,8 +12,8 @@ export function SimpleNavbar() {
 
   // Get logo image
   const logo = settings?.logo;
-  const logoUrl = logo ? getImageUrl(logo, { width: 150, quality: 90 }) : null;
-
+  const logoUrl = logo ? getImageUrl(logo) : null;
+  
   return (
     <nav className="border-b bg-background sticky top-0 z-50">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">

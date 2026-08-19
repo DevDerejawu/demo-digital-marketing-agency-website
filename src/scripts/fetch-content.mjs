@@ -3,7 +3,7 @@ import { writeFileSync, mkdirSync } from 'fs';
 import { dirname } from 'path';
 import { fileURLToPath } from 'url';
 import 'dotenv/config'; 
-
+import { downloadAllImages } from './download-images.mjs';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
@@ -14,6 +14,9 @@ const client = createClient({
   apiVersion: '2024-01-01',
   useCdn: false,
 });
+
+
+
 
 // Combined GROQ query fetching all content in one request
 const ALL_CONTENT_QUERY = `{
@@ -31,8 +34,282 @@ const ALL_CONTENT_QUERY = `{
   "teamSection": *[_id == "teamSection"][0],
   "faqSection": *[_id == "faqSection"][0],
   "blogSection": *[_id == "blogSection"][0],
-  "policySection": *[_id == "policySection"][0]
+  "policySection": *[_id == "policySection"][0],
+  "allImageRefs": (
+  // ============================================
+  // SITE SETTINGS
+  // ============================================
+  *[_id == "siteSettings"]{
+    "images": [
+      {
+        "docId": "siteSettings",
+        "field": "logo",
+        "image": logo.image.asset._ref,
+        "hotspot": logo.image.hotspot,
+        "crop": logo.image.crop
+      },
+      {
+        "docId": "siteSettings",
+        "field": "seo",
+        "image": seo.ogImage.image.asset._ref,
+        "hotspot": seo.ogImage.image.hotspot,
+        "crop": seo.ogImage.image.crop
+      }
+    ][defined(image)]
+  }[0].images +
+
+  // ============================================
+  // HERO
+  // ============================================
+  *[_id == "hero"]{
+    "images": [
+      {
+        "docId": "hero",
+        "field": "backgroundImage",
+        "image": backgroundImage.image.asset._ref,
+        "hotspot": backgroundImage.image.hotspot,
+        "crop": backgroundImage.image.crop
+      }
+    ][defined(image)]
+  }[0].images +
+
+  // ============================================
+  // ABOUT
+  // ============================================
+  *[_id == "about"]{
+    "images": [
+      {
+        "docId": "about",
+        "field": "image",
+        "image": image.image.asset._ref,
+        "hotspot": image.image.hotspot,
+        "crop": image.image.crop
+      },
+      {
+        "docId": "about",
+        "field": "seo",
+        "image": seo.ogImage.image.asset._ref,
+        "hotspot": seo.ogImage.image.hotspot,
+        "crop": seo.ogImage.image.crop
+      }
+    ][defined(image)]
+  }[0].images +
+
+  // ============================================
+  // CONTACT
+  // ============================================
+  *[_id == "contact"]{
+    "images": [
+      {
+        "docId": "contact",
+        "field": "seo",
+        "image": seo.ogImage.image.asset._ref,
+        "hotspot": seo.ogImage.image.hotspot,
+        "crop": seo.ogImage.image.crop
+      }
+    ][defined(image)]
+  }[0].images +
+
+  // ============================================
+  // SERVICES SECTION
+  // ============================================
+  *[_id == "servicesSection"]{
+    "images": (
+      cards[]{
+        "docId": "servicesSection",
+        "field": "cards",
+        "image": image.image.asset._ref,
+        "hotspot": image.image.hotspot,
+        "crop": image.image.crop
+      } + [
+        {
+          "docId": "servicesSection",
+          "field": "seo",
+          "image": seo.ogImage.image.asset._ref,
+          "hotspot": seo.ogImage.image.hotspot,
+          "crop": seo.ogImage.image.crop
+        }
+      ]
+    )[defined(image)]
+  }[0].images +
+
+  // ============================================
+  // FEATURES SECTION
+  // ============================================
+  *[_id == "featuresSection"]{
+    "images": [
+      {
+        "docId": "featuresSection",
+        "field": "seo",
+        "image": seo.ogImage.image.asset._ref,
+        "hotspot": seo.ogImage.image.hotspot,
+        "crop": seo.ogImage.image.crop
+      }
+    ][defined(image)]
+  }[0].images +
+
+  // ============================================
+  // PRICING SECTION
+  // ============================================
+  *[_id == "pricingSection"]{
+    "images": [
+      {
+        "docId": "pricingSection",
+        "field": "seo",
+        "image": seo.ogImage.image.asset._ref,
+        "hotspot": seo.ogImage.image.hotspot,
+        "crop": seo.ogImage.image.crop
+      }
+    ][defined(image)]
+  }[0].images +
+
+  // ============================================
+  // PORTFOLIO SECTION
+  // ============================================
+  *[_id == "portfolioSection"]{
+    "images": (
+      cards[]{
+        "docId": "portfolioSection",
+        "field": "cards",
+        "image": image.image.asset._ref,
+        "hotspot": image.image.hotspot,
+        "crop": image.image.crop
+      } + [
+        {
+          "docId": "portfolioSection",
+          "field": "seo",
+          "image": seo.ogImage.image.asset._ref,
+          "hotspot": seo.ogImage.image.hotspot,
+          "crop": seo.ogImage.image.crop
+        }
+      ]
+    )[defined(image)]
+  }[0].images +
+
+  // ============================================
+  // TESTIMONIALS SECTION
+  // ============================================
+  *[_id == "testimonialsSection"]{
+    "images": (
+      cards[]{
+        "docId": "testimonialsSection",
+        "field": "cards",
+        "image": avatar.image.asset._ref,
+        "hotspot": avatar.image.hotspot,
+        "crop": avatar.image.crop
+      } + [
+        {
+          "docId": "testimonialsSection",
+          "field": "seo",
+          "image": seo.ogImage.image.asset._ref,
+          "hotspot": seo.ogImage.image.hotspot,
+          "crop": seo.ogImage.image.crop
+        }
+      ]
+    )[defined(image)]
+  }[0].images +
+
+  // ============================================
+  // TEAM SECTION
+  // ============================================
+  *[_id == "teamSection"]{
+    "images": (
+      cards[]{
+        "docId": "teamSection",
+        "field": "cards",
+        "image": photo.image.asset._ref,
+        "hotspot": photo.image.hotspot,
+        "crop": photo.image.crop
+      } + [
+        {
+          "docId": "teamSection",
+          "field": "seo",
+          "image": seo.ogImage.image.asset._ref,
+          "hotspot": seo.ogImage.image.hotspot,
+          "crop": seo.ogImage.image.crop
+        }
+      ]
+    )[defined(image)]
+  }[0].images +
+
+  // ============================================
+  // FAQ SECTION
+  // ============================================
+  *[_id == "faqSection"]{
+    "images": [
+      {
+        "docId": "faqSection",
+        "field": "seo",
+        "image": seo.ogImage.image.asset._ref,
+        "hotspot": seo.ogImage.image.hotspot,
+        "crop": seo.ogImage.image.crop
+      }
+    ][defined(image)]
+  }[0].images +
+
+  // ============================================
+  // BLOG SECTION
+  // ============================================
+  *[_id == "blogSection"]{
+    "images": (
+      cards[]{
+        "docId": "blogSection",
+        "field": "blogCover",
+        "image": coverImage.image.asset._ref,
+        "hotspot": coverImage.image.hotspot,
+        "crop": coverImage.image.crop
+      } + 
+      cards[]{
+        "docId": "blogSection",
+        "field": "authorPhoto",
+        "image": author.photo.image.asset._ref,
+        "hotspot": author.photo.image.hotspot,
+        "crop": author.photo.image.crop
+      } + 
+      [
+        {
+          "docId": "blogSection",
+          "field": "seo",
+          "image": seo.ogImage.image.asset._ref,
+          "hotspot": seo.ogImage.image.hotspot,
+          "crop": seo.ogImage.image.crop
+        }
+      ]
+    )[defined(image)]
+  }[0].images +
+
+  // ============================================
+  // POLICY SECTION
+  // ============================================
+  *[_id == "policySection"]{
+    "images": [
+      {
+        "docId": "policySection",
+        "field": "seo",
+        "image": seo.ogImage.image.asset._ref,
+        "hotspot": seo.ogImage.image.hotspot,
+        "crop": seo.ogImage.image.crop
+      }
+    ][defined(image)]
+  }[0].images +
+
+  // ============================================
+  // LEAD FORM
+  // ============================================
+  *[_id == "leadForm"]{
+    "images": [
+      {
+        "docId": "leadForm",
+        "field": "seo",
+        "image": seo.ogImage.image.asset._ref,
+        "hotspot": seo.ogImage.image.hotspot,
+        "crop": seo.ogImage.image.crop
+      }
+    ][defined(image)]
+  }[0].images
+)[defined(@)]
 }`;
+
 
 // REQUIRED documents - build FAILS if any are missing
 const REQUIRED_KEYS = [
@@ -63,7 +340,7 @@ async function fetchContent() {
   console.log(`   Dataset: ${client.config().dataset}`);
 
   try {
-    const data = await client.fetch(ALL_CONTENT_QUERY);
+    const {allImageRefs, ...data}= await client.fetch(ALL_CONTENT_QUERY);
 
     // ============================================
     // STEP 1: Validate REQUIRED documents
@@ -228,6 +505,10 @@ if (missingRequired.length > 0) {
 
     console.log(`\n📁 Content written to: ${outputPath}`);
 
+    if (allImageRefs && allImageRefs.length > 0) {
+      await downloadAllImages(allImageRefs);
+    }
+
   } catch (error) {
     console.error('\n❌❌❌ BUILD FAILED: Failed to fetch content from Sanity ❌❌❌');
     if (error instanceof Error) {
@@ -236,6 +517,7 @@ if (missingRequired.length > 0) {
         console.error(`   Stack: ${error.stack}`);
       }
     }
+
     console.error('\nPossible causes:');
     console.error('   - Invalid project ID or dataset');
     console.error('   - Network connection issues');
@@ -245,5 +527,7 @@ if (missingRequired.length > 0) {
     process.exit(1);
   }
 }
+
+
 
 fetchContent();

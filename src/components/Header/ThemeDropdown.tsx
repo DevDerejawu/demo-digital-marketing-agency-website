@@ -65,7 +65,7 @@ export function ThemeDropdown({ theme, setTheme, language }: ThemeDropdownProps)
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="text-sm hover:text-primary transition flex items-center gap-1"
+        className="text-sm hover:text-primary cursor-pointer transition flex items-center gap-1"
       >
         <currentTheme.icon size={18}/>
         <svg
@@ -94,7 +94,7 @@ export function ThemeDropdown({ theme, setTheme, language }: ThemeDropdownProps)
                   setTheme(t.value);
                   setIsOpen(false);
                 }}
-                className={`w-full text-left px-4 py-2 text-sm hover:bg-muted transition flex items-center gap-2 ${
+                className={`w-full cursor-pointer text-left px-4 py-2 text-sm hover:bg-muted transition flex items-center gap-2 ${
                   theme === t.value ? 'text-primary font-medium' : ''
                 }`}
               >

@@ -5,9 +5,10 @@ interface NavLinkProps {
   item: ReturnedLinkType;
   label: string;
   className?: string;
+  onClick?: () => void;
 }
 
-export function NavLink({ item, label, className = '' }: NavLinkProps) {
+export function NavLink({ item, label, className = '', onClick }: NavLinkProps) {
   const displayLabel = label.length > 15 
     ? `${label.slice(0, 15)}...` 
     : label;
@@ -23,6 +24,7 @@ export function NavLink({ item, label, className = '' }: NavLinkProps) {
         // Update URL without causing page reload
         window.history.pushState(null, '', `/#${id}`);
       }
+      if (onClick) onClick(); // ← Call onClick after anchor scroll
     };
 
     return (
@@ -37,10 +39,15 @@ export function NavLink({ item, label, className = '' }: NavLinkProps) {
   }
 
   // For subpage links, use React Router's Link
+  const handleSubpageClick = () => {
+    if (onClick) onClick();
+  };
+
   return (
     <Link
       to={item.href}
       className={`text-sm hover:text-primary transition ${className}`}
+      onClick={handleSubpageClick}
     >
       {displayLabel}
     </Link>

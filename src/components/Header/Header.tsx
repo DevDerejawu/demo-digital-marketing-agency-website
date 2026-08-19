@@ -34,7 +34,7 @@ export function Header() {
 
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="p-2 hover:bg-muted rounded-lg transition"
+            className="p-2 cursor-pointer hover:bg-muted rounded-lg transition"
             aria-label="Toggle menu"
           >
             <svg

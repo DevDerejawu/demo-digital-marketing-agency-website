@@ -8,6 +8,7 @@ import { FooterHours } from './FooterHours';
 import { FooterSocial } from './FooterSocial';
 import { FooterNav } from './FooterNav';
 import { FooterBottom } from './FooterBottom';
+import { footer } from 'framer-motion/client';
 
 export function Footer() {
   const { language } = useAppContext();
@@ -32,10 +33,13 @@ export function Footer() {
   // Filter nav links for footer (exclude Home, show only sections)
   const footerNavLinks = navLinks.filter((item) => item.href !== '/');
 
+  const classes = footerNavLinks.length >= 6 ? 'col-span-2' :  'sm:col-span-1';
+  const contClasses = footerNavLinks.length >= 6 ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8":"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8";
+
   return (
     <footer className="bg-muted/50 border-t mt-auto">
       <div className="container mx-auto px-4 pt-12 md:pt-16">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+        <div className={contClasses}>
           {/* Brand - 1 column */}
           <FooterBrand
             agencyName={agencyName}
@@ -48,7 +52,7 @@ export function Footer() {
 
           {/* Quick Links - 2 columns */}
           {footerNavLinks.length > 0 && (
-            <div className="col-span-1 sm:col-span-2">
+            <div className={classes}>
               <FooterNav navLinks={footerNavLinks} />
             </div>
           )}

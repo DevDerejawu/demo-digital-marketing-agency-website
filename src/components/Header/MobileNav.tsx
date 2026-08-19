@@ -1,8 +1,9 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { NavLink } from './NavLink';
-import { LanguageToggle } from './LanguageToggle';
 import { type ReturnedLinkType } from '../../utils/linkResolver';
 import type { Theme } from './types';
+import { THEMES } from './ThemeDropdown';
+
 
 interface MobileNavProps {
   isOpen: boolean;
@@ -15,12 +16,6 @@ interface MobileNavProps {
   onClose: () => void;
 }
 
-const THEMES = [
-  { value: 'light' as const, label: { en: 'Light', am: 'ብርሃን' }, icon: '☀️' },
-  { value: 'dark' as const, label: { en: 'Dark', am: 'ጨለማ' }, icon: '🌙' },
-  { value: 'mint' as const, label: { en: 'Mint', am: 'ሚንት' }, icon: '🌿' },
-  { value: 'royal' as const, label: { en: 'Royal', am: 'ሮያል' }, icon: '👑' },
-];
 
 export function MobileNav({
   isOpen,
@@ -28,7 +23,6 @@ export function MobileNav({
   theme,
   setTheme,
   language,
-  setLanguage,
   homeLabel,
   onClose,
 }: MobileNavProps) {
@@ -43,49 +37,54 @@ export function MobileNav({
           className="md:hidden border-t bg-background"
         >
           <div className="container mx-auto px-4 py-4 flex flex-col gap-3">
-            {/* Home */}
-            <NavLink
-              item={{ href: '/', label: { en: homeLabel, am: homeLabel }, isAnchor: false, priority: 0 }}
-              label={homeLabel}
-              className="py-1"
-            />
-
-            {/* All nav items */}
-            {navItems.map((item) => (
-              <NavLink
-                key={item.href}
-                item={item}
-                label={language === 'am' ? item.label.am || item.label.en : item.label.en}
-                className="py-1"
-              />
-            ))}
-
-            {/* Separator */}
-            <div className="border-t my-2" />
-
-            {/* Theme options */}
-            <div className="flex gap-2 flex-wrap">
+            {/* Theme options - at the top, spanning full width */}
+            <div className="grid grid-cols-2 gap-2">
               {THEMES.map((t) => (
-                <button
-                  key={t.value}
+               <div 
+               key={t.value}
                   onClick={() => {
                     setTheme(t.value);
                     onClose();
                   }}
-                  className={`px-3 py-1 text-sm rounded border transition ${
+                  className={`px-3 py-2 flex items-center gap-2 text-sm rounded cursor-pointer border transition ${
                     theme === t.value
-                      ? 'bg-primary text-primary-foreground border-primary'
+                      ? 'bg-primary text-primary-foreground cursor-pointer border-primary'
                       : 'hover:bg-muted'
                   }`}
+               >
+                {<t.icon size={18}/>}
+                 <button
+                  
                 >
-                  {t.icon} {language === 'am' ? t.label.am : t.label.en}
+                   {language === 'am' ? t.label.am : t.label.en}
                 </button>
+               </div>
               ))}
             </div>
 
-            {/* Language toggle */}
-            <div className="flex gap-2">
-              <LanguageToggle language={language} setLanguage={setLanguage} />
+            {/* Separator */}
+            <div className="border-t my-2" />
+
+            {/* Nav links - 2 columns */}
+            <div className="grid grid-cols-2 gap-1">
+              {/* Home */}
+              <NavLink
+                item={{ href: '/', label: { en: homeLabel, am: homeLabel }, isAnchor: false, priority: 0 }}
+                label={homeLabel}
+                onClick={onClose}  // ← Close menu on click
+                className="py-2 px-2 hover:bg-muted rounded transition"
+              />
+
+              {/* All nav items */}
+              {navItems.map((item) => (
+                <NavLink
+                  key={item.href}
+                  item={item}
+                  label={language === 'am' ? item.label.am ?? item.label.en : item.label.en}
+                  onClick={onClose}  // ← Close menu on click
+                  className="py-2 px-2 hover:bg-muted rounded transition"
+                />
+              ))}
             </div>
           </div>
         </motion.nav>

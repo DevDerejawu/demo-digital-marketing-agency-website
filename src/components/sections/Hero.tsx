@@ -15,7 +15,7 @@ export function Hero() {
   const headline = getLocalizedText(hero.headline, language);
   const subheadline = getLocalizedText(hero.subheadline, language);
   const backgroundImage = hero.backgroundImage
-    ? getImageUrl(hero.backgroundImage, { width: 1920, quality: 80 })
+    ? getImageUrl(hero.backgroundImage)
     : null;
   const trustBadges = hero.trustBadges || [];
 

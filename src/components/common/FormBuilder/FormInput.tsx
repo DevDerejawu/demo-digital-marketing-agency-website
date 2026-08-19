@@ -1,7 +1,8 @@
-import type{ UseFormRegister } from 'react-hook-form';
+import type { UseFormRegister } from 'react-hook-form';
 import { combineValidationRules } from '../../../lib/combineValidationRules';
 import { useAppContext } from '../../../context/AppContext';
 import type { FormField } from '../../../types/form';
+
 interface FormInputProps {
   field: FormField;
   register: UseFormRegister<any>;
@@ -13,10 +14,16 @@ interface FormInputProps {
 }
 
 export function FormInput({ field, register, error, label, placeholder, helpText, type = 'text' }: FormInputProps) {
-  const {language} = useAppContext()
-  const rules = combineValidationRules(field.validations? field.validations : [], language);
+  const { language } = useAppContext();
+  const rules = combineValidationRules(field.validations ? field.validations : [], language);
+
+  // Determine grid column span
+  // On mobile: always full width (col-span-2)
+  // On desktop: half = md:col-span-1, full = md:col-span-2
+  const colSpan = field.width === 'half' ? 'md:col-span-1' : 'md:col-span-2';
+
   return (
-    <div className={field.width === 'half' ? 'md:col-span-1' : 'md:col-span-2'}>
+    <div className={`col-span-2 ${colSpan}`}>
       <label htmlFor={field.fieldName} className="block text-sm font-medium mb-1">
         {label} {field.required && <span className="text-destructive">*</span>}
       </label>

@@ -36,7 +36,7 @@ export function MoreDropdown({ items, language }: MoreDropdownProps) {
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="text-sm hover:text-primary transition flex items-center gap-1"
+        className="text-sm cursor-pointer hover:text-primary transition flex items-center gap-1"
       >
         {label}
         <svg

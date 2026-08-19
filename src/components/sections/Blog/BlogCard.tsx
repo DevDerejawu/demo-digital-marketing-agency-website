@@ -17,9 +17,9 @@ export function BlogCard({ card, index, variant }: BlogCardProps) {
 
   const title = getLocalizedText(card.title, language);
   const excerpt = getLocalizedText(card.excerpt, language);
-  const coverImage = card.coverImage ? getImageUrl(card.coverImage, { width: 600, height: 400, quality: 75 }) : null;
+  const coverImage = card.coverImage ? getImageUrl(card.coverImage) : null;
   const authorName = card.author?.name;
-  const authorPhoto = card.author?.photo ? getImageUrl(card.author.photo, { width: 80, height: 80, quality: 80 }) : null;
+  const authorPhoto = card.author?.photo ? getImageUrl(card.author.photo) : null;
 
   // Format date
   const formattedDate = card.publishedAt

@@ -10,7 +10,7 @@ export function Logo({ agencyName }: LogoProps) {
   const settings = siteSettings();
   const logoImage = settings?.logo;
 
-  const logoUrl = logoImage ? getImageUrl(logoImage,{ width: 200, quality: 90 }) : null;
+  const logoUrl = logoImage ? getImageUrl(logoImage) : null;
 console.log('logoImage: ', logoImage)
 console.log('logoUrl: ', logoUrl)
   return (

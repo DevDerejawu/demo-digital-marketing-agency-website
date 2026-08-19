@@ -15,7 +15,7 @@ export function ServiceCard({ card, index, variant }: ServiceCardProps) {
   
   const title = getLocalizedText(card.title, language);
   const description = getLocalizedText(card.shortDescription, language);
-  const imageUrl = card.image ? getImageUrl(card.image, { width: 600, quality: 80 }) : null;
+  const imageUrl = card.image ? getImageUrl(card.image) : null;
   const IconComponent = getIcon(card.icon);
 
   // Card layout based on variant

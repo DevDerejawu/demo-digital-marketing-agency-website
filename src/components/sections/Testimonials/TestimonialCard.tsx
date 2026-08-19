@@ -16,14 +16,14 @@ export function TestimonialCard({ card, index, variant }: TestimonialCardProps) 
 
   const quote = getLocalizedText(card.quote, language);
   const position = card.position ? getLocalizedText(card.position, language) : undefined;
-  const avatarUrl = card.avatar ? getImageUrl(card.avatar, { width: 100, quality: 90 }) : null;
+  const avatarUrl = card.avatar ? getImageUrl(card.avatar) : null;
 
   return (
     <motion.div
       initial={{ opacity: 0, y: 30 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: index * 0.1, duration: 0.4 }}
-      className="bg-card border rounded-xl p-6 hover:shadow-lg transition-shadow"
+      className="bg-card border rounded-xl p-6 hover:shadow-lg transition-shadow p-6 m-2"
     >
       {/* Quote */}
       <p className={`text-muted-foreground ${isHomepage ? 'text-sm' : 'text-base'} italic mb-4`}>

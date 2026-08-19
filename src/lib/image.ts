@@ -1,31 +1,25 @@
-import type { ImageWithFallback } from "../types/image";
-interface ImageOptions {
-  width: number;
-  height?: number;
-  quality?: number;
+import type { ImageWithFallback } from '../types/image';
+
+// Helper to generate hotspot hash (same as download script)
+function getHotspotHash(hotspot: any): string {
+  if (!hotspot) return '';
+  const x = Math.round(hotspot.x * 100);
+  const y = Math.round(hotspot.y * 100);
+  const w = Math.round(hotspot.width * 100);
+  const h = Math.round(hotspot.height * 100);
+  return `-h${x}${y}${w}${h}`;
 }
 
-export function getImageUrl(image: ImageWithFallback, options: ImageOptions): string | null {
+export function getImageUrl(image: ImageWithFallback): string | null {
   if (!image) return null;
-
-  // External URL — ignore width/quality since we can't control it
   if (image.url) return image.url;
 
-  // Sanity upload → Cloudflare CDN
   if (image.image?.asset?._ref) {
     const ref = image.image.asset._ref;
-    const params = new URLSearchParams();
+    const hotspot = image.image?.hotspot;
 
-    // Width is required
-    params.set('w', String(options.width));
-
-    if (options.height) params.set('h', String(options.height));
-    if (options.quality) params.set('q', String(options.quality));
-
-    // Always add auto=format for optimization
-    params.set('auto', 'format');
-
-    return `/images/${ref}?${params.toString()}`;
+    const hotspotHash = getHotspotHash(hotspot);
+    return `/images/${ref}${hotspotHash}.webp`;
   }
 
   return null;

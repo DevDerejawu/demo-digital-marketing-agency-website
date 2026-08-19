@@ -17,7 +17,7 @@ export function AboutSection({ variant = 'homepage' }: AboutSectionProps) {
 
   const isHomepage = variant === 'homepage';
   const sectionPadding = isHomepage ? 'py-12 md:py-16' : 'py-8 md:py-12';
-  const imageUrl = section.image ? getImageUrl(section.image, { width: 1200, height: 600, quality: 85 }) : null;
+  const imageUrl = section.image ? getImageUrl(section.image) : null;
   const mission = section.mission ? getLocalizedText(section.mission, language) : undefined;
   const vision = section.vision ? getLocalizedText(section.vision, language) : undefined;
   const values = section.values || [];

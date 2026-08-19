@@ -2,15 +2,15 @@
   "about": {
     "_createdAt": "2026-08-09T18:37:43Z",
     "_id": "about",
-    "_rev": "oLTGrr33S8tFDLJrwuR5J6",
+    "_rev": "13s7MtNZvvD4MjiCgBXPQ7",
     "_system": {
       "base": {
         "id": "about",
-        "rev": "ZcflXs5FnlZqMizWLlbhDN"
+        "rev": "ZcflXs5FnlZqMizWLsWrw7"
       }
     },
     "_type": "about",
-    "_updatedAt": "2026-08-17T04:54:02Z",
+    "_updatedAt": "2026-08-17T10:07:15Z",
     "displayMode": "subpage",
     "enabled": true,
     "image": {
@@ -26,11 +26,11 @@
     "introBody": {
       "am": [
         {
-          "_key": "ZcflXs5FnlZqMizWLsOhHL",
+          "_key": "intro-am-1-block-1",
           "_type": "block",
           "children": [
             {
-              "_key": "ZcflXs5FnlZqMizWLsOhLl",
+              "_key": "intro-am-1-span-1",
               "_type": "span",
               "text": "ዘመን ዲጂታል በአዲስ አበባ የተመሰረተ ሙሉ አገልግሎት የዲጂታል ማርኬቲንግ ኤጀንሲ ነው። በኢትዮጵያ ውስጥ ያሉ ንግዶች የመስመር ላይ መገኘታቸውን እንዲያሳድጉ፣ ተጨማሪ ደንበኞችን እንዲስቡ እና ሊለኩ የሚችሉ ውጤቶችን እንዲያሳኩ እንረዳለን።"
             }
@@ -39,11 +39,11 @@
       ],
       "en": [
         {
-          "_key": "ZcflXs5FnlZqMizWLsOhQB",
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
-              "_key": "ZcflXs5FnlZqMizWLsOhUb",
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "Zemen Digital is a full-service digital marketing agency based in Addis Ababa, Ethiopia. We help businesses across the country grow their online presence, attract more customers, and achieve measurable results."
             }
@@ -156,9 +156,9 @@
   "blogSection": {
     "_createdAt": "2026-08-11T18:12:01Z",
     "_id": "blogSection",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "ZcflXs5FnlZqMizWLsWrw7",
     "_type": "blogSection",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-17T06:06:43Z",
     "cards": [
       {
         "_key": "card-social-media-tips",
@@ -707,9 +707,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "intro-am-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-am-1-span-1",
               "_type": "span",
               "text": "ከቡድናችን የቅርብ ጊዜ አዝማሚያዎችን፣ ስትራቴጂዎችን እና ግንዛቤዎችን ይከታተሉ። ንግድዎ እንዲያድግ ለመርዳት ተግባራዊ ምክሮችን እናካፍላለን።"
             }
@@ -718,9 +720,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "Stay updated with the latest trends, strategies, and insights from our team. We share practical advice to help your business grow."
             }
@@ -750,9 +754,15 @@
   "contact": {
     "_createdAt": "2026-08-09T18:37:43Z",
     "_id": "contact",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "ZcflXs5FnlZqMizWLsX2Gv",
+    "_system": {
+      "base": {
+        "id": "contact",
+        "rev": "ZcflXs5FnlZqMizWLsWrw7"
+      }
+    },
     "_type": "contact",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-17T06:08:35Z",
     "displayMode": "subpage",
     "enabled": true,
     "fields": [
@@ -846,9 +856,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "ZcflXs5FnlZqMizWLsX1d9",
           "_type": "block",
           "children": [
             {
+              "_key": "ZcflXs5FnlZqMizWLsX1hZ",
               "_type": "span",
               "text": "ከእኛ ጋር መገናኘት እንደምትፈልጉ እንደምንም እንመኛለን! ስለ አገልግሎቶቻችን ጥያቄ ካለዎት፣ ስለ ፕሮጀክት መወያየት ከፈለጉ፣ ወይም ሰላም ለማለት ከፈለጉ፣ ከዚህ በታች ባለው ቅጽ ወይም በእውቂያ መረጃችን ያግኙን።"
             }
@@ -857,9 +869,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "We'd love to hear from you! Whether you have a question about our services, want to discuss a project, or just want to say hello, reach out to us using the form below or through our contact details."
             }
@@ -902,9 +916,9 @@
   "faqSection": {
     "_createdAt": "2026-08-11T18:12:01Z",
     "_id": "faqSection",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "ZcflXs5FnlZqMizWLsWrw7",
     "_type": "faqSection",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-17T06:06:43Z",
     "cards": [
       {
         "_key": "card-how-long-results",
@@ -1290,9 +1304,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "intro-am-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-am-1-span-1",
               "_type": "span",
               "text": "ስለ አገልግሎቶቻችን፣ ዋጋ እና ሂደታችን በተደጋጋሚ ለሚጠየቁ ጥያቄዎች ፈጣን መልሶችን ያግኙ። የሚፈልጉትን ማግኘት ካልቻሉ በቀጥታ ያግኙን።"
             }
@@ -1301,9 +1317,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "Find quick answers to the most frequently asked questions about our services, pricing, and process. Can't find what you're looking for? Contact us directly."
             }
@@ -1332,9 +1350,9 @@
   "featuresSection": {
     "_createdAt": "2026-08-11T18:12:01Z",
     "_id": "featuresSection",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "ZcflXs5FnlZqMizWLsWrw7",
     "_type": "featuresSection",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-17T06:06:43Z",
     "anchorId": "features",
     "cards": [
       {
@@ -1421,9 +1439,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "intro-am-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-am-1-span-1",
               "_type": "span",
               "text": "የኢትዮጵያ ገበያ እና ልዩ እድሎቹን እንረዳለን። አቀራረባችን በግልጽነት፣ በሚለኩ ውጤቶች እና ለእድገትዎ ባለን ጥልቅ ቁርጠኝነት ላይ የተመሰረተ ነው።"
             }
@@ -1432,9 +1452,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "We understand the Ethiopian market and its unique opportunities. Our approach is built on transparency, measurable results, and a deep commitment to your growth."
             }
@@ -1473,15 +1495,15 @@
   "hero": {
     "_createdAt": "2026-08-09T18:37:43Z",
     "_id": "hero",
-    "_rev": "ZcflXs5FnlZqMizWLq5CyV",
+    "_rev": "JPu2OMa91xvY1y11jiy0G5",
     "_system": {
       "base": {
         "id": "hero",
-        "rev": "1CFIBthVKjIwygXndEIveS"
+        "rev": "ZcflXs5FnlZqMizWLsWrw7"
       }
     },
     "_type": "hero",
-    "_updatedAt": "2026-08-16T11:01:50Z",
+    "_updatedAt": "2026-08-17T10:02:45Z",
     "backgroundImage": {
       "_type": "imageWithFallback",
       "url": "https://images.unsplash.com/photo-1779896411954-9129882c996d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyOXx8fGVufDB8fHx8fA%3D%3D"
@@ -1491,9 +1513,9 @@
       "en": "Digital Marketing That Actually Grows Your Business"
     },
     "primaryCta": {
-      "bgVariant": "black",
+      "bgVariant": "primary",
       "internalTarget": {
-        "_ref": "policySection",
+        "_ref": "contact",
         "_type": "reference"
       },
       "label": {
@@ -1503,7 +1525,7 @@
       "linkType": "internal"
     },
     "secondaryCta": {
-      "bgVariant": "primary",
+      "bgVariant": "white",
       "internalTarget": {
         "_ref": "portfolioSection",
         "_type": "reference"
@@ -1551,9 +1573,9 @@
   "leadForm": {
     "_createdAt": "2026-08-11T18:12:01Z",
     "_id": "leadForm",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "ZcflXs5FnlZqMizWLsWrw7",
     "_type": "leadForm",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-17T06:06:43Z",
     "anchorId": "get-started",
     "displayMode": "homepage",
     "enabled": true,
@@ -1802,9 +1824,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "intro-am-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-am-1-span-1",
               "_type": "span",
               "text": "ከዚህ በታች ያለውን ቅጽ ይሙሉ እና ቡድናችን በአንድ የስራ ቀን ውስጥ ያገኝዎታል። ለንግድዎ የተሻለውን ዲጂታል ማርኬቲንግ ስትራቴጂ ለማወቅ እንረዳዎታለን።"
             }
@@ -1813,9 +1837,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "Fill out the form below and our team will get back to you within one business day. We'll help you figure out the best digital marketing strategy for your business."
             }
@@ -1848,9 +1874,9 @@
   "policySection": {
     "_createdAt": "2026-08-11T18:12:01Z",
     "_id": "policySection",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "ZcflXs5FnlZqMizWLsWrw7",
     "_type": "policySection",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-17T06:06:43Z",
     "cards": [
       {
         "_key": "card-privacy-policy",
@@ -2531,9 +2557,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "intro-am-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-am-1-span-1",
               "_type": "span",
               "text": "በግልጽነት እና ግልጽ ግንኙነት እናምናለን። ከደንበኞቻችን ጋር እንዴት እንደምንሰራ የሚቆጣጠሩ ፖሊሲዎቻችን ከዚህ በታች አሉ።"
             }
@@ -2542,9 +2570,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "We believe in transparency and clear communication. Below are our policies that govern how we work with our clients."
             }
@@ -2573,9 +2603,9 @@
   "portfolioSection": {
     "_createdAt": "2026-08-11T18:12:01Z",
     "_id": "portfolioSection",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "ZcflXs5FnlZqMizWLsWrw7",
     "_type": "portfolioSection",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-17T06:06:43Z",
     "cards": [
       {
         "_key": "card-genet-hills-resort",
@@ -2665,9 +2695,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "intro-am-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-am-1-span-1",
               "_type": "span",
               "text": "ከአካባቢ ጅምር እስከ የተቋቋሙ ብራንዶች፣ በኢትዮጵያ ውስጥ ያሉ ንግዶች ዲጂታል ግባቸውን እንዲያሳኩ ረድተናል።"
             }
@@ -2676,9 +2708,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "From local startups to established brands, we've helped businesses across Ethiopia achieve their digital goals."
             }
@@ -2707,9 +2741,9 @@
   "pricingSection": {
     "_createdAt": "2026-08-11T18:12:01Z",
     "_id": "pricingSection",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "ZcflXs5FnlZqMizWLsWrw7",
     "_type": "pricingSection",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-17T06:06:43Z",
     "anchorId": "pricing",
     "cards": [
       {
@@ -2910,9 +2944,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "intro-am-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-am-1-span-1",
               "_type": "span",
               "text": "ምንም ድብቅ ክፍያዎች የሉም፣ ምንም የረጅም ጊዜ ውሎች የሉም። ለንግድዎ የሚስማማውን እቅድ ይምረጡ እና እያደጉ ሲሄዱ ያስፋፉ።"
             }
@@ -2921,9 +2957,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "No hidden fees, no long-term contracts. Choose the plan that fits your business needs and scale as you grow."
             }
@@ -2948,9 +2986,9 @@
   "servicesSection": {
     "_createdAt": "2026-08-11T18:12:01Z",
     "_id": "servicesSection",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "ZcflXs5FnlZqMizWLsWrw7",
     "_type": "servicesSection",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-17T06:06:43Z",
     "anchorId": "services",
     "cards": [
       {
@@ -3057,9 +3095,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "intro-am-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-am-1-span-1",
               "_type": "span",
               "text": "ቡድናችን የአካባቢ ገበያ እውቀትን ከአለም አቀፍ ምርጥ ተሞክሮዎች ጋር ያጣምራል። እያንዳንዱ አገልግሎት የኢትዮጵያ ንግዶች በመስመር ላይ እንዲያድጉ ለመርዳት ተዘጋጅቷል።"
             }
@@ -3068,9 +3108,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "Our team combines local market knowledge with global best practices. Every service is tailored to help Ethiopian businesses grow online."
             }
@@ -3095,15 +3137,15 @@
   "siteSettings": {
     "_createdAt": "2026-08-09T18:37:43Z",
     "_id": "siteSettings",
-    "_rev": "oLTGrr33S8tFDLJrws3FaQ",
+    "_rev": "z26zPBOK8IxkuVDcN1ZW5e",
     "_system": {
       "base": {
         "id": "siteSettings",
-        "rev": "ZcflXs5FnlZqMizWLlbhDN"
+        "rev": "ZcflXs5FnlZqMizWLsWrw7"
       }
     },
     "_type": "siteSettings",
-    "_updatedAt": "2026-08-16T12:24:05Z",
+    "_updatedAt": "2026-08-17T10:03:14Z",
     "address": {
       "am": "ቦሌ መንገድ፣ ፍሬንድሽፕ ህንፃ፣ 4ኛ ፎቅ፣ አዲስ አበባ፣ ኢትዮጵያ",
       "en": "Bole Road, Friendship Building, 4th Floor, Addis Ababa, Ethiopia"
@@ -3227,9 +3269,15 @@
   "teamSection": {
     "_createdAt": "2026-08-11T18:12:01Z",
     "_id": "teamSection",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "5bY7FTG1xQc7mIOME1qJCB",
+    "_system": {
+      "base": {
+        "id": "teamSection",
+        "rev": "JPu2OMa91xvY1y11jjGArl"
+      }
+    },
     "_type": "teamSection",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-18T23:55:26Z",
     "anchorId": "team",
     "cards": [
       {
@@ -3237,12 +3285,36 @@
         "_type": "teamCard",
         "bio": {
           "am": "ዮሃንስ ዘመን ዲጂታልን በ2019 የጀመረው ለቴሌኮም ችርቻሮ ነጋዴ ማርኬቲንግ ላይ ለአምስት ዓመታት ካስተዳደረ በኋላ ነው።",
-          "en": "Yohannes started Zemen Digital in 2019 after five years managing marketing for a telecom retailer. He leads strategy and client relationships."
+          "en": "Derejawu started Zemen Digital in 2019 after five years managing marketing for a telecom retailer. He leads strategy and client relationships."
         },
-        "fullName": "Yohannes Desta",
+        "fullName": "Derejawu Baye",
+        "photo": {
+          "_type": "imageWithFallback",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-905549a1920be34b79cc6047353242df16ecb546-853x1280-jpg",
+              "_type": "reference"
+            },
+            "crop": {
+              "_type": "sanity.imageCrop",
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0.0394278558506573
+            },
+            "hotspot": {
+              "_type": "sanity.imageHotspot",
+              "height": 0.8009835803255408,
+              "width": 0.9070259687570487,
+              "x": 0.48309563068309985,
+              "y": 0.4399196460134277
+            }
+          }
+        },
         "role": {
           "am": "መስራች እና ስራ አስኪያጅ ዳይሬክተር",
-          "en": "Founder & Managing Director"
+          "en": "Founder & CEO"
         },
         "socialLinks": [
           {
@@ -3364,9 +3436,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "JPu2OMa91xvY1y11jjFemf",
           "_type": "block",
           "children": [
             {
+              "_key": "JPu2OMa91xvY1y11jjFeqW",
               "_type": "span",
               "text": "እኛ የኢትዮጵያ ንግዶች እንዲያድጉ ለመርዳት ፍቅር ያላቸው የዲጂታል ማርኬቲንግ ባለሙያዎች ቡድን ነን። እያንዳንዳችን ልዩ እውቀት እናመጣለን።"
             }
@@ -3375,9 +3449,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "We're a team of digital marketing professionals passionate about helping Ethiopian businesses grow. Each of us brings unique expertise to the table."
             }
@@ -3402,9 +3478,9 @@
   "testimonialsSection": {
     "_createdAt": "2026-08-11T18:12:01Z",
     "_id": "testimonialsSection",
-    "_rev": "ZcflXs5FnlZqMizWLlbhDN",
+    "_rev": "ZcflXs5FnlZqMizWLsWrw7",
     "_type": "testimonialsSection",
-    "_updatedAt": "2026-08-15T04:05:45Z",
+    "_updatedAt": "2026-08-17T06:06:43Z",
     "anchorId": "testimonials",
     "cards": [
       {
@@ -3518,9 +3594,11 @@
     "introBody": {
       "am": [
         {
+          "_key": "intro-am-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-am-1-span-1",
               "_type": "span",
               "text": "የኛን ቃል አትውሰዱ። በኢትዮጵያ ውስጥ ያሉ የንግድ ባለቤቶች ከእኛ ጋር ስለመስራት የሚሉት ነገር ይኸውና።"
             }
@@ -3529,9 +3607,11 @@
       ],
       "en": [
         {
+          "_key": "intro-en-1-block-1",
           "_type": "block",
           "children": [
             {
+              "_key": "intro-en-1-span-1",
               "_type": "span",
               "text": "Don't take our word for it. Here's what business owners across Ethiopia have to say about working with us."
             }

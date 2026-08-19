@@ -16,7 +16,7 @@ export function PortfolioCard({ card, index, variant }: PortfolioCardProps) {
   // Get first image for thumbnail
   const image = card.image;
   const imageUrl = image
-    ? getImageUrl(image, { width: 800, height: 500, quality: 80 })
+    ? getImageUrl(image)
     : null;
   const altText = card.clientName || "Portfolio image";
 

@@ -17,7 +17,7 @@ export function TeamCard({ card, index, variant }: TeamCardProps) {
 
   const role = getLocalizedText(card.role, language);
   const bio = card.bio ? getLocalizedText(card.bio, language) : undefined;
-  const photoUrl = card.photo ? getImageUrl(card.photo, { width: 400, quality: 85 }) : null;
+  const photoUrl = card.photo ? getImageUrl(card.photo) : null;
 
   // Platform icon mapping
   const getSocialIcon = (platform: string) => {

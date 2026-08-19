@@ -69,11 +69,11 @@ export function Seo({
   // Get OG image
   let ogImage = '';
   if (seo?.ogImage) {
-    ogImage = getImageUrl(seo.ogImage, { width: 1200, height: 630, quality: 85 }) || '';
+    ogImage = getImageUrl(seo.ogImage) || '';
   } else if (settings?.seo?.ogImage) {
-    ogImage = getImageUrl(settings.seo.ogImage, { width: 1200, height: 630, quality: 85 }) || '';
+    ogImage = getImageUrl(settings.seo.ogImage) || '';
   } else if (fallbackImage) {
-    ogImage = getImageUrl(fallbackImage, { width: 1200, height: 630, quality: 85 }) || '';
+    ogImage = getImageUrl(fallbackImage) || '';
   }
 
   // Get robots meta tags

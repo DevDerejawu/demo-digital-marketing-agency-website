@@ -17,9 +17,9 @@ export function LanguageToggle({ language, setLanguage }: LanguageToggleProps) {
         <button
           key={lang.value}
           onClick={() => setLanguage(lang.value)}
-          className={`px-2 py-1 text-xs rounded transition ${
+          className={`px-2 py-1 text-xs cursor-pointer rounded transition ${
             language === lang.value
-              ? 'bg-primary text-primary-foreground'
+              ? 'bg-primary cursor-pointer text-primary-foreground'
               : 'hover:bg-muted'
           }`}
         >

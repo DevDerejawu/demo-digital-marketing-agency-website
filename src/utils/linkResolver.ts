@@ -62,6 +62,10 @@ export function getLinkMetadata(content: ContentSection): ReturnedLinkType | nul
 
   const priority = content.navPriority ?? 10;
 
+  console.log('label:', label);
+  console.log("_type: ", content._type);
+  console.log('content: ', content);
+
   return {
     href,
     isAnchor,

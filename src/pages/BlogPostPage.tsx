@@ -96,13 +96,13 @@ export function BlogPostPage() {
   const title = getLocalizedText(post.title, language);
   const excerpt = getLocalizedText(post.excerpt, language);
   const coverImage = post.coverImage
-    ? getImageUrl(post.coverImage, { width: 1200, quality: 85 })
+    ? getImageUrl(post.coverImage)
     : null;
   const bodyBlocks =
     language === "am" && post.body.am ? post.body.am : post.body.en;
   const authorName = post.author?.name;
   const authorPhoto = post.author?.photo
-    ? getImageUrl(post.author.photo, { width: 100, quality: 90 })
+    ? getImageUrl(post.author.photo)
     : null;
 
   const formattedDate = post.publishedAt
