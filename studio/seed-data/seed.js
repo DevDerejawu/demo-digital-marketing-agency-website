@@ -49,7 +49,7 @@ function loadDocumentsFromDataDir() {
   const dataDir = __dirname
   const files = fs
     .readdirSync(dataDir)
-    .filter((file) => file.endsWith('.json'))
+    .filter((file) => file.endsWith('portfolio-section.json'))
     .sort() 
 
   if (files.length === 0) {
