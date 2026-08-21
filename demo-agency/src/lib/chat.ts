@@ -8,7 +8,7 @@ export async function sendChatMessage(
   contextMessages: ChatMessage[],
   language: 'en' | 'am'
 ): Promise<{ reply: string }> {
-  const response = await fetch('/api/chat', {
+  const response = await fetch('/chat/chat', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
