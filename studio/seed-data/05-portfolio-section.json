@@ -1,0 +1,115 @@
+[
+  {
+    "_id": "portfolioSection",
+  "_type": "portfolioSection",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "Our Work",
+    "am": "የስራ ናሙናዎቻችን"
+  },
+  "sectionSubtitle": {
+    "en": "Real projects, real results, for real Ethiopian businesses",
+    "am": "እውነተኛ ፕሮጀክቶች፣ እውነተኛ ውጤቶች"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "From local startups to established brands, we've helped businesses across Ethiopia achieve their digital goals."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "_key": "intro-am-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-am-1-span-1",
+            "text": "ከአካባቢ ጅምር እስከ የተቋቋሙ ብራንዶች፣ በኢትዮጵያ ውስጥ ያሉ ንግዶች ዲጂታል ግባቸውን እንዲያሳኩ ረድተናል።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "subpage",
+  "slug": {
+    "_type": "slug",
+    "current": "portfolio"
+  },
+  "navPriority": 3,
+  "navLabel": {
+    "en": "Portfolio",
+    "am": "ስራዎች"
+  },
+    "cards": [
+      {
+        "_key": "card-genet-hills-resort",
+        "_type": "portfolioCard",
+        "clientName": "Genet Hills Resort",
+        "industry": "Hospitality",
+        "location": "Hawassa",
+        "year": 2023,
+        "services": ["Social Media Marketing", "Paid Advertising", "Content Creation & Photography"],
+        "isFeatured": true
+      },
+      {
+        "_key": "card-selam-family-clinic",
+        "_type": "portfolioCard",
+        "clientName": "Selam Family Clinic",
+        "industry": "Healthcare",
+        "location": "Addis Ababa",
+        "year": 2022,
+        "services": ["Website Design & Development", "SEO (Search Engine Optimization)"],
+        "isFeatured": true
+      },
+      {
+        "_key": "card-blue-nile-academy",
+        "_type": "portfolioCard",
+        "clientName": "Blue Nile Academy",
+        "industry": "Education",
+        "location": "Bahir Dar",
+        "year": 2023,
+        "services": ["Paid Advertising", "Content Creation & Photography", "Social Media Marketing"],
+        "isFeatured": false
+      },
+      {
+        "_key": "card-adama-auto-parts",
+        "_type": "portfolioCard",
+        "clientName": "Adama Auto Parts",
+        "industry": "Retail",
+        "location": "Adama",
+        "year": 2024,
+        "services": ["Social Media Marketing", "Content Creation & Photography"],
+        "isFeatured": false
+      },
+      {
+        "_key": "card-hiwot-relief",
+        "_type": "portfolioCard",
+        "clientName": "Hiwot Relief Organization",
+        "industry": "NGO",
+        "location": "Mekelle",
+        "year": 2023,
+        "services": ["Website Design & Development", "Branding & Graphic Design", "Social Media Marketing"],
+        "isFeatured": false
+      },
+      {
+        "_key": "card-harar-coffee-house",
+        "_type": "portfolioCard",
+        "clientName": "Harar Coffee House",
+        "industry": "Restaurant/Cafe",
+        "location": "Dire Dawa",
+        "year": 2024,
+        "services": ["Branding & Graphic Design", "Content Creation & Photography", "Social Media Marketing"],
+        "isFeatured": true
+      }
+    ]
+  }
+]

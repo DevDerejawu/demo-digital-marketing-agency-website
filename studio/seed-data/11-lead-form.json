@@ -1,0 +1,175 @@
+[
+  {
+ "_id": "leadForm",
+  "_type": "leadForm",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "Get a Free Consultation",
+    "am": "ነፃ ምክክር ያግኙ"
+  },
+  "sectionSubtitle": {
+    "en": "Tell us about your business and goals",
+    "am": "ስለ ንግድዎ እና ግቦችዎ ይንገሩን"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "Fill out the form below and our team will get back to you within one business day. We'll help you figure out the best digital marketing strategy for your business."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "_key": "intro-am-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-am-1-span-1",
+            "text": "ከዚህ በታች ያለውን ቅጽ ይሙሉ እና ቡድናችን በአንድ የስራ ቀን ውስጥ ያገኝዎታል። ለንግድዎ የተሻለውን ዲጂታል ማርኬቲንግ ስትራቴጂ ለማወቅ እንረዳዎታለን።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "homepage",
+  "anchorId": "get-started",
+  "navPriority": 11,
+  "navLabel": {
+    "en": "Get Started",
+    "am": "ጀምር"
+  },
+  "formTitle": {
+    "en": "Get a Free Consultation",
+    "am": "ነፃ ምክክር ያግኙ"
+  },
+  "formSubtitle": {
+    "en": "Tell us a bit about your business and we'll get back to you within one business day.",
+    "am": "ስለ ንግድዎ ትንሽ ይንገሩን በአንድ የስራ ቀን ውስጥ እንመልስልዎታለን።"
+  },
+    
+  "fields": [
+    {
+      "_key": "field-fullName",
+      "_type": "formField",
+      "fieldName": "fullName",
+      "label": {"en": "Full Name", "am": "ሙሉ ስም"},
+      "placeholder": {"en": "e.g. Abebe Kebede", "am": "ለምሳሌ አበበ ከበደ"},
+      "fieldType": "text",
+      "required": true,
+      "width": "half",
+      "validations": ["min-length-2", "max-length-100"]
+    },
+    {
+      "_key": "field-businessName",
+      "_type": "formField",
+      "fieldName": "businessName",
+      "label": {"en": "Business Name", "am": "የንግድ ስም"},
+      "placeholder": {"en": "e.g. Genet Hills Resort", "am": "ለምሳሌ ገነት ሂልስ ሪዞርት"},
+      "fieldType": "text",
+      "required": false,
+      "width": "half",
+      "validations": ["min-length-2", "max-length-100"]
+    },
+    {
+      "_key": "field-phone",
+      "_type": "formField",
+      "fieldName": "phone",
+      "label": {"en": "Phone Number", "am": "ስልክ ቁጥር"},
+      "placeholder": {"en": "e.g. 0911 22 34 56", "am": "ለምሳሌ 0911 22 34 56"},
+      "fieldType": "tel",
+      "required": true,
+      "width": "half",
+      "validations": ["phone-ethiopia"]
+    },
+    {
+      "_key": "field-email",
+      "_type": "formField",
+      "fieldName": "email",
+      "label": {"en": "Email Address", "am": "ኢሜይል አድራሻ"},
+      "placeholder": {"en": "e.g. you@business.com", "am": "ለምሳሌ you@business.com"},
+      "fieldType": "email",
+      "required": false,
+      "width": "half",
+      "validations": ["email"]
+    },
+    {
+      "_key": "field-serviceInterest",
+      "_type": "formField",
+      "fieldName": "serviceInterest",
+      "label": {"en": "Service You're Interested In", "am": "የሚፈልጉት አገልግሎት"},
+      "fieldType": "select",
+      "options": [
+        {"_key": "opt-social", "_type": "localeString", "en": "Social Media Marketing", "am": "ማህበራዊ ሚዲያ ማርኬቲንግ"},
+        {"_key": "opt-seo", "_type": "localeString", "en": "SEO", "am": "ኤስኢኦ"},
+        {"_key": "opt-web", "_type": "localeString", "en": "Website Design & Development", "am": "ድህረ ገጽ ንድፍ እና ግንባታ"},
+        {"_key": "opt-ads", "_type": "localeString", "en": "Paid Advertising", "am": "የተከፈለ ማስታወቂያ"},
+        {"_key": "opt-branding", "_type": "localeString", "en": "Branding & Graphic Design", "am": "ብራንዲንግ እና ግራፊክ ዲዛይን"},
+        {"_key": "opt-content", "_type": "localeString", "en": "Content Creation & Photography", "am": "ይዘት ፍጠራ እና ፎቶግራፍ"},
+        {"_key": "opt-strategy", "_type": "localeString", "en": "Strategy & Consulting", "am": "ስትራቴጂ እና ምክክር"},
+        {"_key": "opt-notsure", "_type": "localeString", "en": "Not Sure Yet", "am": "እርግጠኛ አይደለሁም"}
+      ],
+      "required": true,
+      "width": "half"
+    },
+    {
+      "_key": "field-city",
+      "_type": "formField",
+      "fieldName": "city",
+      "label": {"en": "City", "am": "ከተማ"},
+      "fieldType": "select",
+      "options": [
+        {"_key": "opt-addis", "_type": "localeString", "en": "Addis Ababa", "am": "አዲስ አበባ"},
+        {"_key": "opt-bahirdar", "_type": "localeString", "en": "Bahir Dar", "am": "ባህር ዳር"},
+        {"_key": "opt-hawassa", "_type": "localeString", "en": "Hawassa", "am": "ሀዋሳ"},
+        {"_key": "opt-adama", "_type": "localeString", "en": "Adama", "am": "አዳማ"},
+        {"_key": "opt-diredawa", "_type": "localeString", "en": "Dire Dawa", "am": "ድሬዳዋ"},
+        {"_key": "opt-mekelle", "_type": "localeString", "en": "Mekelle", "am": "መቐለ"},
+        {"_key": "opt-other", "_type": "localeString", "en": "Other / Outside Ethiopia", "am": "ሌላ / ከኢትዮጵያ ውጭ"}
+      ],
+      "required": true,
+      "width": "half"
+    },
+    {
+      "_key": "field-message",
+      "_type": "formField",
+      "fieldName": "message",
+      "label": {"en": "Tell us about your business and goals", "am": "ስለ ንግድዎ እና ግቦችዎ ይንገሩን"},
+      "placeholder": {"en": "What are you hoping to achieve?", "am": "ምን ለማሳካት ተስፋ ያደርጋሉ?"},
+      "fieldType": "textarea",
+      "required": false,
+      "width": "full",
+      "validations": ["min-length-10", "max-length-500"]
+    },
+    {
+      "_key": "field-consent",
+      "_type": "formField",
+      "fieldName": "consent",
+      "label": {"en": "I agree to be contacted about my inquiry", "am": "ስለ ጥያቄዬ እንድገናኝ እስማማለሁ"},
+      "fieldType": "checkbox",
+      "required": true,
+      "width": "full"
+    }
+  ]
+,
+     "submitButtonLabel": {
+    "en": "Send Message",
+    "am": "መልዕክት ላክ"
+  },
+  "successMessage": { 
+    "en": "Thank you! Your message has been received. Our team will contact you within one business day.",
+    "am": "እናመሰግናለን! መልዕክትዎ ደርሶናል። ቡድናችን በአንድ የስራ ቀን ውስጥ ያገኝዎታል።"
+  },
+  "errorMessage": {
+    "en": "Something went wrong sending your message. Please try again or reach us directly by phone.",
+    "am": "መልዕክትዎን በመላክ ላይ ችግር ተፈጥሯል። እባክዎ እንደገና ይሞክሩ ወይም በስልክ ያግኙን።"
+  }
+  }
+]

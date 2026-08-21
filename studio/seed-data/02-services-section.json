@@ -1,0 +1,129 @@
+[
+  {
+  "_id": "servicesSection",
+  "_type": "servicesSection",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "What We Do",
+    "am": "የምንሰራው"
+  },
+  "sectionSubtitle": {
+    "en": "Practical digital marketing services built for the Ethiopian market",
+    "am": "ለኢትዮጵያ ገበያ የተዘጋጁ ተግባራዊ የዲጂታል ማርኬቲንግ አገልግሎቶች"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "Our team combines local market knowledge with global best practices. Every service is tailored to help Ethiopian businesses grow online."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "_key": "intro-am-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-am-1-span-1",
+            "text": "ቡድናችን የአካባቢ ገበያ እውቀትን ከአለም አቀፍ ምርጥ ተሞክሮዎች ጋር ያጣምራል። እያንዳንዱ አገልግሎት የኢትዮጵያ ንግዶች በመስመር ላይ እንዲያድጉ ለመርዳት ተዘጋጅቷል።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "homepage",
+  "anchorId": "services",
+  "navPriority": 2,
+  "navLabel": {
+    "en": "Services",
+    "am": "አገልግሎቶች"
+  },
+    "cards": [
+      {
+        "_key": "card-social-media-marketing",
+        "_type": "serviceCard",
+        "title": {"en": "Social Media Marketing", "am": "ማህበራዊ ሚዲያ ማርኬቲንግ"},
+        "icon": "share-2",
+        "shortDescription": {
+          "en": "Facebook, Instagram, and TikTok management that builds real engagement and turns followers into customers.",
+          "am": "እውነተኛ ተሳትፎ የሚገነባ እና ተከታዮችን ወደ ደንበኞች የሚቀይር የፌስቡክ፣ ኢንስታግራም እና ቲክቶክ አስተዳደር።"
+        },
+        "isFeatured": true
+      },
+      {
+        "_key": "card-seo",
+        "_type": "serviceCard",
+        "title": {"en": "SEO (Search Engine Optimization)", "am": "ኤስኢኦ (የፍለጋ ሞተር ማመቻቸት)"},
+        "icon": "search",
+        "shortDescription": {
+          "en": "Get found on Google when Ethiopian and international customers search for what you offer.",
+          "am": "ኢትዮጵያውያን እና አለም አቀፍ ደንበኞች የሚያቀርቡትን ነገር ሲፈልጉ በጉግል ላይ ይታዩ።"
+        },
+        "isFeatured": true
+      },
+      {
+        "_key": "card-website-design",
+        "_type": "serviceCard",
+        "title": {"en": "Website Design & Development", "am": "ድህረ ገጽ ንድፍ እና ግንባታ"},
+        "icon": "layout",
+        "shortDescription": {
+          "en": "Fast, mobile-friendly websites that represent your business professionally and convert visitors into leads.",
+          "am": "ንግድዎን በሙያዊ መልኩ የሚወክሉ እና ጎብኝዎችን ወደ ደንበኛ የሚቀይሩ ፈጣን፣ ለሞባይል ተስማሚ ድህረ ገጾች።"
+        },
+        "isFeatured": true
+      },
+      {
+        "_key": "card-paid-advertising",
+        "_type": "serviceCard",
+        "title": {"en": "Paid Advertising (Meta & Google Ads)", "am": "የተከፈለ ማስታወቂያ (ሜታ እና ጉግል አድስ)"},
+        "icon": "target",
+        "shortDescription": {
+          "en": "Data-driven ad campaigns on Facebook, Instagram, and Google that reach the right customers at the right cost.",
+          "am": "ትክክለኛዎቹን ደንበኞች በትክክለኛው ወጪ የሚደርሱ በፌስቡክ፣ ኢንስታግራም እና ጉግል ላይ ዳታ-ተኮር የማስታወቂያ ዘመቻዎች።"
+        },
+        "isFeatured": true
+      },
+      {
+        "_key": "card-branding-graphic-design",
+        "_type": "serviceCard",
+        "title": {"en": "Branding & Graphic Design", "am": "ብራንዲንግ እና ግራፊክ ዲዛይን"},
+        "icon": "pen-tool",
+        "shortDescription": {
+          "en": "Logos, brand guidelines, and visual identity that make your business look established and trustworthy.",
+          "am": "ንግድዎ የተመሰረተ እና ታማኝ ሆኖ እንዲታይ የሚያደርጉ ሎጎዎች፣ የብራንድ መመሪያዎች እና ምስላዊ ማንነት።"
+        },
+        "isFeatured": false
+      },
+      {
+        "_key": "card-content-creation",
+        "_type": "serviceCard",
+        "title": {"en": "Content Creation & Photography", "am": "ይዘት ፍጠራ እና ፎቶግራፍ"},
+        "icon": "camera",
+        "shortDescription": {
+          "en": "Professional product photos, videos, and written content that make your business stand out online.",
+          "am": "ንግድዎ በመስመር ላይ ጎልቶ እንዲወጣ የሚያደርጉ ሙያዊ የምርት ፎቶዎች፣ ቪዲዮዎች እና የተጻፉ ይዘቶች።"
+        },
+        "isFeatured": false
+      },
+      {
+        "_key": "card-digital-strategy",
+        "_type": "serviceCard",
+        "title": {"en": "Digital Marketing Strategy & Consulting", "am": "የዲጂታል ማርኬቲንግ ስትራቴጂ እና ምክክር"},
+        "icon": "compass",
+        "shortDescription": {
+          "en": "A clear, realistic marketing roadmap for businesses that need direction before spending on ads.",
+          "am": "በማስታወቂያ ላይ ከማውጣት በፊት አቅጣጫ ለሚያስፈልጋቸው ንግዶች ግልጽ እና ተግባራዊ የማርኬቲንግ ካርታ።"
+        },
+        "isFeatured": false
+      }
+    ]
+  }
+]

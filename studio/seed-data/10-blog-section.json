@@ -1,0 +1,157 @@
+[
+  {
+    "_id": "blogSection",
+  "_type": "blogSection",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "Insights & Updates",
+    "am": "ግንዛቤዎች እና ዝማኔዎች"
+  },
+  "sectionSubtitle": {
+    "en": "Practical marketing advice for Ethiopian business owners, from our team to yours",
+    "am": "ለኢትዮጵያ የንግድ ባለቤቶች ተግባራዊ የማርኬቲንግ ምክር"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "Stay updated with the latest trends, strategies, and insights from our team. We share practical advice to help your business grow."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "_key": "intro-am-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-am-1-span-1",
+            "text": "ከቡድናችን የቅርብ ጊዜ አዝማሚያዎችን፣ ስትራቴጂዎችን እና ግንዛቤዎችን ይከታተሉ። ንግድዎ እንዲያድግ ለመርዳት ተግባራዊ ምክሮችን እናካፍላለን።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "subpage",
+  "slug": {
+    "_type": "slug",
+    "current": "blog"
+  },
+  "postsPerPage": 9,
+  "navPriority": 4,
+  "navLabel": {
+    "en": "Blog",
+    "am": "ብሎግ"
+  },
+    "cards": [
+      {
+        "_key": "card-social-media-tips",
+        "_type": "blogPostCard",
+        "title": {
+          "en": "5 Social Media Tips for Ethiopian Small Businesses in 2026",
+          "am": "ለኢትዮጵያ ትናንሽ ንግዶች 5 የማህበራዊ ሚዲያ ምክሮች"
+        },
+        "slug": {"_type": "slug", "current": "social-media-tips-ethiopian-businesses"},
+        "excerpt": {
+          "en": "Simple, practical steps any small business owner in Ethiopia can use to get more from Facebook, Instagram, and TikTok this year.",
+          "am": "ማንኛውም የኢትዮጵያ ትንሽ ንግድ ባለቤት በዚህ ዓመት ከፌስቡክ፣ ኢንስታግራም እና ቲክቶክ የበለጠ ለማግኘት ሊጠቀምባቸው የሚችላቸው ቀላል እርምጃዎች።"
+        },
+        "body": {
+          "en": [
+            {"_key": "p1-en-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p1-en-h1-s", "_type": "span", "text": "1. Post Consistently, Not Constantly", "marks": []}]},
+            {"_key": "p1-en-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p1-en-p1-s", "_type": "span", "text": "Three well-planned posts a week outperform seven rushed ones. Consistency builds trust with the Facebook and Instagram algorithms and with your actual audience.", "marks": []}]},
+            {"_key": "p1-en-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p1-en-h2-s", "_type": "span", "text": "2. Show Your Product in Use", "marks": []}]},
+            {"_key": "p1-en-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p1-en-p2-s", "_type": "span", "text": "A photo of a finished dish, a customer wearing your clothing, or a client in your clinic builds more trust than a plain product shot ever will.", "marks": []}]},
+            {"_key": "p1-en-h3", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p1-en-h3-s", "_type": "span", "text": "3. Reply Within a Few Hours", "marks": []}]},
+            {"_key": "p1-en-p3", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p1-en-p3-s", "_type": "span", "text": "Slow replies lose customers to competitors who answer faster. Set aside two short windows a day just for messages and comments.", "marks": []}]}
+          ],
+          "am": [
+            {"_key": "p1-am-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p1-am-h1-s", "_type": "span", "text": "1. በተከታታይ ይለጥፉ", "marks": []}]},
+            {"_key": "p1-am-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p1-am-p1-s", "_type": "span", "text": "በሳምንት በደንብ የታቀዱ ሶስት ልጥፎች ከሰባት ችኮላ ልጥፎች የተሻለ ውጤት ያመጣሉ።", "marks": []}]},
+            {"_key": "p1-am-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p1-am-h2-s", "_type": "span", "text": "2. ምርትዎን በአጠቃቀም ላይ ያሳዩ", "marks": []}]},
+            {"_key": "p1-am-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p1-am-p2-s", "_type": "span", "text": "የተጠናቀቀ ምግብ ፎቶ ወይም ልብስዎን የለበሰ ደንበኛ ከቀላል የምርት ፎቶ የበለጠ እምነት ይገነባል።", "marks": []}]},
+            {"_key": "p1-am-h3", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p1-am-h3-s", "_type": "span", "text": "3. በጥቂት ሰዓታት ውስጥ ምላሽ ይስጡ", "marks": []}]},
+            {"_key": "p1-am-p3", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p1-am-p3-s", "_type": "span", "text": "ዘገምተኛ ምላሽ ደንበኞችን በፍጥነት ለሚመልሱ ተወዳዳሪዎች ያጣል።", "marks": []}]}
+          ]
+        },
+        "author": {"name": "Selamawit Fikru"},
+        "publishedAt": "2026-02-10T08:00:00Z",
+        "categories": ["Social Media", "Small Business"],
+        "isFeatured": true
+      },
+      {
+        "_key": "card-seo-basics-gmb",
+        "_type": "blogPostCard",
+        "title": {
+          "en": "Why Every Addis Ababa Business Needs a Google Business Profile",
+          "am": "ለምን እያንዳንዱ የአዲስ አበባ ንግድ የጉግል ቢዝነስ ፕሮፋይል ያስፈልገዋል"
+        },
+        "slug": {"_type": "slug", "current": "seo-basics-google-my-business"},
+        "excerpt": {
+          "en": "It's free, it takes 20 minutes to set up, and it's often the very first thing a potential customer sees about your business.",
+          "am": "ነፃ ነው፣ ለማዘጋጀት 20 ደቂቃ ይወስዳል፣ እና ስለ ንግድዎ ደንበኛ የሚያየው የመጀመሪያ ነገር ብዙ ጊዜ ይህ ነው።"
+        },
+        "body": {
+          "en": [
+            {"_key": "p2-en-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p2-en-h1-s", "_type": "span", "text": "What a Google Business Profile Actually Does", "marks": []}]},
+            {"_key": "p2-en-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p2-en-p1-s", "_type": "span", "text": "When someone searches for a clinic, cafe, or shop near them, Google shows a map with pins and business cards before any website results. If you're not on that map, you're invisible to that search.", "marks": []}]},
+            {"_key": "p2-en-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p2-en-h2-s", "_type": "span", "text": "Getting Started", "marks": []}]},
+            {"_key": "p2-en-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p2-en-p2-s", "_type": "span", "text": "Claim your listing, add accurate hours and photos, and ask happy customers to leave a short review. That alone puts most Ethiopian small businesses ahead of local competitors who haven't bothered.", "marks": []}]}
+          ],
+          "am": [
+            {"_key": "p2-am-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p2-am-h1-s", "_type": "span", "text": "የጉግል ቢዝነስ ፕሮፋይል በትክክል የሚያደርገው ምንድን ነው", "marks": []}]},
+            {"_key": "p2-am-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p2-am-p1-s", "_type": "span", "text": "አንድ ሰው በአቅራቢያው ክሊኒክ፣ ካፌ ወይም ሱቅ ሲፈልግ ጉግል ከድህረ ገጽ ውጤቶች በፊት ካርታ ያሳያል።", "marks": []}]},
+            {"_key": "p2-am-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p2-am-h2-s", "_type": "span", "text": "እንዴት መጀመር እንደሚቻል", "marks": []}]},
+            {"_key": "p2-am-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p2-am-p2-s", "_type": "span", "text": "ዝርዝርዎን ይያዙ፣ ትክክለኛ ሰዓቶች እና ፎቶዎች ይጨምሩ፣ ደስተኛ ደንበኞች አጭር ግምገማ እንዲተዉ ይጠይቁ።", "marks": []}]}
+          ]
+        },
+        "author": {"name": "Dawit Mulugeta"},
+        "publishedAt": "2026-03-05T08:00:00Z",
+        "categories": ["SEO"],
+        "isFeatured": true
+      },
+      {
+        "_key": "card-case-study-genet-hills",
+        "_type": "blogPostCard",
+        "title": {
+          "en": "Case Study: How Genet Hills Resort Grew Weekend Bookings by 64%",
+          "am": "የጥናት ውጤት፡ ገነት ሂልስ ሪዞርት የቅዳሜ እሁድ ቦታ ማስያዝን በ64% እንዴት እንዳሳደገ"
+        },
+        "slug": {"_type": "slug", "current": "case-study-genet-hills-resort"},
+        "excerpt": {
+          "en": "A behind-the-scenes look at the social media and paid ad strategy that turned a mostly word-of-mouth resort into a weekend booking engine.",
+          "am": "ብዙ ጊዜ በቃል ትውውቅ ብቻ ይተማመን የነበረውን ሪዞርት ወደ የቅዳሜ እሁድ ቦታ ማስያዝ ምንጭ የቀየረውን ስትራቴጂ ከጀርባ ሆነው ይመልከቱ።"
+        },
+        "body": {
+          "en": [
+            {"_key": "p3-en-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p3-en-h1-s", "_type": "span", "text": "The Starting Point", "marks": []}]},
+            {"_key": "p3-en-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p3-en-p1-s", "_type": "span", "text": "Genet Hills Resort in Hawassa had loyal repeat guests but an outdated Facebook page and almost no new-visitor bookings from social media.", "marks": []}]},
+            {"_key": "p3-en-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p3-en-h2-s", "_type": "span", "text": "What We Changed", "marks": []}]},
+            {"_key": "p3-en-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p3-en-p2-s", "_type": "span", "text": "We rebuilt their content around weekly photo and video content, then ran small, targeted ad campaigns aimed specifically at Addis Ababa residents planning weekend trips.", "marks": []}]},
+            {"_key": "p3-en-h3", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p3-en-h3-s", "_type": "span", "text": "The Result", "marks": []}]},
+            {"_key": "p3-en-p3", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p3-en-p3-s", "_type": "span", "text": "Within six months, booking inquiries rose 64% and weekend occupancy climbed from 55% to 78%.", "marks": []}]}
+          ],
+          "am": [
+            {"_key": "p3-am-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p3-am-h1-s", "_type": "span", "text": "መነሻ ነጥብ", "marks": []}]},
+            {"_key": "p3-am-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p3-am-p1-s", "_type": "span", "text": "በሀዋሳ የሚገኘው ገነት ሂልስ ሪዞርት ታማኝ ተመላሽ እንግዶች ነበሩት ግን ከማህበራዊ ሚዲያ ምንም አዲስ ቦታ ማስያዝ አልነበረውም።", "marks": []}]},
+            {"_key": "p3-am-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p3-am-h2-s", "_type": "span", "text": "ምን እንደቀየርን", "marks": []}]},
+            {"_key": "p3-am-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p3-am-p2-s", "_type": "span", "text": "ይዘታቸውን በሳምንታዊ ፎቶ እና ቪዲዮ እንደገና ገነባን፣ ለአዲስ አበባ ነዋሪዎች ያነጣጠሩ ትንንሽ ማስታወቂያ ዘመቻዎችን አካሂደናል።", "marks": []}]},
+            {"_key": "p3-am-h3", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "p3-am-h3-s", "_type": "span", "text": "ውጤቱ", "marks": []}]},
+            {"_key": "p3-am-p3", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "p3-am-p3-s", "_type": "span", "text": "በስድስት ወራት ውስጥ የቦታ ማስያዝ ጥያቄዎች በ64% ጨምረዋል።", "marks": []}]}
+          ]
+        },
+        "author": {"name": "Yohannes Desta"},
+        "publishedAt": "2026-04-18T08:00:00Z",
+        "categories": ["Case Study", "Hospitality", "Social Media"],
+        "isFeatured": false
+      }
+    ]
+  }
+]

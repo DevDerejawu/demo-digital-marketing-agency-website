@@ -1,0 +1,138 @@
+[
+  {
+     "_id": "policySection",
+  "_type": "policySection",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "Policies",
+    "am": "ፖሊሲዎች"
+  },
+  "sectionSubtitle": {
+    "en": "Our commitments around privacy, service terms, and refunds",
+    "am": "በግላዊነት፣ በአገልግሎት ውል እና በመመለሻ ዙሪያ ያሉ ቁርጠኝነቶቻችን"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "We believe in transparency and clear communication. Below are our policies that govern how we work with our clients."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "_key": "intro-am-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-am-1-span-1",
+            "text": "በግልጽነት እና ግልጽ ግንኙነት እናምናለን። ከደንበኞቻችን ጋር እንዴት እንደምንሰራ የሚቆጣጠሩ ፖሊሲዎቻችን ከዚህ በታች አሉ።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "subpage",
+  "slug": {
+    "_type": "slug",
+    "current": "policies"
+  },
+  "navPriority": 20,
+  "navLabel": {
+    "en": "Policies",
+    "am": "ፖሊሲዎች"
+  },
+    "cards": [
+      {
+        "_key": "card-privacy-policy",
+        "_type": "policyCard",
+        "title": {"en": "Privacy Policy", "am": "የግላዊነት ፖሊሲ"},
+        "slug": {"_type": "slug", "current": "privacy-policy"},
+        "effectiveDate": "2026-01-15",
+        "body": {
+          "en": [
+            {"_key": "priv-en-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "priv-en-h1-s", "_type": "span", "text": "Information We Collect", "marks": []}]},
+            {"_key": "priv-en-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "priv-en-p1-s", "_type": "span", "text": "When you contact us through our website form, WhatsApp, or Telegram, we collect your name, phone number, email address, business name, and any details you share about your marketing needs.", "marks": []}]},
+            {"_key": "priv-en-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "priv-en-h2-s", "_type": "span", "text": "How We Use Your Information", "marks": []}]},
+            {"_key": "priv-en-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "priv-en-p2-s", "_type": "span", "text": "We use the information you provide only to respond to your inquiry, prepare proposals, and, if you become a client, to deliver the services you've agreed to. We do not sell or rent your information to third parties.", "marks": []}]},
+            {"_key": "priv-en-h3", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "priv-en-h3-s", "_type": "span", "text": "Cookies and Analytics", "marks": []}]},
+            {"_key": "priv-en-p3", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "priv-en-p3-s", "_type": "span", "text": "Our website may use standard analytics tools to understand how visitors use the site. You can disable cookies in your browser settings at any time.", "marks": []}]},
+            {"_key": "priv-en-h4", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "priv-en-h4-s", "_type": "span", "text": "Contact Us", "marks": []}]},
+            {"_key": "priv-en-p4", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "priv-en-p4-s", "_type": "span", "text": "If you have questions about this Privacy Policy, contact us using the details on our Contact page.", "marks": []}]}
+          ],
+          "am": [
+            {"_key": "priv-am-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "priv-am-h1-s", "_type": "span", "text": "የምንሰበስበው መረጃ", "marks": []}]},
+            {"_key": "priv-am-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "priv-am-p1-s", "_type": "span", "text": "በድህረ ገጻችን ቅጽ፣ ዋትስአፕ ወይም ቴሌግራም በኩል ሲያግኙን ስምዎን፣ ስልክ ቁጥርዎን፣ ኢሜይል አድራሻዎን እና የንግድ ስምዎን እንሰበስባለን።", "marks": []}]},
+            {"_key": "priv-am-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "priv-am-h2-s", "_type": "span", "text": "መረጃዎን እንዴት እንደምንጠቀም", "marks": []}]},
+            {"_key": "priv-am-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "priv-am-p2-s", "_type": "span", "text": "የሚሰጡንን መረጃ ጥያቄዎን ለመመለስ እና አገልግሎቶችን ለማቅረብ ብቻ እንጠቀማለን። መረጃዎን ለሶስተኛ ወገኖች አንሸጥም።", "marks": []}]},
+            {"_key": "priv-am-h3", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "priv-am-h3-s", "_type": "span", "text": "ኩኪዎች እና ትንታኔ", "marks": []}]},
+            {"_key": "priv-am-p3", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "priv-am-p3-s", "_type": "span", "text": "ድህረ ገጻችን ጎብኝዎች ገጹን እንዴት እንደሚጠቀሙ ለመረዳት መደበኛ የትንታኔ መሳሪያዎችን ሊጠቀም ይችላል።", "marks": []}]},
+            {"_key": "priv-am-h4", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "priv-am-h4-s", "_type": "span", "text": "ያግኙን", "marks": []}]},
+            {"_key": "priv-am-p4", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "priv-am-p4-s", "_type": "span", "text": "ስለዚህ የግላዊነት ፖሊሲ ጥያቄ ካለዎት በአግኙን ገጻችን ላይ ባሉት ዝርዝሮች ያግኙን።", "marks": []}]}
+          ]
+        }
+      },
+      {
+        "_key": "card-terms-of-service",
+        "_type": "policyCard",
+        "title": {"en": "Terms of Service", "am": "የአገልግሎት ውል"},
+        "slug": {"_type": "slug", "current": "terms-of-service"},
+        "effectiveDate": "2026-01-15",
+        "body": {
+          "en": [
+            {"_key": "terms-en-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "terms-en-h1-s", "_type": "span", "text": "Services", "marks": []}]},
+            {"_key": "terms-en-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "terms-en-p1-s", "_type": "span", "text": "Zemen Digital Solutions PLC provides digital marketing services as described on our Services page. Specific deliverables and timelines are agreed upon in a separate proposal or contract with each client.", "marks": []}]},
+            {"_key": "terms-en-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "terms-en-h2-s", "_type": "span", "text": "Payment Terms", "marks": []}]},
+            {"_key": "terms-en-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "terms-en-p2-s", "_type": "span", "text": "Monthly packages are billed in advance at the start of each service period. One-time projects require a 50% deposit before work begins, with the remaining balance due upon completion.", "marks": []}]},
+            {"_key": "terms-en-h3", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "terms-en-h3-s", "_type": "span", "text": "Cancellation", "marks": []}]},
+            {"_key": "terms-en-p3", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "terms-en-p3-s", "_type": "span", "text": "Ongoing service packages may be cancelled with 30 days' written notice after any applicable minimum commitment period has been fulfilled. Deposits for one-time projects are non-refundable once work has begun.", "marks": []}]},
+            {"_key": "terms-en-h4", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "terms-en-h4-s", "_type": "span", "text": "Limitation of Liability", "marks": []}]},
+            {"_key": "terms-en-p4", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "terms-en-p4-s", "_type": "span", "text": "While we work diligently to achieve strong results, we cannot guarantee specific outcomes such as exact rankings, follower counts, or sales figures.", "marks": []}]}
+          ],
+          "am": [
+            {"_key": "terms-am-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "terms-am-h1-s", "_type": "span", "text": "አገልግሎቶች", "marks": []}]},
+            {"_key": "terms-am-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "terms-am-p1-s", "_type": "span", "text": "ዘመን ዲጂታል ሶሉሽንስ ኃ.የተ.የግ.ማ. በአገልግሎቶች ገጻችን ላይ እንደተገለጸው ዲጂታል ማርኬቲንግ አገልግሎቶችን ያቀርባል።", "marks": []}]},
+            {"_key": "terms-am-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "terms-am-h2-s", "_type": "span", "text": "የክፍያ ውል", "marks": []}]},
+            {"_key": "terms-am-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "terms-am-p2-s", "_type": "span", "text": "ወርሃዊ ፓኬጆች በእያንዳንዱ የአገልግሎት ወቅት መጀመሪያ ላይ አስቀድሞ ይከፈላሉ።", "marks": []}]},
+            {"_key": "terms-am-h3", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "terms-am-h3-s", "_type": "span", "text": "ስረዛ", "marks": []}]},
+            {"_key": "terms-am-p3", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "terms-am-p3-s", "_type": "span", "text": "ተከታታይ የአገልግሎት ፓኬጆች ዝቅተኛ ቁርጠኝነት ጊዜ ከተጠናቀቀ በኋላ በ30 ቀናት የጽሁፍ ማስታወቂያ ሊሰረዙ ይችላሉ።", "marks": []}]},
+            {"_key": "terms-am-h4", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "terms-am-h4-s", "_type": "span", "text": "የተጠያቂነት ገደብ", "marks": []}]},
+            {"_key": "terms-am-p4", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "terms-am-p4-s", "_type": "span", "text": "ጠንካራ ውጤቶችን ለማምጣት በትጋት ብንሰራም፣ የተለዩ ውጤቶችን ዋስትና ሊሰጥ አይችልም።", "marks": []}]}
+          ]
+        }
+      },
+      {
+        "_key": "card-refund-policy",
+        "_type": "policyCard",
+        "title": {"en": "Refund Policy", "am": "የመመለሻ ፖሊሲ"},
+        "slug": {"_type": "slug", "current": "refund-policy"},
+        "effectiveDate": "2026-01-15",
+        "body": {
+          "en": [
+            {"_key": "ref-en-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "ref-en-h1-s", "_type": "span", "text": "Monthly Service Packages", "marks": []}]},
+            {"_key": "ref-en-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "ref-en-p1-s", "_type": "span", "text": "Because monthly packages cover work performed during that billing period, fees already paid for a completed month are non-refundable. If you cancel mid-month, service continues through the end of the paid period.", "marks": []}]},
+            {"_key": "ref-en-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "ref-en-h2-s", "_type": "span", "text": "One-Time Projects", "marks": []}]},
+            {"_key": "ref-en-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "ref-en-p2-s", "_type": "span", "text": "Deposits for website, branding, and content projects are non-refundable once work has begun. If a project is cancelled before work begins, the deposit is refunded in full.", "marks": []}]},
+            {"_key": "ref-en-h3", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "ref-en-h3-s", "_type": "span", "text": "Ad Spend", "marks": []}]},
+            {"_key": "ref-en-p3", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "ref-en-p3-s", "_type": "span", "text": "Advertising budgets paid directly to Facebook, Instagram, or Google are managed by those platforms and are subject to their own refund terms, not ours.", "marks": []}]}
+          ],
+          "am": [
+            {"_key": "ref-am-h1", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "ref-am-h1-s", "_type": "span", "text": "ወርሃዊ የአገልግሎት ፓኬጆች", "marks": []}]},
+            {"_key": "ref-am-p1", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "ref-am-p1-s", "_type": "span", "text": "ወርሃዊ ፓኬጆች የተከናወነውን ስራ ስለሚሸፍኑ ለተጠናቀቀ ወር አስቀድሞ የተከፈለ ክፍያ አይመለስም።", "marks": []}]},
+            {"_key": "ref-am-h2", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "ref-am-h2-s", "_type": "span", "text": "የአንድ ጊዜ ፕሮጀክቶች", "marks": []}]},
+            {"_key": "ref-am-p2", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "ref-am-p2-s", "_type": "span", "text": "ስራ ከጀመረ በኋላ ለድህረ ገጽ እና ብራንዲንግ ፕሮጀክቶች የተከፈሉ ቅድመ ክፍያዎች አይመለሱም።", "marks": []}]},
+            {"_key": "ref-am-h3", "_type": "block", "style": "h3", "markDefs": [], "children": [{"_key": "ref-am-h3-s", "_type": "span", "text": "የማስታወቂያ ወጪ", "marks": []}]},
+            {"_key": "ref-am-p3", "_type": "block", "style": "normal", "markDefs": [], "children": [{"_key": "ref-am-p3-s", "_type": "span", "text": "በቀጥታ ለፌስቡክ ወይም ጉግል የሚከፈሉ የማስታወቂያ በጀቶች በእነዚያ መድረኮች ይተዳደራሉ።", "marks": []}]}
+          ]
+        }
+      }
+    ]
+  }
+]

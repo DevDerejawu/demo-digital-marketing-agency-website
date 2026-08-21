@@ -1,0 +1,125 @@
+[
+  {
+  "_id": "howItWorksSection",
+  "_type": "howItWorksSection",
+  "enabled": true,
+  "eyebrow": {
+    "en": "HOW IT WORKS",
+    "am": "እንዴት እንደሚሰራ"
+  },
+  "sectionTitle": {
+    "en": "Launch Your Digital Marketing in 4 Simple Steps",
+    "am": "ዲጂታል ማርኬቲንግዎን በ4 ቀላል ደረጃዎች ይጀምሩ"
+  },
+  "sectionSubtitle": {
+    "en": "From strategy to results — we guide you through every stage of your digital marketing journey",
+    "am": "ከስትራቴጂ እስከ ውጤት — በእያንዳንዱ የዲጂታል ማርኬቲንግ ጉዞዎ ደረጃ እንመራዎታለን"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_key": "intro-en-1",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "span-en-1",
+            "_type": "span",
+            "text": "We follow a proven process that helps Ethiopian businesses build a strong online presence, attract customers, and achieve measurable growth."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_key": "intro-am-1",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "span-am-1",
+            "_type": "span",
+            "text": "የኢትዮጵያ ንግዶች ጠንካራ የመስመር ላይ መገኘት እንዲገነቡ፣ ደንበኞችን እንዲስቡ እና ሊለኩ የሚችሉ ውጤቶችን እንዲያገኙ የሚረዳ የተረጋገጠ ሂደት እንከተላለን።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "homepage",
+  "anchorId": "how-it-works",
+  "navPriority": 17,
+  "navLabel": {
+    "en": "How It Works",
+    "am": "እንዴት እንደሚሰራ"
+  },
+  "layoutStyle": "numbered-grid",
+
+  "cards": [
+    {
+      "_key": "step-1",
+      "_type": "howItWorksCard",
+      "stepNumber": 1,
+      "icon": "search",
+      "title": {
+        "en": "Discovery & Strategy",
+        "am": "ግኝት እና ስትራቴጂ"
+      },
+      "description": {
+        "en": "We learn about your business, target audience, and competition. Then we build a customized marketing strategy with clear, measurable goals.",
+        "am": "ስለ ንግድዎ፣ የታለሙ ታዳሚዎች እና ተፎካካሪዎች እንማራለን። ከዚያም ግልጽ እና ሊለኩ የሚችሉ ግቦች ያሉት ብጁ የግብይት ስትራቴጂ እንገነባለን።"
+      }
+    },
+    {
+      "_key": "step-2",
+      "_type": "howItWorksCard",
+      "stepNumber": 2,
+      "icon": "pen-tool",
+      "title": {
+        "en": "Creative & Content Production",
+        "am": "የፈጠራ እና ይዘት ምርት"
+      },
+      "description": {
+        "en": "Our creative team designs visuals, writes compelling copy, and produces engaging content tailored to your brand and audience.",
+        "am": "የኛ የፈጠራ ቡድን ምስሎችን ይነድፋል፣ አሳሳቢ ጽሑፎችን ይጽፋል፣ እና ለብራንድዎ እና ታዳሚዎች የተዘጋጀ ይዘት ያዘጋጃል።"
+      }
+    },
+    {
+      "_key": "step-3",
+      "_type": "howItWorksCard",
+      "stepNumber": 3,
+      "icon": "rocket",
+      "title": {
+        "en": "Launch & Campaign Execution",
+        "am": "ማስጀመር እና የዘመቻ አፈጻጸም"
+      },
+      "description": {
+        "en": "We deploy your campaigns across the right channels — social media, search engines, email, or paid ads — to reach your target audience.",
+        "am": "የታለሙ ታዳሚዎችን ለመድረስ ዘመቻዎችዎን በትክክለኛ ቻናሎች ማለትም ማህበራዊ ሚዲያ፣ ፍለጋ ሞተሮች፣ ኢሜይል ወይም የክፍያ ማስታወቂያዎች እናስጀምራለን።"
+      }
+    },
+    {
+      "_key": "step-4",
+      "_type": "howItWorksCard",
+      "stepNumber": 4,
+      "icon": "trending-up",
+      "title": {
+        "en": "Monitor, Optimize & Scale",
+        "am": "ክትትል፣ ማሻሻል እና ማሳደግ"
+      },
+      "description": {
+        "en": "We track performance, analyze results, and continuously refine your campaigns. As we see success, we scale what works best for your business.",
+        "am": "አፈጻጸምን እንከታተላለን፣ ውጤቶችን እንመረምራለን፣ እና ዘመቻዎችዎን ያለማቋረጥ እናሻሽላለን። ስኬት ሲያዩ ለንግድዎ የተሻለውን እናሳድጋለን።"
+      }
+    }
+  ],
+
+  "seo": {
+    "metaTitle": {
+      "en": "How It Works | Zemen Digital Marketing Process",
+      "am": "እንዴት እንደሚሰራ | ዘመን ዲጂታል ማርኬቲንግ ሂደት"
+    },
+    "metaDescription": {
+      "en": "Learn how Zemen Digital helps Ethiopian businesses grow online with our proven 4-step digital marketing process. From strategy to results.",
+      "am": "ዘመን ዲጂታል የኢትዮጵያ ንግዶች በመስመር ላይ እንዲያድጉ የሚረዳበትን የተረጋገጠ ባለ 4 ደረጃ የዲጂታል ማርኬቲንግ ሂደት ይወቁ።"
+    }
+  }
+}
+]

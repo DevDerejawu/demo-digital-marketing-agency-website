@@ -1,0 +1,146 @@
+[
+  {
+     "_id": "teamSection",
+  "_type": "teamSection",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "Meet the Team",
+    "am": "ቡድኑን ይተዋወቁ"
+  },
+  "sectionSubtitle": {
+    "en": "A small, focused team based in Addis Ababa, working with clients across Ethiopia",
+    "am": "በአዲስ አበባ የተመሰረተ ትንሽ እና ያተኮረ ቡድን"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "We're a team of digital marketing professionals passionate about helping Ethiopian businesses grow. Each of us brings unique expertise to the table."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "children": [
+          {
+            "_type": "span",
+            "text": "እኛ የኢትዮጵያ ንግዶች እንዲያድጉ ለመርዳት ፍቅር ያላቸው የዲጂታል ማርኬቲንግ ባለሙያዎች ቡድን ነን። እያንዳንዳችን ልዩ እውቀት እናመጣለን።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "homepage",
+  "anchorId": "team",
+  "navPriority": 14,
+  "navLabel": {
+    "en": "Team",
+    "am": "ቡድን"
+  },
+    "cards": [
+      {
+        "_key": "card-yohannes-desta",
+        "_type": "teamCard",
+        "bio": {
+          "am": "ዮሃንስ ዘመን ዲጂታልን በ2019 የጀመረው ለቴሌኮም ችርቻሮ ነጋዴ ማርኬቲንግ ላይ ለአምስት ዓመታት ካስተዳደረ በኋላ ነው።",
+          "en": "Derejawu started Zemen Digital in 2019 after five years managing marketing for a telecom retailer. He leads strategy and client relationships."
+        },
+        "fullName": "Derejawu Baye",
+        "photo": {
+          "_type": "imageWithFallback",
+          "image": {
+            "_type": "image",
+            "asset": {
+              "_ref": "image-685014738e64c262ce623d32f63cdb51b0ef2354-1024x1024-jpg",
+              "_type": "reference"
+            }
+          }
+        },
+        "role": {
+          "am": "መስራች እና ስራ አስኪያጅ ዳይሬክተር",
+          "en": "Founder & Managing Director"
+        },
+        "socialLinks": [
+          {
+            "_key": "yd-linkedin",
+            "_type": "socialLink",
+            "platform": "linkedin",
+            "url": "https://linkedin.com/in/yohannes-desta-zemen"
+          }
+        ]
+      },
+      {
+        "_key": "card-selamawit-fikru",
+        "_type": "teamCard",
+        "fullName": "Selamawit Fikru",
+        "role": {"en": "Head of Social Media & Content", "am": "የማህበራዊ ሚዲያ እና ይዘት ኃላፊ"},
+        "bio": {
+          "en": "Selamawit oversees content calendars and community management across all client accounts. She previously ran social media for a fashion retail brand in Addis Ababa.",
+          "am": "ሰላማዊት በሁሉም የደንበኛ መለያዎች ላይ የይዘት ካላንደር እና የማህበረሰብ አስተዳደርን ትከታተላለች።"
+        },
+        "socialLinks": [
+          {"_key": "sf-instagram", "_type": "socialLink", "platform": "instagram", "url": "https://instagram.com/selam.creates"}
+        ]
+      },
+      {
+        "_key": "card-dawit-mulugeta",
+        "_type": "teamCard",
+        "fullName": "Dawit Mulugeta",
+        "role": {"en": "SEO & Paid Ads Specialist", "am": "ኤስኢኦ እና የተከፈለ ማስታወቂያ ስፔሻሊስት"},
+        "bio": {
+          "en": "Dawit manages keyword research, technical SEO, and ad campaigns across Google and Meta. He is Google Ads certified.",
+          "am": "ዳዊት የቁልፍ ቃል ምርምር፣ ቴክኒካዊ ኤስኢኦ እና በጉግል እና ሜታ ላይ ማስታወቂያ ዘመቻዎችን ያስተዳድራል።"
+        },
+        "socialLinks": [
+          {"_key": "dm-linkedin", "_type": "socialLink", "platform": "linkedin", "url": "https://linkedin.com/in/dawit-mulugeta"}
+        ]
+      },
+      {
+        "_key": "card-liya-tadesse",
+        "_type": "teamCard",
+        "fullName": "Liya Tadesse",
+        "role": {"en": "Web Developer", "am": "ድህረ ገጽ ገንቢ"},
+        "bio": {
+          "en": "Liya builds and maintains client websites, from simple business sites to e-commerce stores integrated with local payment options.",
+          "am": "ልያ ከቀላል የንግድ ገጾች እስከ የኢ-ኮሜርስ መደብሮች ድረስ የደንበኛ ድህረ ገጾችን ትገነባለች እና ትጠብቃለች።"
+        },
+        "socialLinks": [
+          {"_key": "lt-linkedin", "_type": "socialLink", "platform": "linkedin", "url": "https://linkedin.com/in/liya-tadesse-dev"}
+        ]
+      },
+      {
+        "_key": "card-nathnael-girma",
+        "_type": "teamCard",
+        "fullName": "Nathnael Girma",
+        "role": {"en": "Graphic Designer", "am": "ግራፊክ ዲዛይነር"},
+        "bio": {
+          "en": "Nathnael designs brand identities, packaging, and ad creative for clients across industries.",
+          "am": "ናትናኤል ለተለያዩ ዘርፎች ደንበኞች የብራንድ ማንነቶችን፣ ማሸጊያዎችን እና የማስታወቂያ ንድፎችን ይነድፋል።"
+        },
+        "socialLinks": [
+          {"_key": "ng-instagram", "_type": "socialLink", "platform": "instagram", "url": "https://instagram.com/nate.designs.et"}
+        ]
+      },
+      {
+        "_key": "card-rahel-amanuel",
+        "_type": "teamCard",
+        "fullName": "Rahel Amanuel",
+        "role": {"en": "Client Account Manager", "am": "የደንበኛ መለያ አስተዳዳሪ"},
+        "bio": {
+          "en": "Rahel is the main point of contact for clients once onboarding is complete, making sure monthly reports and deadlines stay on track.",
+          "am": "ማካተት ከተጠናቀቀ በኋላ ራሔል ለደንበኞች ዋና የመገናኛ ነጥብ ናት።"
+        },
+        "socialLinks": [
+          {"_key": "ra-linkedin", "_type": "socialLink", "platform": "linkedin", "url": "https://linkedin.com/in/rahel-amanuel"}
+        ]
+      }
+    ]
+  }
+]

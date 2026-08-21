@@ -1,0 +1,374 @@
+[
+  {
+    "_id": "siteSettings",
+    "_type": "siteSettings",
+    "agencyName": "Zemen Digital",
+    "legalName": "Zemen Digital Solutions PLC",
+    "tagline": {
+      "en": "Digital marketing that grows Ethiopian businesses",
+      "am": "የኢትዮጵያ ንግዶችን የሚያሳድግ ዲጂታል ማርኬቲንግ"
+    },
+    "foundedYear": 2019,
+    "areasServed": ["Addis Ababa", "Bahir Dar", "Hawassa", "Adama", "Dire Dawa", "Mekelle"],
+    "phoneNumbers": ["+251 911 22 34 56", "+251 118 96 30 12"],
+    "enableChat": true,
+    "emailAddresses": ["hello@zemendigital.com", "support@zemendigital.com"],
+    "address": {
+      "en": "Bole Road, Friendship Building, 4th Floor, Addis Ababa, Ethiopia",
+      "am": "ቦሌ መንገድ፣ ፍሬንድሽፕ ህንፃ፣ 4ኛ ፎቅ፣ አዲስ አበባ፣ ኢትዮጵያ"
+    },
+    "city": "Addis Ababa",
+    "businessHours": {
+      "en": "Monday – Friday: 8:30 AM – 6:00 PM, Saturday: 9:00 AM – 1:00 PM",
+      "am": "ሰኞ – አርብ: 8:30 ጠዋት – 6:00 ማታ፣ ቅዳሜ: 9:00 ጠዋት – 1:00 ቀትር"
+    },
+    "mapLocation": {
+      "latitude": 8.9954,
+      "longitude": 38.7891,
+      "googleMapApiKey": "AIzaSyCQft7jMFgQjI-BlCbP21Ecj71LQXe4ljs"
+
+    },
+    "socialLinks": [
+      {"_key": "soc-facebook", "_type": "socialLink", "platform": "facebook", "url": "https://facebook.com/zemendigital"},
+      {"_key": "soc-instagram", "_type": "socialLink", "platform": "instagram", "url": "https://instagram.com/zemendigital"},
+      {"_key": "soc-linkedin", "_type": "socialLink", "platform": "linkedin", "url": "https://linkedin.com/company/zemen-digital"},
+      {"_key": "soc-telegram", "_type": "socialLink", "platform": "telegram", "url": "https://t.me/zemendigital"},
+      {"_key": "soc-whatsapp", "_type": "socialLink", "platform": "whatsapp", "url": "https://wa.me/251911223456"},
+      {"_key": "soc-tiktok", "_type": "socialLink", "platform": "tiktok", "url": "https://tiktok.com/@zemendigital"}
+    ],
+    "tinNumber": "0012345678",
+    "businessLicenseNumber": "AA/MOT/2019/00456",
+    "licensedBy": {
+      "en": "Addis Ababa City Administration Trade Bureau",
+      "am": "አዲስ አበባ ከተማ አስተዳደር ንግድ ቢሮ"
+    },
+   "seo": {
+  "metaTitle": {
+    "en": "Zemen Digital | Digital Marketing Agency in Ethiopia",
+    "am": "ዘመን ዲጂታል | በኢትዮጵያ የዲጂታል ማርኬቲንግ ኤጀንሲ"
+  },
+  "metaDescription": {
+    "en": "Zemen Digital helps Ethiopian businesses grow through SEO, social media marketing, website design, and paid advertising. Get a free consultation today.",
+    "am": "ዘመን ዲጂታል የኢትዮጵያ ንግዶች በኤስኢኦ፣ በማህበራዊ ሚዲያ ማርኬቲንግ፣ በድህረ ገጽ ዲዛይን እና በክፍያ ማስታወቂያ እንዲያድጉ ይረዳል። ዛሬ ነፃ ምክክር ያግኙ።"
+  },
+  "ogTitle": {
+    "en": "Zemen Digital | Digital Marketing Agency in Ethiopia",
+    "am": "ዘመን ዲጂታል | በኢትዮጵያ የዲጂታል ማርኬቲንግ ኤጀንሲ"
+  },
+  "ogDescription": {
+    "en": "Helping Ethiopian businesses grow through digital marketing since 2019.",
+    "am": "ከ2019 ጀምሮ የኢትዮጵያ ንግዶች በዲጂታል ማርኬቲንግ እንዲያድጉ መርዳት።"
+  },
+  "keywords": ["digital marketing", "Ethiopia", "SEO", "social media", "website design", "paid advertising"],
+  "priority": 1.0,
+  "changeFrequency": "weekly"
+}
+  },
+  {
+    "_id": "hero",
+    "_type": "hero",
+    "headline": {
+      "en": "Digital Marketing That Actually Grows Your Business",
+      "am": "ንግድዎን በእውነት የሚያሳድግ ዲጂታል ማርኬቲንግ"
+    },
+    "subheadline": {
+      "en": "We help Ethiopian businesses get found online, win more customers, and grow with honest strategy and transparent monthly reporting.",
+      "am": "የኢትዮጵያ ንግዶች በመስመር ላይ እንዲገኙ፣ ተጨማሪ ደንበኞችን እንዲያሸንፉ እና በታማኝ ስትራቴጂ እንዲያድጉ እንረዳለን።"
+    },
+    "primaryCta": {
+      "label": {"en": "Get a Free Consultation", "am": "ነፃ ምክክር ያግኙ"},
+      "bgVariant": "primary",
+      "linkType": "internal",
+      "internalTarget": {"_type": "reference", "_ref": "contact"}
+    },
+    "secondaryCta": {
+      "label": {"en": "See Our Work", "am": "ስራችንን ይመልከቱ"},
+      "bgVariant": "white",
+      "linkType": "internal",
+      "internalTarget": {"_type": "reference", "_ref": "portfolioSection"}
+    },
+    "trustBadges": [
+      {"_key": "badge-years", "_type": "statItem", "value": "6+", "label": {"en": "Years in Business", "am": "የስራ ዓመታት"}},
+      {"_key": "badge-clients", "_type": "statItem", "value": "85+", "label": {"en": "Businesses Served", "am": "የተስተናገዱ ንግዶች"}},
+      {"_key": "badge-cities", "_type": "statItem", "value": "6", "label": {"en": "Cities Across Ethiopia", "am": "ከተሞች በኢትዮጵያ"}}
+    ]
+  },
+ {
+  "_id": "about",
+  "_type": "about",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "About Zemen Digital",
+    "am": "ስለ ዘመን ዲጂታል"
+  },
+  "sectionSubtitle": {
+    "en": "We help Ethiopian businesses grow through honest digital marketing",
+    "am": "የኢትዮጵያ ንግዶች በታማኝ ዲጂታል ማርኬቲንግ እንዲያድጉ እንረዳለን"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "Zemen Digital is a full-service digital marketing agency based in Addis Ababa, Ethiopia. We help businesses across the country grow their online presence, attract more customers, and achieve measurable results."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "_key": "intro-am-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-am-1-span-1",
+            "text": "ዘመን ዲጂታል በአዲስ አበባ የተመሰረተ ሙሉ አገልግሎት የዲጂታል ማርኬቲንግ ኤጀንሲ ነው። በኢትዮጵያ ውስጥ ያሉ ንግዶች የመስመር ላይ መገኘታቸውን እንዲያሳድጉ፣ ተጨማሪ ደንበኞችን እንዲስቡ እና ሊለኩ የሚችሉ ውጤቶችን እንዲያሳኩ እንረዳለን።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "subpage",
+  "slug": {
+    "_type": "slug",
+    "current": "about"
+  },
+  "navPriority": 2,
+  "navLabel": {
+    "en": "About",
+    "am": "ስለ እኛ"
+  },
+  "mission": {
+    "en": "To make professional digital marketing accessible and understandable for every Ethiopian business, regardless of size or budget.",
+    "am": "ለእያንዳንዱ የኢትዮጵያ ንግድ መጠን ወይም በጀት ሳይለይ ሙያዊ ዲጂታል ማርኬቲንግ ተደራሽ ማድረግ።"
+  },
+  "vision": {
+    "en": "To be the most trusted digital marketing partner for growing businesses across Ethiopia by 2030.",
+    "am": "እስከ 2030 ድረስ በኢትዮጵያ ውስጥ ለሚያድጉ ንግዶች በጣም የታመነ የዲጂታል ማርኬቲንግ አጋር መሆን።"
+  },
+  "values": [
+    {
+      "_key": "value-transparency",
+      "_type": "valueItem",
+      "title": {
+        "en": "Transparency",
+        "am": "ግልጽነት"
+      },
+      "description": {
+        "en": "We share honest reports and clear communication with every client.",
+        "am": "ለእያንዳንዱ ደንበኛ ታማኝ ሪፖርቶችን እና ግልጽ ግንኙነት እናካፍላለን።"
+      }
+    },
+    {
+      "_key": "value-results",
+      "_type": "valueItem",
+      "title": {
+        "en": "Results-Driven",
+        "am": "ውጤት ተኮር"
+      },
+      "description": {
+        "en": "We focus on measurable outcomes that grow your business.",
+        "am": "ንግድዎን በሚያሳድጉ ሊለኩ በሚችሉ ውጤቶች ላይ እናተኩራለን።"
+      }
+    },
+    {
+      "_key": "value-local",
+      "_type": "valueItem",
+      "title": {
+        "en": "Local Expertise",
+        "am": "የአካባቢ እውቀት"
+      },
+      "description": {
+        "en": "We understand the Ethiopian market and its unique opportunities.",
+        "am": "የኢትዮጵያ ገበያ እና ልዩ እድሎቹን እንረዳለን።"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "_key": "stat-years",
+      "_type": "statItem",
+      "value": "6+",
+      "label": {
+        "en": "Years in Business",
+        "am": "የስራ ዓመታት"
+      }
+    },
+    {
+      "_key": "stat-clients",
+      "_type": "statItem",
+      "value": "85+",
+      "label": {
+        "en": "Businesses Served",
+        "am": "ያገለገልናቸው ንግዶች"
+      }
+    },
+    {
+      "_key": "stat-team",
+      "_type": "statItem",
+      "value": "12",
+      "label": {
+        "en": "Team Members",
+        "am": "የቡድን አባላት"
+      }
+    },
+    {
+      "_key": "stat-cities",
+      "_type": "statItem",
+      "value": "6+",
+      "label": {
+        "en": "Cities Served",
+        "am": "ያገለገልናቸው ከተሞች"
+      }
+    }
+  ]
+},
+ {
+  "_id": "contact",
+  "_type": "contact",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "Let's Talk About Your Business",
+    "am": "ስለ ንግድዎ እናውራ"
+  },
+  "sectionSubtitle": {
+    "en": "Tell us a bit about your business and we'll get back to you within one business day.",
+    "am": "ስለ ንግድዎ ትንሽ ይንገሩን በአንድ የስራ ቀን ውስጥ እንመልስልዎታለን።"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "We'd love to hear from you! Whether you have a question about our services, want to discuss a project, or just want to say hello, reach out to us using the form below or through our contact details."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "children": [
+          {
+            "_type": "span",
+            "text": "ከእኛ ጋር መገናኘት እንደምትፈልጉ እንደምንም እንመኛለን! ስለ አገልግሎቶቻችን ጥያቄ ካለዎት፣ ስለ ፕሮጀክት መወያየት ከፈለጉ፣ ወይም ሰላም ለማለት ከፈለጉ፣ ከዚህ በታች ባለው ቅጽ ወይም በእውቂያ መረጃችን ያግኙን።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "subpage",
+  "slug": {
+    "_type": "slug",
+    "current": "contact"
+  },
+  "navPriority": 1,
+  "navLabel": {
+    "en": "Contact",
+    "am": "ያግኙን"
+  },
+
+  "fields": [
+    {
+      "_key": "contact-name",
+      "_type": "formField",
+      "fieldName": "fullName",
+      "label": {
+        "en": "Full Name",
+        "am": "ሙሉ ስም"
+      },
+      "placeholder": {
+        "en": "e.g. Abebe Kebede",
+        "am": "ለምሳሌ አበበ ከበደ"
+      },
+      "fieldType": "text",
+      "required": true,
+      "width": "half",
+      "validations": ["min-length-2", "max-length-100"]
+    },
+    {
+      "_key": "contact-email",
+      "_type": "formField",
+      "fieldName": "email",
+      "label": {
+        "en": "Email Address",
+        "am": "ኢሜይል አድራሻ"
+      },
+      "placeholder": {
+        "en": "e.g. you@business.com",
+        "am": "ለምሳሌ you@business.com"
+      },
+      "fieldType": "email",
+      "required": true,
+      "width": "half",
+      "validations": ["email"]
+    },
+    {
+      "_key": "contact-phone",
+      "_type": "formField",
+      "fieldName": "phone",
+      "label": {
+        "en": "Phone Number",
+        "am": "ስልክ ቁጥር"
+      },
+      "placeholder": {
+        "en": "e.g. 0911 22 34 56",
+        "am": "ለምሳሌ 0911 22 34 56"
+      },
+      "fieldType": "tel",
+      "required": false,
+      "width": "half",
+      "validations": ["phone-ethiopia"]
+    },
+    {
+      "_key": "contact-message",
+      "_type": "formField",
+      "fieldName": "message",
+      "label": {
+        "en": "How can we help?",
+        "am": "እንዴት ልንረዳዎ እንችላለን?"
+      },
+      "placeholder": {
+        "en": "Tell us about your project or question...",
+        "am": "ስለ ፕሮጀክትዎ ወይም ጥያቄዎ ይንገሩን..."
+      },
+      "fieldType": "textarea",
+      "required": true,
+      "width": "full",
+      "validations": ["min-length-10", "max-length-500"]
+    }
+  ],
+
+  "formSuccessMessage": {
+    "en": "Thank you! Your message has been received. Our team will contact you within one business day.",
+    "am": "እናመሰግናለን! መልዕክትዎ ደርሶናል። ቡድናችን በአንድ የስራ ቀን ውስጥ ያገኝዎታል።"
+  },
+  "formErrorMessage": {
+    "en": "Something went wrong sending your message. Please try again or reach us directly by phone.",
+    "am": "መልዕክትዎን በመላክ ላይ ችግር ተፈጥሯል። እባክዎ እንደገና ይሞክሩ ወይም በስልክ ያግኙን።"
+  },
+  "submitButtonLabel":{
+    "en": "Send Message",
+    "am": "መልዕክት ላክ"
+  },
+    "seo": {  
+    "metaTitle": {
+      "en": "Contact Zemen Digital | Get a Free Consultation",
+      "am": "ዘመን ዲጂታልን ያግኙ | ነፃ ምክክር ያግኙ"
+    },
+    "metaDescription": {
+      "en": "Contact Zemen Digital for a free consultation. We help Ethiopian businesses grow through digital marketing.",
+      "am": "ለነፃ ምክክር ዘመን ዲጂታልን ያግኙ። የኢትዮጵያ ንግዶች በዲጂታል ማርኬቲንግ እንዲያድጉ እንረዳለን።"
+    }
+  }
+}
+]

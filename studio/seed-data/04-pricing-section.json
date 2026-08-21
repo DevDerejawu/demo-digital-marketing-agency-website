@@ -1,0 +1,322 @@
+[
+  {
+  "_id": "pricingSection",
+  "_type": "pricingSection",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "Simple, Honest Pricing",
+    "am": "ቀላል እና ታማኝ ዋጋ"
+  },
+  "sectionSubtitle": {
+    "en": "Packages built for Ethiopian business budgets",
+    "am": "ለኢትዮጵያ ንግድ በጀት የተዘጋጁ ፓኬጆች"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_key": "intro-en-1",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "span-en-1",
+            "_type": "span",
+            "text": "No hidden fees, no long-term contracts. Choose the plan that fits your business needs and scale as you grow."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_key": "intro-am-1",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "span-am-1",
+            "_type": "span",
+            "text": "ምንም ድብቅ ክፍያዎች የሉም፣ ምንም የረጅም ጊዜ ውሎች የሉም። ለንግድዎ የሚስማማውን እቅድ ይምረጡ እና እያደጉ ሲሄዱ ያስፋፉ።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "homepage",
+  "anchorId": "pricing",
+  "navPriority": 12,
+  "navLabel": {
+    "en": "Pricing",
+    "am": "ዋጋ"
+  },
+
+  "defaultCtaMode": "popup-form",
+
+  "defaultPopupFormFields": [
+    {
+      "_key": "popup-fullName",
+      "_type": "formField",
+      "fieldName": "fullName",
+      "label": {
+        "en": "Full Name",
+        "am": "ሙሉ ስም"
+      },
+      "placeholder": {
+        "en": "e.g. Abebe Kebede",
+        "am": "ለምሳሌ አበበ ከበደ"
+      },
+      "fieldType": "text",
+      "required": true,
+      "width": "half",
+      "validations": ["min-length-2", "max-length-100"]
+    },
+    {
+      "_key": "popup-email",
+      "_type": "formField",
+      "fieldName": "email",
+      "label": {
+        "en": "Email Address",
+        "am": "ኢሜይል አድራሻ"
+      },
+      "placeholder": {
+        "en": "e.g. you@business.com",
+        "am": "ለምሳሌ you@business.com"
+      },
+      "fieldType": "email",
+      "required": true,
+      "width": "half",
+      "validations": ["email"]
+    },
+    {
+      "_key": "popup-phone",
+      "_type": "formField",
+      "fieldName": "phone",
+      "label": {
+        "en": "Phone Number",
+        "am": "ስልክ ቁጥር"
+      },
+      "placeholder": {
+        "en": "e.g. 0911 22 34 56",
+        "am": "ለምሳሌ 0911 22 34 56"
+      },
+      "fieldType": "tel",
+      "required": true,
+      "width": "half",
+      "validations": ["phone-ethiopia"]
+    },
+    {
+      "_key": "popup-message",
+      "_type": "formField",
+      "fieldName": "message",
+      "label": {
+        "en": "What service are you interested in?",
+        "am": "በየትኛው አገልግሎት ይፈልጋሉ?"
+      },
+      "placeholder": {
+        "en": "Tell us what you're looking for...",
+        "am": "የሚፈልጉትን ይንገሩን..."
+      },
+      "fieldType": "textarea",
+      "required": false,
+      "width": "full",
+      "validations": ["min-length-10", "max-length-500"]
+    }
+  ],
+
+  "cards": [
+  {
+    "_key": "pkg-starter",
+    "_type": "pricingCard",
+    "name": {
+      "en": "Starter",
+      "am": "ጀማሪ"
+    },
+    "description": {
+      "en": "For small businesses and new startups that need a professional online presence to get going.",
+      "am": "ገና ለሚጀምሩ ትናንሽ ንግዶች እና አዳዲስ ጅምሮች"
+    },
+    "price": {
+      "amount": 8500,
+      "currency": "ETB",
+      "billingPeriod": "monthly"
+    },
+    "features": [
+      { "en": "Facebook & Instagram page setup", "am": "የፌስቡክ እና ኢንስታግራም ገጽ መፍጠር" },
+      { "en": "12 posts per month", "am": "በወር 12 ልጥፎች" },
+      { "en": "Basic community management", "am": "መሰረታዊ የማህበረሰብ አስተዳደር" },
+      { "en": "Monthly performance summary", "am": "ወርሃዊ የአፈጻጸም ሪፖርት" }
+    ],
+    "isRecommended": false
+  },
+  {
+    "_key": "pkg-growth",
+    "_type": "pricingCard",
+    "name": {
+      "en": "Growth",
+      "am": "እድገት"
+    },
+    "description": {
+      "en": "For businesses ready to invest in consistent visibility, ads, and search rankings.",
+      "am": "ለማደግ ለሚዘጋጁ ንግዶች"
+    },
+    "price": {
+      "amount": 22000,
+      "currency": "ETB",
+      "billingPeriod": "monthly"
+    },
+    "features": [
+      { "en": "Everything in Starter, plus:", "am": "በስታርተር ውስጥ ያለው ሁሉ፣ በተጨማሪም:" },
+      { "en": "20 posts per month across 3 platforms", "am": "በወር 20 ልጥፎች በ3 መድረኮች" },
+      { "en": "On-page SEO for up to 10 pages", "am": "ለ10 ገጾች የገጽ ላይ ኤስኢኦ" },
+      { "en": "Facebook & Instagram ad management", "am": "የፌስቡክ እና ኢንስታግራም ማስታወቂያ አስተዳደር" },
+      { "en": "Google Business Profile optimization", "am": "የጉግል ንግድ መገለጫ ማመቻቸት" },
+      { "en": "Bi-weekly performance calls", "am": "በየሁለት ሳምንቱ የአፈጻጸም ጥሪ" }
+    ],
+    "isRecommended": true,
+    "detailPage": {
+      "slug": {
+        "_type": "slug",
+        "current": "growth-package"
+      },
+      "detailedDescription": {
+        "en": [
+          {
+            "_type": "block",
+            "_key": "desc-growth-en-1",
+            "children": [
+              {
+                "_type": "span",
+                "_key": "span-growth-en-1",
+                "text": "The Growth package is designed for businesses ready to scale. We help you build consistent visibility, run targeted ad campaigns, and improve your search rankings."
+              }
+            ]
+          }
+        ],
+        "am": [
+          {
+            "_type": "block",
+            "_key": "desc-growth-am-1",
+            "children": [
+              {
+                "_type": "span",
+                "_key": "span-growth-am-1",
+                "text": "የእድገት ፓኬጅ ለማደግ ለሚዘጋጁ ንግዶች ተዘጋጅቷል። የማያቋርጥ ታይነት እንዲገኙ፣ የታለሙ ማስታወቂያዎችን እንዲሮጡ እና የፍለጋ ደረጃዎችዎን እንዲያሻሽሉ እንረዳዎታለን።"
+              }
+            ]
+          }
+        ]
+      },
+      "features": [
+        { "en": "Advanced audience targeting across platforms", "am": "በመድረኮች ላይ የላቀ የታዳሚ ኢላማ" },
+        { "en": "A/B testing for ads and content", "am": "ለማስታወቂያዎች እና ይዘት የ A/B ሙከራ" },
+        { "en": "Monthly strategy consultation", "am": "ወርሃዊ የስትራቴጂ ምክክር" },
+        { "en": "Competitor analysis", "am": "የተፎካካሪ ትንተና" }
+      ],
+      "faqs": [
+        {
+          "_key": "faq-growth-1",
+          "_type": "faqCardItem",
+          "question": {
+            "en": "How long does it take to see results?",
+            "am": "ውጤቶችን ለማየት ምን ያህል ጊዜ ይወስዳል?"
+          },
+          "answer": {
+            "en": "Most clients see measurable results within 2-3 months of consistent effort.",
+            "am": "አብዛኛዎቹ ደንበኞች በ2-3 ወራት ውስጥ ሊለኩ የሚችሉ ውጤቶችን ያያሉ።"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "_key": "pkg-premium",
+    "_type": "pricingCard",
+    "name": {
+      "en": "Premium",
+      "am": "ፕሪሚየም"
+    },
+    "description": {
+      "en": "Full-service digital marketing for established businesses that want an outsourced marketing team.",
+      "am": "ሙሉ አገልግሎት ዲጂታል ማርኬቲንግ ለተቋቋሙ ንግዶች"
+    },
+    "price": {
+      "amount": 45000,
+      "currency": "ETB",
+      "billingPeriod": "monthly"
+    },
+    "features": [
+      { "en": "Everything in Growth, plus:", "am": "በግሮውዝ ውስጥ ያለው ሁሉ፣ በተጨማሪም:" },
+      { "en": "30+ posts with monthly photo/video shoot", "am": "30+ ልጥፎች በወር ፎቶ/ቪዲዮ ቀረጻ" },
+      { "en": "Google Ads management included", "am": "የጉግል ማስታወቂያ አስተዳደር የተካተተ" },
+      { "en": "Dedicated account manager", "am": "የተወሰነ የአካውንት አስተዳዳሪ" },
+      { "en": "Priority support (response within 4 hours)", "am": "ቅድሚያ የሚሰጠው ድጋፍ (በ4 ሰዓታት ውስጥ ምላሽ)" },
+      { "en": "Detailed monthly analytics with recommendations", "am": "ዝርዝር ወርሃዊ ትንታኔ ከምክሮች ጋር" }
+    ],
+    "isRecommended": false,
+    "detailPage": {
+      "slug": {
+        "_type": "slug",
+        "current": "premium-package"
+      },
+      "detailedDescription": {
+        "en": [
+          {
+            "_type": "block",
+            "_key": "desc-premium-en-1",
+            "children": [
+              {
+                "_type": "span",
+                "_key": "span-premium-en-1",
+                "text": "The Premium package is your complete outsourced marketing team. We handle everything from strategy to execution, so you can focus on your business."
+              }
+            ]
+          }
+        ],
+        "am": [
+          {
+            "_type": "block",
+            "_key": "desc-premium-am-1",
+            "children": [
+              {
+                "_type": "span",
+                "_key": "span-premium-am-1",
+                "text": "የፕሪሚየም ፓኬጅ የተሟላ የውጭ ግብይት ቡድንዎ ነው። ከስትራቴጂ እስከ አፈጻጸም ሁሉንም ነገር እንይዛለን፣ ስለዚህ በንግድዎ ላይ ማተኮር ይችላሉ።"
+              }
+            ]
+          }
+        ]
+      },
+      "features": [
+        { "en": "Full content calendar with strategy", "am": "ሙሉ የይዘት ቀን መቁጠሪያ ከስትራቴጂ ጋር" },
+        { "en": "Monthly video content creation", "am": "ወርሃዊ የቪዲዮ ይዘት ፍጠራ" },
+        { "en": "Advanced audience targeting", "am": "የላቀ የታዳሚ ኢላማ" },
+        { "en": "Quarterly full strategy review", "am": "የሩብ አመት ሙሉ የስትራቴጂ ግምገማ" }
+      ],
+      "faqs": [
+        {
+          "_key": "faq-premium-1",
+          "_type": "faqCardItem",
+          "question": {
+            "en": "What's the contract length?",
+            "am": "የውሉ ርዝመት ምን ያህል ነው?"
+          },
+          "answer": {
+            "en": "3-month minimum commitment, then month-to-month.",
+            "am": "3 ወር ዝቅተኛ ቁርጠኝነት፣ ከዚያም በየወሩ።"
+          }
+        },
+        {
+          "_key": "faq-premium-2",
+          "_type": "faqCardItem",
+          "question": {
+            "en": "Can we downgrade later?",
+            "am": "በኋላ ወደ ታች መቀነስ እንችላለን?"
+          },
+          "answer": {
+            "en": "Yes, you can switch to a lower-tier package with 30 days notice.",
+            "am": "አዎ፣ በ30 ቀናት ማስታወቂያ ወደ ዝቅተኛ ደረጃ ፓኬጅ መቀየር ይችላሉ።"
+          }
+        }
+      ]
+    }
+  }
+]
+}
+]

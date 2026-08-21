@@ -1,0 +1,46 @@
+import {defineField, defineType} from 'sanity'
+import {sectionMetaFields} from '../objects/sectionMetaFields'
+
+export default defineType({
+  name: 'teamSection',
+  title: 'Team Section',
+  type: 'document',
+  icon: () => '👤',
+  groups: [
+    {name: 'content', title: 'Content', default: true},
+    {name: 'seo', title: 'SEO'},
+  ],
+  fields: [
+    ...sectionMetaFields().map((field) => ({...field, group: 'content'})),
+    defineField({
+      name: 'cards',
+      title: 'Team Members',
+      type: 'array',
+      group: 'content',
+      of: [{type: 'teamCard'}],
+      validation: (Rule) => Rule.min(1),
+    }),
+    defineField({
+      name: 'seo',
+      title: 'SEO',
+      description: 'Only used when Display Mode is set to Standalone Sub-Page.',
+      type: 'seo',
+      group: 'seo',
+      hidden: ({ document }) =>
+    document?.displayMode !== 'subpage'
+    }),
+  ],
+  preview: {
+    select: {
+      title: 'sectionTitle.en',
+      cardCount: 'cards.length',
+      enabled: 'enabled',
+    },
+    prepare({title, cardCount, enabled}) {
+      return {
+        title: title || 'Team Section',
+        subtitle: `${cardCount ?? 0} member(s)${enabled ? '' : ' · Hidden'}`,
+      }
+    },
+  },
+})

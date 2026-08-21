@@ -1,0 +1,74 @@
+import { useAppContext } from '../../contexts/AppContext';
+import { siteSettings } from '../../contents/siteContents';
+import { getLocalizedText } from '../../lib/locale';
+import { getNavLinks } from '../../lib/linkResolver';
+import { FooterBrand } from './FooterBrand';
+import { FooterContact } from './FooterContact';
+import { FooterHours } from './FooterHours';
+import { FooterSocial } from './FooterSocial';
+import { FooterNav } from './FooterNav';
+import { FooterBottom } from './FooterBottom';
+
+export function Footer() {
+  const { language } = useAppContext();
+  const settings = siteSettings();
+  const navLinks = getNavLinks();
+
+  if (!settings) return null;
+
+  const agencyName = settings.agencyName || 'Agency';
+  const legalName = settings.legalName;
+  const tagline = settings.tagline ? getLocalizedText(settings.tagline, language) : undefined;
+  const phoneNumbers = settings.phoneNumbers || [];
+  const emailAddresses = settings.emailAddresses || [];
+  const address = settings.address ? getLocalizedText(settings.address, language) : undefined;
+  const city = settings.city;
+  const businessHours = settings.businessHours ? getLocalizedText(settings.businessHours, language) : undefined;
+  const socialLinks = settings.socialLinks || [];
+  const tinNumber = settings.tinNumber;
+  const businessLicenseNumber = settings.businessLicenseNumber;
+  const licensedBy = settings.licensedBy ? getLocalizedText(settings.licensedBy, language) : undefined;
+
+  // Filter nav links for footer (exclude Home, show only subpages)
+  const footerNavLinks = navLinks.filter((item) => item.href !== '/' && !item.isAnchor);
+
+
+  return (
+    <footer className="bg-muted/50 border-t mt-auto">
+      <div className="container mx-auto px-4 pt-12 md:pt-16">
+        <div className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 justify-center md:justify-between`}>
+          {/* Brand */}
+          <FooterBrand
+            agencyName={agencyName}
+            legalName={legalName}
+            tagline={tagline}
+            tinNumber={tinNumber}
+            businessLicenseNumber={businessLicenseNumber}
+            licensedBy={licensedBy}
+          />
+
+         <div className="lg:col-span-1">
+              <FooterNav navLinks={footerNavLinks} />
+            </div>
+
+          {/* Contact */}
+          <FooterContact
+            phoneNumbers={phoneNumbers}
+            emailAddresses={emailAddresses}
+            address={address}
+            city={city}
+          />
+
+          {/* Hours + Social */}
+          <div className="space-y-4">
+            <FooterHours businessHours={businessHours} />
+            <FooterSocial socialLinks={socialLinks} />
+          </div>
+        </div>
+
+        {/* Bottom Bar */}
+        <FooterBottom agencyName={agencyName} />
+      </div>
+    </footer>
+  );
+}

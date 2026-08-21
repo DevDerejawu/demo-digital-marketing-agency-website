@@ -1,0 +1,208 @@
+[
+  {
+     "_id": "faqSection",
+  "_type": "faqSection",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "Frequently Asked Questions",
+    "am": "በተደጋጋሚ የሚጠየቁ ጥያቄዎች"
+  },
+  "sectionSubtitle": {
+    "en": "Answers to common questions before you get started",
+    "am": "ከመጀመርዎ በፊት ለተለመዱ ጥያቄዎች መልሶች"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "Find quick answers to the most frequently asked questions about our services, pricing, and process. Can't find what you're looking for? Contact us directly."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "_key": "intro-am-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-am-1-span-1",
+            "text": "ስለ አገልግሎቶቻችን፣ ዋጋ እና ሂደታችን በተደጋጋሚ ለሚጠየቁ ጥያቄዎች ፈጣን መልሶችን ያግኙ። የሚፈልጉትን ማግኘት ካልቻሉ በቀጥታ ያግኙን።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "subpage",
+  "slug": {
+    "_type": "slug",
+    "current": "faq"
+  },
+  "navPriority": 13,
+  "navLabel": {
+    "en": "FAQ",
+    "am": "ተደጋጋሚ ጥያቄዎች"
+  },
+    "cards": [
+      {
+        "_key": "card-how-long-results",
+        "_type": "faqCardItem",
+        "question": {"en": "How long before I see results?", "am": "ውጤት ከማየቴ በፊት ምን ያህል ጊዜ ይወስዳል?"},
+        "answer": {
+          "en": [
+            {"_key": "a1-en", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a1-en-s", "_type": "span", "text": "It depends on the service. Paid ads can generate leads within the first 1–2 weeks. SEO and organic social media growth typically take 2–4 months to show meaningful, lasting results.", "marks": []}
+            ]}
+          ],
+          "am": [
+            {"_key": "a1-am", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a1-am-s", "_type": "span", "text": "እንደ አገልግሎቱ ይለያያል። የተከፈለ ማስታወቂያ በመጀመሪያዎቹ 1–2 ሳምንታት ውስጥ ሊድ ሊያመነጭ ይችላል። ኤስኢኦ እና ኦርጋኒክ የማህበራዊ ሚዲያ እድገት 2–4 ወራት ይወስዳል።", "marks": []}
+            ]}
+          ]
+        }
+      },
+      {
+        "_key": "card-contract-length",
+        "_type": "faqCardItem",
+        "question": {"en": "Do I have to sign a long-term contract?", "am": "የረጅም ጊዜ ውል መፈረም አለብኝ?"},
+        "answer": {
+          "en": [
+            {"_key": "a2-en", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a2-en-s", "_type": "span", "text": "Social Media and SEO packages require a 3-month minimum commitment because these services need time to build momentum. Website and branding projects are one-time and don't require ongoing contracts.", "marks": []}
+            ]}
+          ],
+          "am": [
+            {"_key": "a2-am", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a2-am-s", "_type": "span", "text": "የማህበራዊ ሚዲያ እና ኤስኢኦ ፓኬጆች ቢያንስ የ3 ወር ቁርጠኝነት ያስፈልጋቸዋል። የድህረ ገጽ እና ብራንዲንግ ፕሮጀክቶች አንድ ጊዜ ናቸው።", "marks": []}
+            ]}
+          ]
+        }
+      },
+      {
+        "_key": "card-ad-spend",
+        "_type": "faqCardItem",
+        "question": {"en": "Is ad spend included in the package price?", "am": "የማስታወቂያ ወጪ በፓኬጅ ዋጋ ውስጥ ተካትቷል?"},
+        "answer": {
+          "en": [
+            {"_key": "a3-en", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a3-en-s", "_type": "span", "text": "No. Our package price covers strategy, setup, and management of your campaigns. The advertising budget you spend on Facebook or Google is paid separately, directly to the ad platform.", "marks": []}
+            ]}
+          ],
+          "am": [
+            {"_key": "a3-am", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a3-am-s", "_type": "span", "text": "አይደለም። የፓኬጅ ዋጋችን ስትራቴጂ፣ ማዘጋጀት እና የዘመቻዎችዎን አስተዳደር ይሸፍናል። የማስታወቂያ በጀት ለየብቻ በቀጥታ ለማስታወቂያ መድረኩ ይከፈላል።", "marks": []}
+            ]}
+          ]
+        }
+      },
+      {
+        "_key": "card-small-business",
+        "_type": "faqCardItem",
+        "question": {"en": "Is my business too small to work with an agency?", "am": "ንግዴ ከኤጀንሲ ጋር ለመስራት በጣም ትንሽ ነው?"},
+        "answer": {
+          "en": [
+            {"_key": "a4-en", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a4-en-s", "_type": "span", "text": "Not at all. Most of our clients are small and medium businesses — cafes, clinics, boutiques, and startups. Our Starter package is designed specifically for businesses just beginning to invest in marketing.", "marks": []}
+            ]}
+          ],
+          "am": [
+            {"_key": "a4-am", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a4-am-s", "_type": "span", "text": "በጭራሽ አይደለም። አብዛኞቹ ደንበኞቻችን ትናንሽ እና መካከለኛ ንግዶች ናቸው። የጀማሪ ፓኬጃችን ገና በማርኬቲንግ ላይ ኢንቨስት ማድረግ ለጀመሩ ንግዶች የተነደፈ ነው።", "marks": []}
+            ]}
+          ]
+        }
+      },
+      {
+        "_key": "card-report-frequency",
+        "_type": "faqCardItem",
+        "question": {"en": "How often will I receive reports?", "am": "ሪፖርት ምን ያህል ጊዜ አገኛለሁ?"},
+        "answer": {
+          "en": [
+            {"_key": "a5-en", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a5-en-s", "_type": "span", "text": "Every client receives a monthly performance report in plain language, not just raw data. Growth and Premium package clients also get bi-weekly or quarterly check-in calls depending on the package.", "marks": []}
+            ]}
+          ],
+          "am": [
+            {"_key": "a5-am", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a5-am-s", "_type": "span", "text": "እያንዳንዱ ደንበኛ ወርሃዊ የአፈጻጸም ሪፖርት በቀላል ቋንቋ ይቀበላል። የእድገት እና ፕሪሚየም ፓኬጅ ደንበኞች የክትትል ጥሪዎችንም ያገኛሉ።", "marks": []}
+            ]}
+          ]
+        }
+      },
+      {
+        "_key": "card-cancel-change",
+        "_type": "faqCardItem",
+        "question": {"en": "Can I cancel or change my package later?", "am": "ፓኬጄን በኋላ መሰረዝ ወይም መቀየር እችላለሁ?"},
+        "answer": {
+          "en": [
+            {"_key": "a6-en", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a6-en-s", "_type": "span", "text": "Yes. After your initial 3-month commitment on ongoing services, you can upgrade, downgrade, or cancel with 30 days' notice.", "marks": []}
+            ]}
+          ],
+          "am": [
+            {"_key": "a6-am", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a6-am-s", "_type": "span", "text": "አዎ። የመጀመሪያ 3 ወር ቁርጠኝነትዎ ካለቀ በኋላ በ30 ቀናት ማስታወቂያ ማሻሻል፣ መቀነስ ወይም መሰረዝ ይችላሉ።", "marks": []}
+            ]}
+          ]
+        }
+      },
+      {
+        "_key": "card-remote-clients",
+        "_type": "faqCardItem",
+        "question": {"en": "Do you work with clients outside Ethiopia?", "am": "ከኢትዮጵያ ውጭ ካሉ ደንበኞች ጋር ትሰራላችሁ?"},
+        "answer": {
+          "en": [
+            {"_key": "a7-en", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a7-en-s", "_type": "span", "text": "Yes, we work with several diaspora-owned businesses and international clients remotely, using video calls, WhatsApp, and shared reporting dashboards.", "marks": []}
+            ]}
+          ],
+          "am": [
+            {"_key": "a7-am", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a7-am-s", "_type": "span", "text": "አዎ፣ ከበርካታ በውጭ ሀገር ከሚኖሩ ኢትዮጵያውያን ንግዶች እና አለም አቀፍ ደንበኞች ጋር በርቀት እንሰራለን።", "marks": []}
+            ]}
+          ]
+        }
+      },
+      {
+        "_key": "card-industry-experience",
+        "_type": "faqCardItem",
+        "question": {"en": "Do you have experience in my industry?", "am": "በዘርፌ ልምድ አላችሁ?"},
+        "answer": {
+          "en": [
+            {"_key": "a8-en", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a8-en-s", "_type": "span", "text": "We've worked with hotels, clinics, schools, retailers, restaurants, real estate firms, and NGOs across Ethiopia. If your industry is new to us, we're upfront about that during the discovery call.", "marks": []}
+            ]}
+          ],
+          "am": [
+            {"_key": "a8-am", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a8-am-s", "_type": "span", "text": "በኢትዮጵያ ውስጥ ከሆቴሎች፣ ክሊኒኮች፣ ትምህርት ቤቶች እና መንግስታዊ ያልሆኑ ድርጅቶች ጋር ሰርተናል።", "marks": []}
+            ]}
+          ]
+        }
+      },
+      {
+        "_key": "card-payment-methods",
+        "_type": "faqCardItem",
+        "question": {"en": "What payment methods do you accept?", "am": "ምን አይነት የክፍያ ዘዴዎችን ትቀበላላችሁ?"},
+        "answer": {
+          "en": [
+            {"_key": "a9-en", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a9-en-s", "_type": "span", "text": "We accept bank transfer, Telebirr, and CBE Birr. Monthly packages are billed at the start of each month, and one-time projects like websites require a 50% deposit to begin.", "marks": []}
+            ]}
+          ],
+          "am": [
+            {"_key": "a9-am", "_type": "block", "style": "normal", "markDefs": [], "children": [
+              {"_key": "a9-am-s", "_type": "span", "text": "የባንክ ዝውውር፣ ቴሌብር እና ሲቢኢ ብር እንቀበላለን። እንደ ድህረ ገጽ ያሉ ፕሮጀክቶች 50% ቅድመ ክፍያ ያስፈልጋቸዋል።", "marks": []}
+            ]}
+          ]
+        }
+      }
+    ]
+  }
+]

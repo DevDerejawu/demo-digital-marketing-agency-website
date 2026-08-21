@@ -1,0 +1,112 @@
+[
+  {
+    "_id": "featuresSection",
+  "_type": "featuresSection",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "Why Businesses Choose Zemen Digital",
+    "am": "ንግዶች ዘመን ዲጂታልን የሚመርጡበት ምክንያት"
+  },
+  "sectionSubtitle": {
+    "en": "We combine local market knowledge with measurable, honest results",
+    "am": "የአካባቢ ገበያ እውቀትን ከሚለካ እና ታማኝ ውጤት ጋር እናጣምራለን"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "We understand the Ethiopian market and its unique opportunities. Our approach is built on transparency, measurable results, and a deep commitment to your growth."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "_key": "intro-am-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-am-1-span-1",
+            "text": "የኢትዮጵያ ገበያ እና ልዩ እድሎቹን እንረዳለን። አቀራረባችን በግልጽነት፣ በሚለኩ ውጤቶች እና ለእድገትዎ ባለን ጥልቅ ቁርጠኝነት ላይ የተመሰረተ ነው።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "homepage",
+  "anchorId": "features",
+  "navPriority": 15,
+  "navLabel": {
+    "en": "Features",
+    "am": "ባህሪዎች"
+  },
+    "cards": [
+      {
+        "_key": "card-local-market",
+        "_type": "featureCard",
+        "title": {"en": "Local Market Knowledge", "am": "የአካባቢ ገበያ እውቀት"},
+        "icon": "map-pin",
+        "description": {
+          "en": "We understand how Ethiopian customers search, shop, and make decisions — from Addis Ababa to Bahir Dar and Hawassa.",
+          "am": "ከአዲስ አበባ እስከ ባህር ዳር እና ሀዋሳ ድረስ ኢትዮጵያውያን ደንበኞች እንዴት እንደሚፈልጉ እና እንደሚወስኑ እንረዳለን።"
+        }
+      },
+      {
+        "_key": "card-transparent-reporting",
+        "_type": "featureCard",
+        "title": {"en": "Transparent Monthly Reporting", "am": "ግልጽ ወርሃዊ ሪፖርት"},
+        "icon": "bar-chart-2",
+        "description": {
+          "en": "You get a clear report every month showing exactly what was done and what results it produced — no jargon.",
+          "am": "በየወሩ በትክክል ምን እንደተሰራ እና ምን ውጤት እንዳመጣ የሚያሳይ ግልጽ ሪፖርት ያገኛሉ።"
+        }
+      },
+      {
+        "_key": "card-bilingual-team",
+        "_type": "featureCard",
+        "title": {"en": "Bilingual Content Team", "am": "ሁለት ቋንቋ ተናጋሪ የይዘት ቡድን"},
+        "icon": "message-circle",
+        "description": {
+          "en": "Our writers and designers create content in both Amharic and English so you reach every segment of your audience.",
+          "am": "ጸሃፊዎቻችን እና ዲዛይነሮቻችን ታዳሚዎን ሁሉንም ክፍል ለመድረስ በአማርኛ እና በእንግሊዝኛ ይዘት ይፈጥራሉ።"
+        }
+      },
+      {
+        "_key": "card-flexible-packages",
+        "_type": "featureCard",
+        "title": {"en": "Flexible Packages for Every Budget", "am": "ለእያንዳንዱ በጀት ተለዋዋጭ ፓኬጆች"},
+        "icon": "sliders",
+        "description": {
+          "en": "Whether you're a new cafe or an established manufacturer, we have a package sized to your business and goals.",
+          "am": "አዲስ ካፌ ወይም የተመሰረተ አምራች ድርጅት ቢሆኑ ለንግድዎ የተመጠነ ፓኬጅ አለን።"
+        }
+      },
+      {
+        "_key": "card-dedicated-manager",
+        "_type": "featureCard",
+        "title": {"en": "One Dedicated Account Manager", "am": "አንድ የተመደበ የመለያ አስተዳዳሪ"},
+        "icon": "user-check",
+        "description": {
+          "en": "You work with one point of contact who knows your business, not a rotating call center.",
+          "am": "ንግድዎን ከሚያውቅ አንድ የመገናኛ ነጥብ ጋር ይሰራሉ፣ ተለዋዋጭ የጥሪ ማዕከል አይደለም።"
+        }
+      },
+      {
+        "_key": "card-proven-results",
+        "_type": "featureCard",
+        "title": {"en": "Proven Results Across Industries", "am": "በተለያዩ ዘርፎች የተረጋገጠ ውጤት"},
+        "icon": "trending-up",
+        "description": {
+          "en": "We've delivered measurable growth for hotels, clinics, schools, retailers, and NGOs across Ethiopia since 2019.",
+          "am": "ከ2019 ጀምሮ ለሆቴሎች፣ ክሊኒኮች፣ ትምህርት ቤቶች እና መንግስታዊ ያልሆኑ ድርጅቶች የሚለካ እድገት አድርገናል።"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,135 @@
+[
+  { "_id": "testimonialsSection",
+  "_type": "testimonialsSection",
+  "enabled": true,
+  "sectionTitle": {
+    "en": "What Our Clients Say",
+    "am": "ደንበኞቻችን የሚሉት"
+  },
+  "sectionSubtitle": {
+    "en": "Feedback from business owners we've worked with across Ethiopia",
+    "am": "በኢትዮጵያ ውስጥ ካሉ የንግድ ባለቤቶች የተሰጡ አስተያየቶች"
+  },
+  "introBody": {
+    "en": [
+      {
+        "_type": "block",
+        "_key": "intro-en-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-en-1-span-1",
+            "text": "Don't take our word for it. Here's what business owners across Ethiopia have to say about working with us."
+          }
+        ]
+      }
+    ],
+    "am": [
+      {
+        "_type": "block",
+        "_key": "intro-am-1-block-1",
+        "children": [
+          {
+            "_type": "span",
+            "_key": "intro-am-1-span-1",
+            "text": "የኛን ቃል አትውሰዱ። በኢትዮጵያ ውስጥ ያሉ የንግድ ባለቤቶች ከእኛ ጋር ስለመስራት የሚሉት ነገር ይኸውና።"
+          }
+        ]
+      }
+    ]
+  },
+  "displayMode": "homepage",
+  "anchorId": "testimonials",
+  "navPriority": 16,
+  "navLabel": {
+    "en": "Testimonials",
+    "am": "ምስክርነቶች"
+  },
+    "cards": [
+      {
+        "_key": "card-meron-alemayehu",
+        "_type": "testimonialCard",
+        "clientName": "Meron Alemayehu",
+        "position": {"en": "General Manager", "am": "ዋና ስራ አስኪያጅ"},
+        "company": "Genet Hills Resort",
+        "location": "Hawassa",
+        "quote": {
+          "en": "Before working with Zemen Digital, most of our guests found us by chance. Now our weekend bookings come directly from Instagram and Facebook ads.",
+          "am": "ከዘመን ዲጂታል ጋር ከመስራታችን በፊት አብዛኞቹ እንግዶቻችን በአጋጣሚ ያገኙን ነበር። አሁን የቅዳሜ እሁድ ቦታ ማስያዞቻችን በቀጥታ ከኢንስታግራም እና ፌስቡክ ማስታወቂያዎች ይመጣሉ።"
+        }
+      },
+      {
+        "_key": "card-tewodros-girma",
+        "_type": "testimonialCard",
+        "clientName": "Dr. Tewodros Girma",
+        "position": {"en": "Medical Director", "am": "የህክምና ዳይሬክተር"},
+        "company": "Selam Family Clinic",
+        "location": "Addis Ababa",
+        "quote": {
+          "en": "We didn't even have a website before. Within a few months of launching, patients started telling us they found us on Google.",
+          "am": "ከዚህ በፊት ድህረ ገጽ እንኳን አልነበረንም። ከጀመርንበት ጥቂት ወራት በኋላ ታካሚዎች በጉግል እንዳገኙን መንገር ጀመሩ።"
+        }
+      },
+      {
+        "_key": "card-yordanos-tesfaye",
+        "_type": "testimonialCard",
+        "clientName": "Yordanos Tesfaye",
+        "position": {"en": "School Director", "am": "የትምህርት ቤት ዳይሬክተር"},
+        "company": "Blue Nile Academy",
+        "location": "Bahir Dar",
+        "quote": {
+          "en": "Our enrollment campaign filled classes faster than any year before. They didn't just run ads — they helped us understand which messages actually worked with parents.",
+          "am": "የምዝገባ ዘመቻችን ከየትኛውም ዓመት በበለጠ ፍጥነት ክፍሎችን ሞላ። የትኞቹ መልዕክቶች ከወላጆች ጋር እንደሚሰሩ እንድንረዳ ረድተውናል።"
+        }
+      },
+      {
+        "_key": "card-getachew-bekele",
+        "_type": "testimonialCard",
+        "clientName": "Getachew Bekele",
+        "position": {"en": "Owner", "am": "ባለቤት"},
+        "company": "Adama Auto Parts",
+        "location": "Adama",
+        "quote": {
+          "en": "Our Telegram orders went from almost nothing to a real part of our daily sales. It took a couple of months to see momentum, but it was worth the wait.",
+          "am": "የቴሌግራም ትዕዛዞቻችን ከምንም ወደ ትክክለኛ የዕለት ተዕለት ሽያጭ ክፍል ተቀየሩ። ፍጥነት ለማየት ጥቂት ወራት ወሰደ ግን ተጠባባቂ ነበር።"
+        }
+      },
+      {
+        "_key": "card-selamawit-hagos",
+        "_type": "testimonialCard",
+        "clientName": "Selamawit Hagos",
+        "position": {"en": "Program Coordinator", "am": "የፕሮግራም አስተባባሪ"},
+        "company": "Hiwot Relief Organization",
+        "location": "Mekelle",
+        "quote": {
+          "en": "As an NGO, we needed our website to reflect the trust our partners place in us. The team took time to understand our reporting requirements, not just design preferences.",
+          "am": "እንደ መንግስታዊ ያልሆነ ድርጅት፣ ድህረ ገጻችን አጋሮቻችን ያላቸውን እምነት እንዲያንጸባርቅ ያስፈልገን ነበር።"
+        }
+      },
+      {
+        "_key": "card-nuru-ahmed",
+        "_type": "testimonialCard",
+        "clientName": "Nuru Ahmed",
+        "position": {"en": "Founder", "am": "መስራች"},
+        "company": "Harar Coffee House",
+        "location": "Dire Dawa",
+        "quote": {
+          "en": "Our new branding made people take us more seriously, even regular customers noticed the change. The photos alone made our products look worth the price.",
+          "am": "አዲሱ ብራንዲንጋችን ሰዎች በበለጠ ቁም ነገር እንዲይዙን አድርጓል፣ መደበኛ ደንበኞች እንኳን ለውጡን አስተውለዋል።"
+        }
+      },
+      {
+        "_key": "card-hana-solomon",
+        "_type": "testimonialCard",
+        "clientName": "Hana Solomon",
+        "position": {"en": "Marketing Manager", "am": "የማርኬቲንግ ስራ አስኪያጅ"},
+        "company": "Sunrise Real Estate",
+        "location": "Addis Ababa",
+        "quote": {
+          "en": "They're honest when something isn't working instead of just billing us. That kind of straightforwardness is rare and it's why we've stayed for over a year.",
+          "am": "ነገር ካልሰራ ከመክፈል ይልቅ ታማኝ ናቸው። ይህ አይነት ቀጥተኝነት ብርቅ ነው።"
+        }
+      }
+    ]
+  }
+]
